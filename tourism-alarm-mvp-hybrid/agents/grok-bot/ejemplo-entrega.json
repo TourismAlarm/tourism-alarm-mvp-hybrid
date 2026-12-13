@@ -1,0 +1,45 @@
+{
+  "formato": 1,
+  "agente": "grok-bot",
+  "ejecucion": "2026-12-14T06:40:00+01:00",
+  "fuentes_revisadas": [
+    { "fuente": "platges-salou", "estado": "fuera_de_temporada", "nota": "La web no muestra ocupación en diciembre" },
+    { "fuente": "platges-barcelona", "estado": "sin_datos", "nota": "Todas las playas en «Sense informació»" },
+    { "fuente": "platges-lloret", "estado": "error", "nota": "No encuentro página oficial de ocupación; propuesta abajo" },
+    { "fuente": "x-transit", "estado": "ok" },
+    { "fuente": "x-afluencia", "estado": "ok", "nota": "Nada relevante para Catalunya hoy" },
+    { "fuente": "agendas-oficiales", "estado": "ok" }
+  ],
+  "datos": [
+    {
+      "fuente": "agendas-oficiales",
+      "municipio": "Barcelona",
+      "metrica": "event",
+      "dia": "2026-12-14",
+      "nombre": "Fira de Santa Llúcia",
+      "impacto": "medio",
+      "evidencia": "Fira de Santa Llúcia. Del 27 de novembre al 23 de desembre. Avinguda de la Catedral.",
+      "url": "https://www.barcelona.cat/nadal/ca/fira-de-santa-llucia",
+      "observado": "2026-12-14T06:20:00+01:00",
+      "lugar": "Avinguda de la Catedral"
+    },
+    {
+      "fuente": "x-transit",
+      "municipio": "Alp",
+      "metrica": "traffic",
+      "dia": "2026-12-14",
+      "nombre": "Retencions a la C-16 sentit Puigcerdà per accés a estacions d'esquí",
+      "evidencia": "⚠️ C-16 Retencions de 3 km a Bagà sentit Puigcerdà. Molt de trànsit cap a les estacions d'esquí.",
+      "url": "https://x.com/transit/status/1867000000000000000",
+      "observado": "2026-12-14T06:15:00+01:00"
+    }
+  ],
+  "fuentes_nuevas": [
+    {
+      "url": "https://www.lloret.cat/platges",
+      "que_publica": "Página de playas del Ajuntament; habla del sistema de aforo pero no muestra cifras en invierno",
+      "por_que": "Candidata para platges-lloret cuando empiece la temporada"
+    }
+  ],
+  "notas": "Diciembre: sin playas. Lo útil hoy son eventos de Navidad y el tráfico hacia el Pirineo."
+}

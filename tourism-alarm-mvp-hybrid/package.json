@@ -7,7 +7,7 @@
     "dev": "vite",
     "build": "npm run data:build && npm run data:verify && npm run data:promote && vite build",
     "preview": "vite preview",
-    "test": "npm run test:ine && npm run test:baseline && npm run test:nowcast && npm run test:signals && npm run test:publish && npm run test:data",
+    "test": "npm run test:ine && npm run test:baseline && npm run test:nowcast && npm run test:signals && npm run test:publish && npm run test:data && npm run test:inbox",
     "test:signals": "node scripts/test-signals.js",
     "test:publish": "node scripts/test-publish.js",
     "test:data": "node scripts/verify-map-data.js",
@@ -41,7 +41,11 @@
     "baseline:build": "node agents-v2/build-baseline.js",
     "test:baseline": "node scripts/test-baseline.js",
     "nowcast:build": "node agents-v2/build-nowcast.js",
-    "test:nowcast": "node scripts/test-nowcast.js"
+    "test:nowcast": "node scripts/test-nowcast.js",
+    "test:inbox": "node scripts/test-inbox.js",
+    "inbox:sync": "node scripts/inbox/sync-grok.js",
+    "inbox:apply": "node scripts/inbox/apply-inbox.js",
+    "inbox:reject": "node scripts/inbox/reject.js"
   },
   "devDependencies": {
     "prettier": "^3.6.2",
