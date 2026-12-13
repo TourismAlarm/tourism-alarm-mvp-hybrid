@@ -10,7 +10,7 @@
 - **Horario:** cada día a las **07:10** (hora de Madrid). De mayo a octubre, añade otra a las **13:10** para recoger la entrega de mediodía de Grok.
 - **Conector:** Gmail (para enviarte el resumen).
 - **Entorno → acceso a red:** *Limited* con «Allow package managers» y estos dominios añadidos, para poder comprobar los enlaces de Grok:
-  `platges.salou.cat`, `barcelona.cat`, `www.barcelona.cat`, `salou.cat`, `www.salou.cat`, `lloret.cat`, `www.lloret.cat`, `lloretdemar.org`, `sitges.cat`, `girona.cat`, `tarragona.cat`, `cambrils.cat`, `calella.cat`, `blanes.cat`, `roses.cat`, `castelldefels.org`, `arenysdemar.cat`, `mataro.cat`, `vielha.cat`, `catalunya.com`, `gencat.cat`, `diba.cat`, `visitsalou.eu`, `visitsitges.com`, `visitbarcelona.com`.
+  `platges.salou.cat`, `barcelona.cat`, `www.barcelona.cat`, `salou.cat`, `www.salou.cat`, `lloret.cat`, `www.lloret.cat`, `lloretdemar.org`, `sitges.cat`, `girona.cat`, `tarragona.cat`, `cambrils.cat`, `calella.cat`, `blanes.cat`, `roses.cat`, `castelldefels.org`, `arenysdemar.cat`, `mataro.cat`, `vielha.cat`, `catalunya.com`, `gencat.cat`, `cit.transit.gencat.cat`, `diba.cat`, `visitsalou.eu`, `visitsitges.com`, `visitbarcelona.com`.
   Cuando se añada una fuente a `fuentes.json`, añade aquí su dominio.
 - **Antes de usarla:** cambia `TU_CORREO` en el paso 7 por tu dirección.
 

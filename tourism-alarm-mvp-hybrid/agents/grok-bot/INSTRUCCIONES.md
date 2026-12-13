@@ -43,6 +43,7 @@ Abre `agents/grok-bot/fuentes.json` en la rama `main`: ahí está la lista vigen
 | `platges-barcelona` | barcelona.cat, sección playas | Semáforo de ocupación de cada playa | `beach_occupancy` |
 | `platges-lloret` | por confirmar | Buscar la página oficial y proponerla | — |
 | `x-transit` | X, cuenta @transit | Retenciones y cortes hacia zonas turísticas | `traffic` o `event` |
+| `web-transit-incidencies` | cit.transit.gencat.cat | Lo mismo, desde la web oficial de incidencias | `traffic` o `event` |
 | `x-afluencia` | X, búsqueda | Sitios de Catalunya llenos o eventos de hoy | `event` |
 | `agendas-oficiales` | webs de ayuntamientos y turismo | Fiestas, ferias, conciertos de hoy y mañana | `event` |
 
