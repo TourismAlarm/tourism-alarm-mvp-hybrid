@@ -709,3 +709,9 @@ html, body, #app {
 @media (prefers-reduced-motion: reduce) {
   .info-panel { transition: none; }
 }
+
+/* Mapa base en gris y suave: el color es solo para la afluencia. */
+.basemap {
+  filter: grayscale(1) brightness(1.08) contrast(0.85);
+  opacity: 0.6;
+}

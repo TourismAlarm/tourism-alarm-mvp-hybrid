@@ -134,11 +134,14 @@ function initMap() {
   const map = L.map('map', CATALUNYA_VIEW);
   L.control.zoom({ position: 'bottomright' }).addTo(map);
 
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
+  // Teselas de OpenStreetMap, apagadas con CSS (.basemap en style.css) para
+  // que no compitan con los colores de la afluencia. CARTO dejó de servir sus
+  // teselas sin clave de API y las pintaba con una marca de agua encima.
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
     maxZoom: 13,
+    className: 'basemap',
     attribution:
       '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · ' +
-      '&copy; <a href="https://carto.com/attributions">CARTO</a> · ' +
       'IDESCAT · <a href="https://open-meteo.com/">Open-Meteo</a>'
   }).addTo(map);
 
