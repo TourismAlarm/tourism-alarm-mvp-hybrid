@@ -25,7 +25,10 @@ const CATALUNYA_VIEW = {
   zoomControl: false,
   // Sin esto fitBounds redondea el zoom hacia abajo y Catalunya queda pequeña.
   zoomSnap: 0.25,
-  zoomDelta: 0.5
+  zoomDelta: 0.5,
+  // Las teselas nuevas aparecen de golpe en vez de con un fundido de 200 ms:
+  // al mover el mapa se nota como más rápido.
+  fadeAnimation: false
 };
 
 const integer = new Intl.NumberFormat('es-ES');
@@ -140,6 +143,12 @@ function initMap() {
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
     maxZoom: 13,
     className: 'basemap',
+    // Carga teselas mientras arrastras (no solo al soltar), no pide los
+    // niveles intermedios durante el zoom y guarda 4 filas de margen
+    // alrededor, para que al volver atrás o mover un poco ya estén.
+    updateWhenIdle: false,
+    updateWhenZooming: false,
+    keepBuffer: 4,
     attribution:
       '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · ' +
       'IDESCAT · <a href="https://open-meteo.com/">Open-Meteo</a>'

@@ -67,6 +67,11 @@ export async function createMunicipalityLayer(municipalities, renderPopup) {
   };
 
   const layer = L.geoJson(geojson, {
+    // Canvas en vez de SVG: 947 polígonos en SVG son 947 nodos del DOM que el
+    // navegador recoloca al terminar cada zoom o arrastre. En canvas se
+    // repintan de una vez, que en móvil y tableta va bastante más fluido.
+    // `tolerance` agranda la zona táctil de los bordes.
+    renderer: L.canvas({ padding: 0.5, tolerance: 3 }),
     style: styleFor,
     onEachFeature(feature, featureLayer) {
       const municipality = byId.get(normalizeId(feature.id));
