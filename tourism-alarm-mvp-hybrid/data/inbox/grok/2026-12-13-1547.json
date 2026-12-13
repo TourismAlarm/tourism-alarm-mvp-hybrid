@@ -1,0 +1,154 @@
+{
+  "formato": 1,
+  "agente": "grok-bot",
+  "ejecucion": "2026-12-13T15:47:33+01:00",
+  "fuentes_revisadas": [
+    {
+      "fuente": "platges-salou",
+      "estado": "error",
+      "nota": "https://platges.salou.cat no carga: el certificado TLS no corresponde al dominio (presenta CN=comdig.webs.ecityclic.com) y, saltando la validación, el servidor nginx responde 403 Forbidden; por http la conexión no responde. WebFetch también agotó el tiempo. No he podido ver ninguna ocupación. Diciembre está además fuera de temporada (may-oct)."
+    },
+    {
+      "fuente": "platges-barcelona",
+      "estado": "sin_datos",
+      "nota": "La página carga (HTTP 200). En los datos del semáforo incrustados en la página, las 11 playas/zonas (Zona Banys Fòrum, Gossos Llevant, Llevant, Nova Mar Bella, Mar Bella, Bogatell, Nova Icària, Somorrostro, Barceloneta, Sant Miquel, Sant Sebastià) tienen ocupacio = \"No information available\" (código 0), y la temporada figura como \"baixa\". No hay ningún valor de ocupación. Diciembre está fuera de temporada (abr-oct)."
+    },
+    {
+      "fuente": "platges-lloret",
+      "estado": "fuera_de_temporada",
+      "nota": "Diciembre está fuera de temporada (may-oct) y la fuente sigue por_confirmar (url null), así que no entrego datos. He buscado la página oficial: https://www.lloret.cat/ca/aforament-platges y https://www.lloret.cat/ca/seccions/aforament-de-platges redirigen a un inicio de sesión; el listado público https://www.lloret.cat/ca/seccions/aforament-de-platges/actualitzacions carga y tiene unas 350 actualizaciones de ocupación por playa/sector, pero todas de 2020-2022 (ninguna de 2023-2026). Propuesta en fuentes_nuevas."
+    },
+    {
+      "fuente": "x-transit",
+      "estado": "sin_datos",
+      "nota": "9 posts de @transit hoy 13/12 (desde las 00:00 Madrid, búsqueda from:transit y cronología de la cuenta, coinciden). Ninguno informa de retenciones, operaciones salida/retorno ni cortes en accesos a zonas turísticas: accidentes en C-58 Ripollet (área metropolitana, ya reabierta), C-33 Parets del Vallès y B-20 l'Hospitalet de Llobregat; avisos de boira (AP-7 Sils-Maçanet, AP-2, C-17); y una campaña de seguridad en moto."
+    },
+    {
+      "fuente": "x-afluencia",
+      "estado": "ok",
+      "nota": "5 búsquedas en X (search_posts_all) de posts publicados hoy 13/12 desde las 00:00 Madrid. 1 dato válido. Descartados: 'Llargues cues a administracions de loteria de Barcelona' (colas en loterías, no es afluencia turística de un sitio) y anuncios de ferias/mercados de hoy (Manresa, l'Arboç, l'Aldea, Mataró, Gelida...) sin indicación de estar llenos."
+    },
+    {
+      "fuente": "agendas-oficiales",
+      "estado": "ok",
+      "nota": "9 páginas leídas: barcelona.cat (Fira de Santa Llúcia), girona.cat (Mercat de Nadal), visitsitges.com (Poblet de Nadal), tarragona.cat (Fira de Nadal), catalunya.com (mercats de Nadal), lloretdemar.org, cambrils.cat, mataro.cat, roses.cat."
+    }
+  ],
+  "datos": [
+    {
+      "fuente": "agendas-oficiales",
+      "municipio": "Barcelona",
+      "metrica": "event",
+      "dia": "2026-12-13",
+      "nombre": "Fira de Santa Llúcia",
+      "impacto": "alto",
+      "evidencia": "Fira de Santa Llúcia Voltants de la Catedral de Barcelona Des de 27/11/2026 al 23/12/2026",
+      "url": "https://www.barcelona.cat/nadal/ca/activitats/llistat/fira-de-santa-llucia-1346175546",
+      "observado": "2026-12-13T15:37:18+01:00",
+      "lugar": "Voltants de la Catedral de Barcelona"
+    },
+    {
+      "fuente": "agendas-oficiales",
+      "municipio": "Barcelona",
+      "metrica": "event",
+      "dia": "2026-12-14",
+      "nombre": "Fira de Santa Llúcia",
+      "impacto": "alto",
+      "evidencia": "Fira de Santa Llúcia Voltants de la Catedral de Barcelona Des de 27/11/2026 al 23/12/2026",
+      "url": "https://www.barcelona.cat/nadal/ca/activitats/llistat/fira-de-santa-llucia-1346175546",
+      "observado": "2026-12-13T15:37:18+01:00",
+      "lugar": "Voltants de la Catedral de Barcelona"
+    },
+    {
+      "fuente": "agendas-oficiales",
+      "municipio": "Girona",
+      "metrica": "event",
+      "dia": "2026-12-13",
+      "nombre": "Mercat de Nadal",
+      "impacto": "medio",
+      "evidencia": "Mercat de Nadal Nadal Tipus: Mercat Data: 27/11/26 – 05/01/27",
+      "url": "https://web2.girona.cat/agenda/cat/agenda_fitxa.php?id=44370&ta=age",
+      "observado": "2026-12-13T15:37:18+01:00",
+      "lugar": "Plaça de la Independència"
+    },
+    {
+      "fuente": "agendas-oficiales",
+      "municipio": "Girona",
+      "metrica": "event",
+      "dia": "2026-12-14",
+      "nombre": "Mercat de Nadal",
+      "impacto": "medio",
+      "evidencia": "Mercat de Nadal Nadal Tipus: Mercat Data: 27/11/26 – 05/01/27",
+      "url": "https://web2.girona.cat/agenda/cat/agenda_fitxa.php?id=44370&ta=age",
+      "observado": "2026-12-13T15:37:18+01:00",
+      "lugar": "Plaça de la Independència"
+    },
+    {
+      "fuente": "agendas-oficiales",
+      "municipio": "Tarragona",
+      "metrica": "event",
+      "dia": "2026-12-13",
+      "nombre": "Fira de Nadal",
+      "impacto": "medio",
+      "evidencia": "Fira de Nadal Info La Rambla Nova acull la Fira de Nadal, del 4 al 23 de desembre. Hi trobaràs tots els articles que necessites per decorar casa teva amb motius nadalencs: figures del pessebre, tions, avets i diversos elements relacionats amb aquestes festes. Passeja entre les parades i gaudeix de l’ambient de les festes de Nadal a Tarragona. Durada: Del 4 de desembre al 23 de desembre de 2026",
+      "url": "https://www.tarragona.cat/comerc/agenda/2026/ndl26/fira-de-nadal",
+      "observado": "2026-12-13T15:37:18+01:00",
+      "lugar": "Rambla Nova - Tram Teresianes"
+    },
+    {
+      "fuente": "agendas-oficiales",
+      "municipio": "Tarragona",
+      "metrica": "event",
+      "dia": "2026-12-14",
+      "nombre": "Fira de Nadal",
+      "impacto": "medio",
+      "evidencia": "Fira de Nadal Info La Rambla Nova acull la Fira de Nadal, del 4 al 23 de desembre. Hi trobaràs tots els articles que necessites per decorar casa teva amb motius nadalencs: figures del pessebre, tions, avets i diversos elements relacionats amb aquestes festes. Passeja entre les parades i gaudeix de l’ambient de les festes de Nadal a Tarragona. Durada: Del 4 de desembre al 23 de desembre de 2026",
+      "url": "https://www.tarragona.cat/comerc/agenda/2026/ndl26/fira-de-nadal",
+      "observado": "2026-12-13T15:37:18+01:00",
+      "lugar": "Rambla Nova - Tram Teresianes"
+    },
+    {
+      "fuente": "agendas-oficiales",
+      "municipio": "Sitges",
+      "metrica": "event",
+      "dia": "2026-12-13",
+      "nombre": "Poblet de Nadal 2026",
+      "impacto": "medio",
+      "evidencia": "Poblet de Nadal 2026 13 desembre, 2026, 10:00 al 20:30 Aquest esdeveniment té més dates programades El Port de Sitges acollirà una nova edició del Poblet de Nadal , que enguany arriba a la seva onzena edició i repeteix ubicació al port per segon any consecutiu. La proposta tindrà lloc durant dos caps de setmana, els dies 12 i 13 i 19 i 20 de desembre",
+      "url": "https://www.visitsitges.com/ca/agenda/poblet-de-nadal-2026/",
+      "observado": "2026-12-13T15:37:18+01:00",
+      "lugar": "Port de Sitges - Aiguadolç"
+    },
+    {
+      "fuente": "agendas-oficiales",
+      "municipio": "Cardedeu",
+      "metrica": "event",
+      "dia": "2026-12-13",
+      "nombre": "Fira de Nadal i del Torró Artesà de Cardedeu",
+      "impacto": "medio",
+      "evidencia": "8. Fira de Nadal i del Torró Artesà de Cardedeu, un rendez-vous tout en douceur Quand ? Du 11 au 13 décembre 2026.",
+      "url": "https://www.catalunya.com/fr/continguts/article/marches-noel-catalogne-1762433343581",
+      "observado": "2026-12-13T15:37:18+01:00"
+    },
+    {
+      "fuente": "x-afluencia",
+      "municipio": "Caldes de Malavella",
+      "metrica": "event",
+      "dia": "2026-12-13",
+      "nombre": "Mercat de Nadal ple de gent",
+      "impacto": "bajo",
+      "evidencia": "🎄✨ Un matí de Nadal, solidaritat i molta vida ❤️ Avui, #CaldesdeMalavella ha viscut un Mercat de Nadal ple de gent, d'ambient festiu i, sobretot, de solidaritat! https://t.co/oPixvRGNjC",
+      "url": "https://x.com/AjCMalavella/status/2132119185111003191",
+      "observado": "2026-12-13T15:36:43+01:00",
+      "lugar": "Mercat de Nadal"
+    }
+  ],
+  "fuentes_nuevas": [
+    {
+      "url": "https://www.lloret.cat/ca/seccions/aforament-de-platges/actualitzacions",
+      "que_publica": "Listado público del Ajuntament de Lloret de Mar (sección «Aforament de platges») con actualizaciones fechadas; cada una da la ocupación numérica por playa y sector (p. ej. Lloret-Passeig Camprodon i Arrieta, Fenals-Punta Garbí, Santa Cristina, Treumal, Cala Canyelles, Cala Sa Boadella) y el estado de la mar.",
+      "por_que": "Es la única página oficial de lloret.cat que he encontrado con datos de ocupación de playas y que carga sin login (HTTP 200). Ojo: las actualizaciones publicadas son de 2020-2022, no hay ninguna posterior; la portada de la sección (/ca/seccions/aforament-de-platges y /ca/aforament-platges) pide iniciar sesión. Hay que comprobar en temporada (mayo 2027) si vuelven a publicar actualizaciones antes de usarla como platges-lloret."
+    }
+  ],
+  "notas": "ta-agendas: Descartados: Lloret de Mar (lloretdemar.org da 'Festes de Nadal i Reis 2026, Del 27 de novembre de 2026 al 10 de gener de 2027', pero es un paraguas de toda la temporada, no un evento concreto con afluencia de fuera cada día); Mataró (la ficha de mataro.cat solo muestra 27/11/2026 como inicio y fin, no acredita 13-14/12); Cambrils (agenda con actividades locales, nada que atraiga gente de fuera); Roses (la agenda de roses.cat no muestra el Mercat de Nadal del 13/12; solo aparece en webs no oficiales). Evidencias copiadas del texto visible de cada página (HTML sin etiquetas, espacios normalizados). Girona según la ficha del ayuntamiento: 27/11/26 – 05/01/27; catalunya.com dice 'Du 28 novembre 2026 au 5 janvier 2027'. Ejecución de prueba pedida por Antonio. | ta-trafico: Ejecución de prueba. Último post de @transit visto: 13/12 11:14 Madrid. Sin afecciones anunciadas para mañana 14/12. | ta-afluencia-x: ejecución de prueba pedida por Jordi; días válidos 2026-12-13 y 2026-12-14. Nada claro sobre el 14/12 ni sobre estaciones de esquí, Montserrat o Barcelona centro. | ta-playas: Ejecución de prueba pedida por Jordi fuera de temporada (domingo 13-12-2026). 0 datos. Salou: la web no es accesible desde aquí (certificado no válido + 403). Barcelona: todas las playas sin información de ocupación. Lloret: sin url confirmada; la página oficial de aforo solo muestra histórico hasta 2022."
+}
