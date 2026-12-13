@@ -52,6 +52,7 @@ desde el navegador al abrir la página.
 | `npm run collect:check` | Comprueba credenciales y permisos de Supabase |
 | `npm run collect` | Lanza los recolectores |
 | `npm run publish` | Publica en el snapshot lo que hayas aprobado |
+| `npm run inbox:sync` / `inbox:apply` | Buzón de Grok Bot (ver más abajo) |
 
 ## Qué es dato y qué es estimación
 
@@ -423,6 +424,54 @@ A diferencia del patrón habitual de este sistema, la credencial **no va dentro
 del script**: es la `service_role` de Supabase, que salta todas las políticas
 de seguridad, así que vive en `.env` (ignorado por git) y no en un fichero que
 pueda acabar publicado.
+
+## Buzón de Grok Bot: agentes que navegan, revisión automática
+
+Hay datos que solo están en webs sin API (los sensores de las playas de
+Salou, el semáforo de Barcelona, las agendas municipales) o en X. Para eso
+hay un agente que navega como una persona, Grok Bot, y una tarea diaria de
+Claude que revisa lo que trae. No hay revisión manual: la sustituyen reglas
+en código y una comprobación contra la fuente.
+
+```
+Grok Bot (06:30) → fichero en la rama grok-inbox
+                          ↓
+Claude, tarea programada (07:10)
+  1. npm run inbox:sync     valida: fuente declarada, dominio, fechas,
+                            y que el valor salga del texto copiado
+  2. abre una muestra de enlaces y descarta lo que no cuadre
+  3. npm run inbox:apply    señales aceptadas → current.json
+  4. npm test → push a main → Vercel publica → correo con el resumen
+```
+
+- **El agente no calcula.** Copia el valor tal como sale ("Ocupació alta",
+  "82 %") y `scripts/inbox/lib.js` lo convierte siempre igual. Si la
+  evidencia copiada no contiene ese valor, se rechaza.
+- **Solo fuentes declaradas** en `agents/grok-bot/fuentes.json`, con sus
+  dominios. Grok puede proponer fuentes nuevas, pero entran por PR.
+- **X nunca da ocupaciones.** Solo eventos o tráfico, con impacto limitado.
+- **Las entregas nunca tocan main**: van a la rama `grok-inbox`, que Vercel
+  no despliega.
+
+| Fichero | Para qué |
+| --- | --- |
+| `agents/grok-bot/INSTRUCCIONES.md` | Lo que se le pega a Grok Bot, y cómo prepararle la cuenta |
+| `agents/grok-bot/fuentes.json` | Fuentes permitidas, dominios, métricas y temporada |
+| `agents/grok-bot/ejemplo-entrega.json` | Una entrega de ejemplo |
+| `agents/rutinas/opus-diario.md` | Prompt y configuración de la tarea diaria de Claude |
+| `scripts/inbox/` | Validación (`lib.js`), sincronización, descarte y publicación |
+| `data/signals/inbox/` | Resultado de cada entrega: aceptadas y rechazadas con motivo |
+
+| Comando | Qué hace |
+| --- | --- |
+| `npm run inbox:sync` | Trae las entregas nuevas de `grok-inbox` y las valida |
+| `npm run inbox:reject -- --delivery=<n> --key=<k> --reason="…"` | Descarta una señal tras comprobarla |
+| `npm run inbox:apply` | Lleva las aceptadas de hoy y mañana al mapa |
+| `npm run test:inbox` | Pruebas del buzón |
+
+`build-map-data.js` conserva las señales del `current.json` anterior: antes
+las vaciaba, y como Vercel lo ejecuta en cada build, cualquier señal publicada
+desaparecía en el siguiente despliegue.
 
 ## Por qué los agentes de `agents/` no alimentan el mapa
 

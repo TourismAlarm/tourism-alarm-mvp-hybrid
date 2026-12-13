@@ -107,6 +107,22 @@ async function readOfficial() {
 }
 
 /**
+ * Señales ya publicadas en el current.json que se va a sobrescribir. Si no
+ * hay fichero o no tiene el formato esperado, se empieza vacío.
+ */
+async function previousSignals() {
+  const empty = { as_of: null, days: {} };
+  try {
+    const previous = JSON.parse(await readFile(resolve(OUTPUT_PATH), 'utf-8'));
+    const signals = previous?.signals;
+    if (!signals || typeof signals.days !== 'object' || signals.days === null) return empty;
+    return { as_of: signals.as_of ?? null, days: signals.days };
+  } catch {
+    return empty;
+  }
+}
+
+/**
  * Curva de ocupación de un municipio, mes a mes.
  *
  * El INE no publica los meses en que un establecimiento está cerrado, así que
@@ -403,10 +419,15 @@ async function main() {
       }
     },
     distribution,
-    // Señales aprobadas que corrigen la estimación. Lo rellena
-    // scripts/publish-snapshot.js con lo que haya pasado la revisión; vacío
-    // significa "solo modelo", que es un estado válido y honesto.
-    signals: { as_of: null, days: {} },
+    // Señales aprobadas que corrigen la estimación. Las rellenan
+    // scripts/publish-snapshot.js (Supabase) o scripts/inbox/apply-inbox.js
+    // (entregas de agentes); vacío significa "solo modelo", que es un estado
+    // válido y honesto.
+    //
+    // Se CONSERVAN las del current.json anterior. Vercel ejecuta este script
+    // en cada build (`npm run build`), así que si aquí se vaciaran, cualquier
+    // señal publicada desaparecería del mapa en el siguiente despliegue.
+    signals: await previousSignals(),
     occupancy_by_brand: occupancy,
     weather_points: weatherPoints,
     municipalities

@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "nota": "Fuentes que Grok Bot puede usar. Un dato de una fuente que no esté aquí, o con un enlace fuera de sus dominios, se rechaza solo. Para añadir una fuente nueva, Grok la propone en `fuentes_nuevas` y se añade aquí a mano o por PR.",
+  "fuentes": [
+    {
+      "id": "platges-salou",
+      "nombre": "Platges de Salou — sensores de aforo del Ajuntament",
+      "tipo": "web",
+      "url": "https://platges.salou.cat",
+      "dominios": ["platges.salou.cat"],
+      "municipio": "Salou",
+      "metricas": ["beach_occupancy"],
+      "metodo": "measured",
+      "temporada": [5, 6, 7, 8, 9, 10],
+      "que_mirar": "Porcentaje u ocupación de cada playa o sector. Copiar el valor tal cual aparece."
+    },
+    {
+      "id": "platges-barcelona",
+      "nombre": "Platges de Barcelona — semàfor d'ocupació",
+      "tipo": "web",
+      "url": "https://www.barcelona.cat/ca/que-pots-fer-a-bcn/banys-i-platges",
+      "dominios": ["barcelona.cat"],
+      "municipio": "Barcelona",
+      "metricas": ["beach_occupancy"],
+      "metodo": "measured",
+      "temporada": [4, 5, 6, 7, 8, 9, 10],
+      "que_mirar": "Nivel de ocupación de cada playa (baixa, normal, alta, molt alta). Si pone «Sense informació», no hay dato."
+    },
+    {
+      "id": "platges-lloret",
+      "nombre": "Platges de Lloret de Mar — control de aforo",
+      "tipo": "web",
+      "url": null,
+      "estado": "por_confirmar",
+      "dominios": ["lloret.cat", "lloretdemar.org", "lloretdemar.cat"],
+      "municipio": "Lloret de Mar",
+      "metricas": ["beach_occupancy"],
+      "metodo": "measured",
+      "temporada": [5, 6, 7, 8, 9, 10],
+      "que_mirar": "El Ajuntament tiene cámaras de aforo en las playas, pero no está confirmada la página pública. Buscar la oficial y proponerla en `fuentes_nuevas`; no entregar datos hasta que tenga url."
+    },
+    {
+      "id": "x-transit",
+      "nombre": "Servei Català de Trànsit en X (@transit)",
+      "tipo": "x",
+      "cuentas": ["transit"],
+      "dominios": ["x.com", "twitter.com"],
+      "metricas": ["traffic", "event"],
+      "metodo": "measured",
+      "impacto_max": "medio",
+      "temporada": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "que_mirar": "Retenciones, operaciones salida/retorno y cortes en accesos a zonas turísticas (costa, Pirineo, estaciones de esquí). Un dispositivo especial por un evento cuenta como `event`."
+    },
+    {
+      "id": "x-afluencia",
+      "nombre": "Publicaciones en X sobre aglomeraciones y eventos",
+      "tipo": "x",
+      "dominios": ["x.com", "twitter.com"],
+      "metricas": ["event"],
+      "metodo": "estimated",
+      "impacto_max": "bajo",
+      "temporada": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "que_mirar": "Gente diciendo que un sitio concreto de Catalunya está lleno o que hay un evento que atrae gente hoy o mañana. Solo publicaciones de hoy. Nunca porcentajes."
+    },
+    {
+      "id": "agendas-oficiales",
+      "nombre": "Agendas oficiales de ayuntamientos y turismo",
+      "tipo": "web",
+      "dominios": [
+        "barcelona.cat", "salou.cat", "lloret.cat", "sitges.cat", "girona.cat",
+        "tarragona.cat", "cambrils.cat", "calella.cat", "blanes.cat", "roses.cat",
+        "castelldefels.org", "arenysdemar.cat", "mataro.cat", "vielha.cat",
+        "visitsalou.eu", "lloretdemar.org", "visitsitges.com", "visitbarcelona.com",
+        "catalunya.com", "gencat.cat", "diba.cat"
+      ],
+      "metricas": ["event"],
+      "metodo": "measured",
+      "impacto_max": "alto",
+      "temporada": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "que_mirar": "Fiestas mayores, ferias, conciertos y mercados de hoy y mañana que atraigan gente de fuera. El nombre y la fecha tienen que salir de la página."
+    }
+  ]
+}
