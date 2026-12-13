@@ -34,7 +34,9 @@ function remoteDeliveries() {
   }
   let listing = '';
   try {
-    listing = git('ls-tree', '--name-only', `origin/${INBOX_BRANCH}`, `${INBOX_PATH}/`);
+    // --full-tree: la ruta es desde la raíz del repo aunque el script se
+    // ejecute desde la subcarpeta (sin esto, ls-tree no encontraba nada).
+    listing = git('ls-tree', '--full-tree', '--name-only', `origin/${INBOX_BRANCH}`, `${INBOX_PATH}/`);
   } catch {
     return [];
   }
