@@ -108,14 +108,14 @@ function renderCards(data) {
   const publishedCount = data.publicado.dias.reduce((n, d) => n + d.senales.length, 0);
   const onTime = last?.ejecucion
     ? new Intl.DateTimeFormat('en-GB', { timeZone: TZ, hour: '2-digit', minute: '2-digit', hour12: false })
-      .format(new Date(last.ejecucion)) <= '07:10'
+      .format(new Date(last.ejecucion)) <= '07:45'
     : null;
 
   const cards = [
     {
       label: 'Última entrega',
       value: last ? formatTime(last.ejecucion) : 'ninguna',
-      note: last ? (onTime ? 'antes de la revisión de las 07:10' : 'después de las 07:10: se revisa al día siguiente') : '',
+      note: last ? (onTime ? 'antes de la revisión de las 07:45' : 'después de las 07:45: se revisa al día siguiente') : '',
       kind: last ? (onTime ? 'good' : 'warn') : 'bad'
     },
     {

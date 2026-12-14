@@ -436,7 +436,7 @@ en código y una comprobación contra la fuente.
 ```
 Grok Bot (06:30) → fichero en la rama grok-inbox
                           ↓
-Claude, tarea programada (07:10)
+Claude, tarea programada (07:45)
   1. npm run inbox:sync     valida: fuente declarada, dominio, fechas,
                             y que el valor salga del texto copiado
   2. abre una muestra de enlaces y descarta lo que no cuadre
@@ -461,6 +461,7 @@ Claude, tarea programada (07:10)
 | `agents/rutinas/opus-diario.md` | Prompt y configuración de la tarea diaria de Claude |
 | `scripts/inbox/` | Validación (`lib.js`), sincronización, descarte y publicación |
 | `data/signals/inbox/` | Resultado de cada entrega: aceptadas y rechazadas con motivo |
+| `buzon.html` → **/buzon** | Página interna para revisarlo todo cada día: entregas, aceptados, rechazados, fuentes y lo publicado. La genera `npm run inbox:index` en cada build |
 
 | Comando | Qué hace |
 | --- | --- |
