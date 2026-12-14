@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Buzón de agentes · Tourism Alarm</title>
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="icon" href="/assets/favicon.svg" />
+  </head>
+  <body class="buzon-body">
+    <header class="bz-header">
+      <div>
+        <h1>📥 Buzón de agentes</h1>
+        <p class="bz-sub" id="bz-sub">Cargando…</p>
+      </div>
+      <a class="bz-link" href="/">Ver el mapa</a>
+    </header>
+
+    <main class="bz-main">
+      <section class="bz-cards" id="bz-cards"></section>
+
+      <section>
+        <h2>En el mapa ahora</h2>
+        <p class="bz-hint">Lo que está corrigiendo la estimación hoy y mañana. Los avisos de tráfico se guardan pero todavía no cambian el color.</p>
+        <div id="bz-published"></div>
+      </section>
+
+      <section>
+        <h2>Fuentes · últimas 7 entregas</h2>
+        <div id="bz-sources"></div>
+      </section>
+
+      <section>
+        <h2>Entregas</h2>
+        <div id="bz-deliveries"></div>
+      </section>
+    </main>
+
+    <script type="module" src="/src/buzon.js"></script>
+  </body>
+</html>

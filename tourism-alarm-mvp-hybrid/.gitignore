@@ -31,3 +31,6 @@ agents/*.json
 *.sln
 *.sw?
 public/data/official-probe/
+
+# Lo genera scripts/inbox/build-index.js en cada build
+public/data/buzon.json

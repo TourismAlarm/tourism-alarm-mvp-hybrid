@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "npm run data:build && npm run data:verify && npm run data:promote && vite build",
+    "build": "npm run data:build && npm run data:verify && npm run data:promote && npm run inbox:index && vite build",
     "preview": "vite preview",
     "test": "npm run test:ine && npm run test:baseline && npm run test:nowcast && npm run test:signals && npm run test:publish && npm run test:data && npm run test:inbox",
     "test:signals": "node scripts/test-signals.js",
@@ -45,7 +45,8 @@
     "test:inbox": "node scripts/test-inbox.js",
     "inbox:sync": "node scripts/inbox/sync-grok.js",
     "inbox:apply": "node scripts/inbox/apply-inbox.js",
-    "inbox:reject": "node scripts/inbox/reject.js"
+    "inbox:reject": "node scripts/inbox/reject.js",
+    "inbox:index": "node scripts/inbox/build-index.js"
   },
   "devDependencies": {
     "prettier": "^3.6.2",
