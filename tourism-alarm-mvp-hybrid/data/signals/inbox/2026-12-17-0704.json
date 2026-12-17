@@ -1,0 +1,427 @@
+{
+  "delivery": "2026-12-17-0704",
+  "processed_at": "2026-12-17T06:45:41.107Z",
+  "run_at": "2026-12-17T06:04:03.000Z",
+  "valid": true,
+  "problems": [],
+  "accepted": [
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "80193",
+      "metric": "event",
+      "valid_for": "2026-12-17",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Fira de Santa Llúcia Voltants de la Catedral de Barcelona Des de 27/11/2026 al 23/12/2026",
+        "place": "Voltants de la Catedral de Barcelona",
+        "name": "Fira de Santa Llúcia",
+        "impact": "alto"
+      },
+      "method": "measured",
+      "source_url": "https://www.barcelona.cat/nadal/ca/activitats/llistat/fira-de-santa-llucia-1346175546",
+      "observed_at": "2026-12-17T05:36:00.000Z",
+      "dedup_key": "577b3b2c2f60ab25c7e90027"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "80193",
+      "metric": "event",
+      "valid_for": "2026-12-18",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Fira de Santa Llúcia Voltants de la Catedral de Barcelona Des de 27/11/2026 al 23/12/2026",
+        "place": "Voltants de la Catedral de Barcelona",
+        "name": "Fira de Santa Llúcia",
+        "impact": "alto"
+      },
+      "method": "measured",
+      "source_url": "https://www.barcelona.cat/nadal/ca/activitats/llistat/fira-de-santa-llucia-1346175546",
+      "observed_at": "2026-12-17T05:36:00.000Z",
+      "dedup_key": "3ba6a509b1bbf043fe223a64"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "80193",
+      "metric": "event",
+      "valid_for": "2026-12-17",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Fira de Sant Tomàs i Reis a la Gran Via Quan: Del 16/12/2026 al 06/01/2027 On: Gran Via (entre Rocafort i Muntaner)",
+        "place": "Gran Via (entre Rocafort i Muntaner)",
+        "name": "Fira de Sant Tomàs i Reis a la Gran Via",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://www.barcelona.cat/nadal/ca/activitats/llistat",
+      "observed_at": "2026-12-17T05:36:00.000Z",
+      "dedup_key": "015c311b16f892aacf3e9f48"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "80193",
+      "metric": "event",
+      "valid_for": "2026-12-18",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Fira de Sant Tomàs i Reis a la Gran Via Quan: Del 16/12/2026 al 06/01/2027 On: Gran Via (entre Rocafort i Muntaner)",
+        "place": "Gran Via (entre Rocafort i Muntaner)",
+        "name": "Fira de Sant Tomàs i Reis a la Gran Via",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://www.barcelona.cat/nadal/ca/activitats/llistat",
+      "observed_at": "2026-12-17T05:36:00.000Z",
+      "dedup_key": "b5e81674802252debf0dcf77"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "80193",
+      "metric": "event",
+      "valid_for": "2026-12-17",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Nadal al Port Quan: Del 27/11/2026 al 06/01/2027 On: Moll de la Fusta Adreça: Moll de Bosch i Alsina 1, (Ciutat Vella)",
+        "place": "Moll de la Fusta",
+        "name": "Nadal al Port",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://www.barcelona.cat/nadal/ca/activitats/llistat",
+      "observed_at": "2026-12-17T05:36:00.000Z",
+      "dedup_key": "743cad95fe3fb64f319ab9a5"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "80193",
+      "metric": "event",
+      "valid_for": "2026-12-18",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Nadal al Port Quan: Del 27/11/2026 al 06/01/2027 On: Moll de la Fusta Adreça: Moll de Bosch i Alsina 1, (Ciutat Vella)",
+        "place": "Moll de la Fusta",
+        "name": "Nadal al Port",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://www.barcelona.cat/nadal/ca/activitats/llistat",
+      "observed_at": "2026-12-17T05:36:00.000Z",
+      "dedup_key": "51e355b232eea6d7d288f990"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "80193",
+      "metric": "event",
+      "valid_for": "2026-12-17",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Disseny Market Barcelona Quan: Del 11/12/2026 al 20/12/2026 On: Disseny Hub Barcelona Adreça: Plaça de les Glòries Catalanes 37*38, (Sant Martí)",
+        "place": "Disseny Hub Barcelona",
+        "name": "Disseny Market Barcelona",
+        "impact": "bajo"
+      },
+      "method": "measured",
+      "source_url": "https://www.barcelona.cat/nadal/ca/activitats/llistat",
+      "observed_at": "2026-12-17T05:36:00.000Z",
+      "dedup_key": "2e2365823861dc175c0e64c4"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "80193",
+      "metric": "event",
+      "valid_for": "2026-12-18",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Disseny Market Barcelona Quan: Del 11/12/2026 al 20/12/2026 On: Disseny Hub Barcelona Adreça: Plaça de les Glòries Catalanes 37*38, (Sant Martí)",
+        "place": "Disseny Hub Barcelona",
+        "name": "Disseny Market Barcelona",
+        "impact": "bajo"
+      },
+      "method": "measured",
+      "source_url": "https://www.barcelona.cat/nadal/ca/activitats/llistat",
+      "observed_at": "2026-12-17T05:36:00.000Z",
+      "dedup_key": "7617ee691dd1d537706e3839"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "80193",
+      "metric": "event",
+      "valid_for": "2026-12-17",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Mercat del Llibre per Nadal al Mercat de Sant Antoni Quan: Del 17/12/2026 al 19/12/2026 On: Mercat Dominical de Sant Antoni Adreça: C Comte d'Urgell 1, (Eixample)",
+        "place": "Mercat Dominical de Sant Antoni",
+        "name": "Mercat del Llibre per Nadal al Mercat de Sant Antoni",
+        "impact": "bajo"
+      },
+      "method": "measured",
+      "source_url": "https://www.barcelona.cat/nadal/ca/activitats/llistat",
+      "observed_at": "2026-12-17T05:36:00.000Z",
+      "dedup_key": "dbd4e1eee7815fe58eded127"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "80193",
+      "metric": "event",
+      "valid_for": "2026-12-18",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Mercat del Llibre per Nadal al Mercat de Sant Antoni Quan: Del 17/12/2026 al 19/12/2026 On: Mercat Dominical de Sant Antoni Adreça: C Comte d'Urgell 1, (Eixample)",
+        "place": "Mercat Dominical de Sant Antoni",
+        "name": "Mercat del Llibre per Nadal al Mercat de Sant Antoni",
+        "impact": "bajo"
+      },
+      "method": "measured",
+      "source_url": "https://www.barcelona.cat/nadal/ca/activitats/llistat",
+      "observed_at": "2026-12-17T05:36:00.000Z",
+      "dedup_key": "e66e18b79149bf6018737868"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "80193",
+      "metric": "event",
+      "valid_for": "2026-12-18",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "12a Fira de Consum Responsable i d’Economia Social i Solidària Quan: Del 18/12/2026 al 30/12/2026 On: Plaça de Catalunya Adreça: Plaça de Catalunya",
+        "place": "Plaça de Catalunya",
+        "name": "12a Fira de Consum Responsable i d’Economia Social i Solidària",
+        "impact": "bajo"
+      },
+      "method": "measured",
+      "source_url": "https://www.barcelona.cat/nadal/ca/activitats/llistat",
+      "observed_at": "2026-12-17T05:36:00.000Z",
+      "dedup_key": "f669ecc6baf00a802b0e6884"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "170792",
+      "metric": "event",
+      "valid_for": "2026-12-17",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Mercat de Nadal Nadal Tipus: Mercat Data: 27/11/26 – 05/01/27",
+        "place": "Plaça de la Independència",
+        "name": "Mercat de Nadal",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://web2.girona.cat/agenda/cat/agenda_fitxa.php?id=44370&ta=age",
+      "observed_at": "2026-12-17T05:36:00.000Z",
+      "dedup_key": "67e5990e3935d3de589b9e48"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "170792",
+      "metric": "event",
+      "valid_for": "2026-12-18",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Mercat de Nadal Nadal Tipus: Mercat Data: 27/11/26 – 05/01/27",
+        "place": "Plaça de la Independència",
+        "name": "Mercat de Nadal",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://web2.girona.cat/agenda/cat/agenda_fitxa.php?id=44370&ta=age",
+      "observed_at": "2026-12-17T05:36:00.000Z",
+      "dedup_key": "c41825fb08343c613578b31d"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "431482",
+      "metric": "event",
+      "valid_for": "2026-12-17",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Fira de Nadal Info La Rambla Nova acull la Fira de Nadal, del 4 al 23 de desembre. Hi trobaràs tots els articles que necessites per decorar casa teva amb motius nadalencs: figures del pessebre, tions, avets i diversos elements relacionats amb aquestes festes. Passeja entre les parades i gaudeix de l’ambient de les festes de Nadal a Tarragona. Durada: Del 4 de desembre al 23 de desembre de 2026",
+        "place": "Rambla Nova",
+        "name": "Fira de Nadal",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://www.tarragona.cat/comerc/agenda/2026/ndl26/fira-de-nadal",
+      "observed_at": "2026-12-17T05:36:00.000Z",
+      "dedup_key": "608876e19954c4e6e1a6f6a8"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "431482",
+      "metric": "event",
+      "valid_for": "2026-12-18",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Fira de Nadal Info La Rambla Nova acull la Fira de Nadal, del 4 al 23 de desembre. Hi trobaràs tots els articles que necessites per decorar casa teva amb motius nadalencs: figures del pessebre, tions, avets i diversos elements relacionats amb aquestes festes. Passeja entre les parades i gaudeix de l’ambient de les festes de Nadal a Tarragona. Durada: Del 4 de desembre al 23 de desembre de 2026",
+        "place": "Rambla Nova",
+        "name": "Fira de Nadal",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://www.tarragona.cat/comerc/agenda/2026/ndl26/fira-de-nadal",
+      "observed_at": "2026-12-17T05:36:00.000Z",
+      "dedup_key": "5f6a3fbc1e29a1247d036990"
+    },
+    {
+      "source_id": "grok:web-transit-incidencies",
+      "scope": "municipality",
+      "municipality_id": "250254",
+      "metric": "traffic",
+      "valid_for": "2026-12-17",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Estabilització de talús | Calçada tallada | C-28 42.6-43.5 | Ambdós sentits | NAUT ARAN | NAUT ARAN | 05/10/26 17:03:32 | FEINERS: TALLADA de 8:30 a 14:30h i  15:30 a 17:30h.  DISSABTES, DIUMENGES i FESTIUS: PAS ALTERNATIU",
+        "description": "C-28 Calçada tallada"
+      },
+      "method": "measured",
+      "source_url": "https://cit.transit.gencat.cat/citwebjson/cit_incidents.json",
+      "observed_at": "2026-12-17T05:31:18.000Z",
+      "dedup_key": "0eb4bdd44522b6fc12915dce"
+    },
+    {
+      "source_id": "grok:web-transit-incidencies",
+      "scope": "municipality",
+      "municipality_id": "251266",
+      "metric": "traffic",
+      "valid_for": "2026-12-17",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Obres en general | Calçada tallada | C-13 142.1-142.2 | Ambdós sentits | LLAVORSÍ | 05/10/26 08:00:00 | HORARI: 23 a 5h",
+        "description": "C-13 Calçada tallada"
+      },
+      "method": "measured",
+      "source_url": "https://cit.transit.gencat.cat/citwebjson/cit_incidents.json",
+      "observed_at": "2026-12-17T05:31:18.000Z",
+      "dedup_key": "036c29f59a7d29bc9108020a"
+    },
+    {
+      "source_id": "grok:web-transit-incidencies",
+      "scope": "municipality",
+      "municipality_id": "80996",
+      "metric": "traffic",
+      "valid_for": "2026-12-17",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Treballs de manteniment | Calçada restringida | B-402 1-2 | Nord | GUARDIOLA DE BERGUEDÀ | 13/10/26 08:00:00 | TANCAT ACCÉS A LA C-16 SENTIT NORD",
+        "description": "B-402 TANCAT ACCÉS A LA C-16 SENTIT NORD"
+      },
+      "method": "measured",
+      "source_url": "https://cit.transit.gencat.cat/citwebjson/cit_incidents.json",
+      "observed_at": "2026-12-17T05:31:18.000Z",
+      "dedup_key": "49d03ddfdad7cef378b16990"
+    },
+    {
+      "source_id": "grok:web-transit-incidencies",
+      "scope": "municipality",
+      "municipality_id": "259101",
+      "metric": "traffic",
+      "valid_for": "2026-12-17",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Estabilització de talús | Calçada tallada | C-462 41-41.2 | Ambdós sentits | JOSA I TUIXÉN | 14/12/26 09:45:00 | HORARI: 9:45 a 11:30  i  12:00 a 13:30h",
+        "description": "C-462 Calçada tallada"
+      },
+      "method": "measured",
+      "source_url": "https://cit.transit.gencat.cat/citwebjson/cit_incidents.json",
+      "observed_at": "2026-12-17T05:31:18.000Z",
+      "dedup_key": "3f76874aa1bbe2d13cb99146"
+    }
+  ],
+  "rejected": [],
+  "sources_checked": [
+    {
+      "fuente": "agendas-oficiales",
+      "estado": "ok",
+      "nota": "Páginas pedidas: barcelona.cat (listado de actividades de Nadal y ficha Fira de Santa Llúcia), girona.cat (ficha Mercat de Nadal y /agenda/cat/, que solo redirige), tarragona.cat (Fira de Nadal), catalunya.com (/agenda da 404; artículo de mercados de Navidad), visitsitges.com (agenda), lloretdemar.org (agenda); visitsalou.eu devolvió 403."
+    },
+    {
+      "fuente": "x-transit",
+      "estado": "sin_datos",
+      "nota": "Ningún post de @transit hoy 17/12 (desde las 00:00 Madrid): la cronología de la cuenta y la búsqueda from:transit con inicio a las 00:00 Madrid devuelven 0 resultados. El último post de la cuenta es del 16/12 a las 22:42 Madrid (boira en la AP-2 en Castelldans). Nada de hoy sobre retenciones, operaciones salida/retorno o cortes en accesos a zonas turísticas, ni dispositivos por eventos."
+    },
+    {
+      "fuente": "web-transit-incidencies",
+      "estado": "ok",
+      "nota": "https://cit.transit.gencat.cat carga los datos de https://cit.transit.gencat.cat/citwebjson/cit_incidents.json (publicado 17/12/26 06:25:20 Madrid): 207 incidencias. 5 datos: cortes por obras en la C-28 en Naut Aran (Vall d'Aran, dos registros), en la C-13 en Llavorsí (Pallars Sobirà, de 23 a 5 h) y en la C-462 en Josa i Tuixén (Alt Urgell, Prepirineo, de 9:45 a 11:30 y de 12:00 a 13:30), y acceso cerrado a la C-16 sentido norte desde la B-402 en Guardiola de Berguedà (Berguedà). La única retención de hoy es del área metropolitana (B-20 Santa Coloma de Gramenet). La evidencia son los campos de cada incidencia del listado oficial, unidos con ' | ' en el orden de las columnas."
+    },
+    {
+      "fuente": "x-afluencia",
+      "estado": "sin_datos",
+      "nota": "5 búsquedas en X más una página siguiente vacía (ca/es: ple de gent, petat, cues, lleno, abarrotado, colas, a tope, molta gent, gentada; Barcelona, Girona, Montserrat, Sitges, Tarragona, Pirineo y estaciones de esquí; mercados y eventos de Navidad hoy/mañana). Solo posts desde las 00:00 de Madrid del 17-12. Ninguno válido: coincidencias de fútbol, política o nieve sin relación con un sitio lleno, y ningún aviso claro de un evento de hoy o mañana en un sitio concreto de Catalunya."
+    },
+    {
+      "fuente": "platges-salou",
+      "estado": "fuera_de_temporada"
+    },
+    {
+      "fuente": "platges-barcelona",
+      "estado": "fuera_de_temporada"
+    },
+    {
+      "fuente": "platges-lloret",
+      "estado": "fuera_de_temporada"
+    }
+  ],
+  "proposed_sources": [],
+  "notes": "ta-agendas: Eventos con rango de fechas que incluye el 17 y/o 18-12-2026 según la página. Descartados: catalunya.com (Espinelves 28/11-8/12, Olot 5-7/12, Cardedeu 11-13/12, Solsona y Balaguer 5/12, Canyelles 21-22/11; Vic 'à certaines dates' sin días concretos; Fira del Gall de Vilafranca 19-20/12); Sitges (la agenda muestra un widget con la fecha de hoy '17 desembre, 2026, 06:36' junto a eventos de otras fechas, no es la fecha del evento; 'Retrio · Concert de Nadal' 18/12/2026 es un concierto de ciclo local; Escape Room Grinch 18/12 local; Poblet de Nadal no aparece para 17-18); Lloret de Mar (la agenda no muestra actividades con fecha en el HTML); Barcelona 'Pessebre tradicional' (visitas suspendidas hasta el jueves 17 incluido por duelo oficial; el 18 no se incluye por ser una visita, no feria/mercado). Evidencias copiadas del texto visible (HTML sin etiquetas, entidades decodificadas, espacios normalizados). | ta-trafico: Descartados de la web: retención en la B-20 en Santa Coloma de Gramenet (área metropolitana); circulación intensa en la C-25 en Calonge de Segarra (un carril tallat); avisos de boira (A-2 Castellolí-Jorba y Soses-Vila-sana, N-240 Montblanc-Tarrés); obras con calzada restringida, incluida la C-462 en Josa i Tuixén km 50.3-50.4 (restringida, no tallada); cortes por obras fuera de accesos a zonas turísticas (Sant Hipòlit de Voltregà, Parets del Vallès, Llagostera, Agramunt); incorporación a la C-58 tallada en Cerdanyola del Vallès y tall total nocturn en la B-20 en Barcelona (área metropolitana); BV-4023 en Nou de Berguedà (acceso exclusivo vecinos solo viernes y sábado); T-2021 en la Ràpita (carretera local cortada por obras de 8 a 18 h). Los cortes incluidos son obras abiertas desde octubre-diciembre de 2026 que siguen en el listado de hoy. Sin afecciones anunciadas para mañana 18/12. Sin medidas especiales de circulación ni dispositivos por eventos. | ta-afluencia-x: Madrugada del jueves 17-12: nada relevante para afluencia en Catalunya. | entr",
+  "stats": {
+    "received": 19,
+    "accepted": 19,
+    "rejected": 0,
+    "by_source": {
+      "grok:agendas-oficiales": 15,
+      "grok:web-transit-incidencies": 4
+    }
+  }
+}
