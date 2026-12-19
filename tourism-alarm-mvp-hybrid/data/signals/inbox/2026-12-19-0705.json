@@ -1,0 +1,149 @@
+{
+  "delivery": "2026-12-19-0705",
+  "processed_at": "2026-12-19T06:45:28.031Z",
+  "run_at": "2026-12-19T06:04:48.000Z",
+  "valid": true,
+  "problems": [],
+  "accepted": [
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "80193",
+      "metric": "event",
+      "valid_for": "2026-12-19",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "19 Dec. 2026 30 Dec. 2026 Arts and design | Festivals | Plaça de Catalunya ### The Christmas Square The city celebrates Christmas with circus, dance, visual theatre and concerts for all audiences.",
+        "place": "Plaça de Catalunya",
+        "name": "The Christmas Square",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://www.visitbarcelona.com/en/whats-on",
+      "observed_at": "2026-12-19T05:35:00.000Z",
+      "dedup_key": "4093bc92c02bb10db61eed19"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "80193",
+      "metric": "event",
+      "valid_for": "2026-12-19",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "19 Dec. 2026 20 Dec. 2026 Arts and design | Festivals | Ciutat Vella ### Drap Art Festival A festival that turns discarded materials and everyday objects into works of art",
+        "place": "Ciutat Vella",
+        "name": "Drap Art Festival",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://www.visitbarcelona.com/en/whats-on",
+      "observed_at": "2026-12-19T05:35:00.000Z",
+      "dedup_key": "8333a07144e1a3ec47872abf"
+    },
+    {
+      "source_id": "grok:web-transit-incidencies",
+      "scope": "municipality",
+      "municipality_id": "250254",
+      "metric": "traffic",
+      "valid_for": "2026-12-19",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Estabilització de talús | Calçada tallada | C-28 42.6-43.5 | Ambdós sentits | NAUT ARAN | NAUT ARAN | 05/10/26 17:03:32 | FEINERS: TALLADA de 8:30 a 14:30h i  15:30 a 17:30h.  DISSABTES, DIUMENGES i FESTIUS: PAS ALTERNATIU",
+        "description": "C-28 Calçada tallada"
+      },
+      "method": "measured",
+      "source_url": "https://cit.transit.gencat.cat/citwebjson/cit_incidents.json",
+      "observed_at": "2026-12-19T05:35:30.000Z",
+      "dedup_key": "1cd9313b68d848f516062e0f"
+    },
+    {
+      "source_id": "grok:web-transit-incidencies",
+      "scope": "municipality",
+      "municipality_id": "251266",
+      "metric": "traffic",
+      "valid_for": "2026-12-19",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Obres en general | Calçada tallada | C-13 142.1-142.2 | Ambdós sentits | LLAVORSÍ | 05/10/26 08:00:00 | HORARI: 23 a 5h",
+        "description": "C-13 Calçada tallada"
+      },
+      "method": "measured",
+      "source_url": "https://cit.transit.gencat.cat/citwebjson/cit_incidents.json",
+      "observed_at": "2026-12-19T05:35:30.000Z",
+      "dedup_key": "b8d33ae4c417ff3ab7c7a107"
+    },
+    {
+      "source_id": "grok:web-transit-incidencies",
+      "scope": "municipality",
+      "municipality_id": "80996",
+      "metric": "traffic",
+      "valid_for": "2026-12-19",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Treballs de manteniment | Calçada restringida | B-402 1-2 | Nord | GUARDIOLA DE BERGUEDÀ | 13/10/26 08:00:00 | TANCAT ACCÉS A LA C-16 SENTIT NORD",
+        "description": "B-402 TANCAT ACCÉS A LA C-16 SENTIT NORD"
+      },
+      "method": "measured",
+      "source_url": "https://cit.transit.gencat.cat/citwebjson/cit_incidents.json",
+      "observed_at": "2026-12-19T05:35:30.000Z",
+      "dedup_key": "5ea87fa5acad8aad4aa46737"
+    }
+  ],
+  "rejected": [],
+  "sources_checked": [
+    {
+      "fuente": "agendas-oficiales",
+      "estado": "ok",
+      "nota": "visitbarcelona.com ok; barcelona.cat, catalunya.com, sitges.cat y salou.cat no accesibles (error/404)"
+    },
+    {
+      "fuente": "x-transit",
+      "estado": "sin_datos",
+      "nota": "0 posts de @transit hoy 19/12 desde las 00:00 Madrid hasta la revisión (cronología de la cuenta, leída a las 06:35 Madrid). Nada sobre retenciones, operaciones salida/retorno, cortes en accesos turísticos ni dispositivos por eventos."
+    },
+    {
+      "fuente": "web-transit-incidencies",
+      "estado": "ok",
+      "nota": "https://cit.transit.gencat.cat carga los datos de https://cit.transit.gencat.cat/citwebjson/cit_incidents.json (dataPeticio 19/12/26 04:52:13): 191 incidencias. 4 datos: cortes por obras en la C-28 en Naut Aran (Vall d'Aran, dos registros; uno indica pas alternatiu los sábados, domingos y festivos) y en la C-13 en Llavorsí (Pallars Sobirà, de 23 a 5 h), y acceso cerrado a la C-16 sentido norte desde la B-402 en Guardiola de Berguedà (Berguedà). La evidencia son los campos de cada incidencia del listado oficial, unidos con ' | ' en el orden de las columnas."
+    },
+    {
+      "fuente": "x-afluencia",
+      "estado": "sin_datos",
+      "nota": "4 búsquedas (catalán/castellano, Barcelona, Girona, Montserrat, Pirineo, eventos hoy/mañana). Resultados escasos y sin posts válidos de particulares sobre sitios llenos."
+    },
+    {
+      "fuente": "platges-salou",
+      "estado": "fuera_de_temporada"
+    },
+    {
+      "fuente": "platges-barcelona",
+      "estado": "fuera_de_temporada"
+    },
+    {
+      "fuente": "platges-lloret",
+      "estado": "fuera_de_temporada"
+    }
+  ],
+  "proposed_sources": [],
+  "notes": "ta-agendas: Solo se pudo leer visitbarcelona.com. | ta-trafico: Descartados de la web: accidente en la C-17 en Seva sentido sur con circulación intensa y «SORTIDA AIGUAFREDA TALLADA» (04:52, sentido Barcelona, no es acceso a zona turística); cortes por obras fuera de accesos a zonas turísticas (A-2 en Jorba, Sant Hipòlit de Voltregà, Parets del Vallès, Llagostera, Agramunt); BV-4023 en Nou de Berguedà (acceso exclusivo vecinos viernes y sábado); T-2021 en la Ràpita (carretera local cortada por obras de 8 a 18 h); B-20 en Barcelona (corte total nocturno por grandes obras); obras con calzada restringida en accesos al Pirineo y la costa (C-462 Josa i Tuixén, N-260 Vall de Bianya y Sant Joan de les Abadesses, N-152 Puigcerdà, C-16 Bagà, C-38 Sant Pau de Segueries, GI-682 Lloret de Mar, entre otras), que no son retenciones ni cortes. Ya no figuran los avisos de nieve con cadenas del 17-18/12 en Toses y Planoles. Los cortes incluidos son obras abiertas desde octubre-noviembre de 2026 que siguen en el listado de hoy. Sin afecciones anunciadas para mañana 20/12. Sin medidas especiales de circulación ni dispositivos por eventos. | ta-afluencia-x: Revisión a las 06:35, pocas publicaciones del día. Descartados posts irrelevantes o promocionales. | entregador: quitado 1 dato rechazado por el validador (duplicado dentro de la misma entrega): web-transit-incidencies · Naut Aran · traffic · C-28 Calçada tallada · evidencia «Estabilització de talús | Calçada tallada | C-28 41.9-45.9 | Ambdós sentits | NAUT ARAN | 02/11/26 08:00:00»",
+  "stats": {
+    "received": 5,
+    "accepted": 5,
+    "rejected": 0,
+    "by_source": {
+      "grok:agendas-oficiales": 2,
+      "grok:web-transit-incidencies": 3
+    }
+  }
+}
