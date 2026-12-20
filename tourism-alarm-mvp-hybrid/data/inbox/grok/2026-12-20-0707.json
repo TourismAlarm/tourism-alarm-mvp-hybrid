@@ -1,0 +1,110 @@
+{
+  "formato": 1,
+  "agente": "grok-bot",
+  "ejecucion": "2026-12-20T07:06:47+01:00",
+  "fuentes_revisadas": [
+    {
+      "fuente": "agendas-oficiales",
+      "estado": "ok",
+      "nota": "Solo visitbarcelona.com cargó; barcelona.cat, catalunya.com y sitges.cat dieron error/404"
+    },
+    {
+      "fuente": "x-transit",
+      "estado": "sin_datos",
+      "nota": "1 post de @transit hoy 20/12 (desde las 00:00 Madrid hasta la revisión; cronología de la cuenta): a las 03:23 Madrid, «ACCIDENT. Calçada tallada (Retenció): A-2 | BRUC | Sentit Est cap a BARCELONA | Punt km. 571-570.​5 | 03:16» (https://x.com/transit/status/2134474842548420609). Es un accidente nocturno en la A-2 en el Bruc sentido Barcelona, no un acceso a zona turística (costa, Pirineo, estaciones de esquí). Nada sobre operaciones salida/retorno, cortes en accesos turísticos ni dispositivos por eventos."
+    },
+    {
+      "fuente": "web-transit-incidencies",
+      "estado": "ok",
+      "nota": "https://cit.transit.gencat.cat carga los datos de https://cit.transit.gencat.cat/citwebjson/cit_incidents.json (dataPeticio 20/12/26 06:17:11): 153 incidencias. 3 datos: en la C-28 (acceso a Baqueira-Beret por el Port de la Bonaigua), corte por obras en Naut Aran y cadenas obligatorias por nieve entre Naut Aran y Alt Àneu (Port de la Bonaigua, desde el 19/12 16:25); y acceso cerrado a la C-16 sentido norte desde la B-402 en Guardiola de Berguedà (Berguedà). La evidencia son los campos de cada incidencia del listado oficial, unidos con ' | ' en el orden de las columnas."
+    },
+    {
+      "fuente": "x-afluencia",
+      "estado": "sin_datos",
+      "nota": "3 búsquedas (llenos/colas en Barcelona, Girona, Montserrat, Pirineo; mercados de Navidad hoy/mañana) sin posts de hoy desde las 00:00 Madrid."
+    },
+    {
+      "fuente": "platges-salou",
+      "estado": "fuera_de_temporada"
+    },
+    {
+      "fuente": "platges-barcelona",
+      "estado": "fuera_de_temporada"
+    },
+    {
+      "fuente": "platges-lloret",
+      "estado": "fuera_de_temporada"
+    }
+  ],
+  "datos": [
+    {
+      "fuente": "agendas-oficiales",
+      "municipio": "Barcelona",
+      "metrica": "event",
+      "dia": "2026-12-20",
+      "nombre": "The Christmas Square",
+      "impacto": "medio",
+      "evidencia": "From 19 to 30 of December of 2026 | Plaça de Catalunya The Christmas Square The city celebrates Christmas with circus, dance, visual theatre and concerts for all audiences.",
+      "url": "https://www.visitbarcelona.com/en/christmas-barcelona",
+      "observado": "2026-12-20T06:40:00+01:00",
+      "lugar": "Plaça de Catalunya"
+    },
+    {
+      "fuente": "agendas-oficiales",
+      "municipio": "Barcelona",
+      "metrica": "event",
+      "dia": "2026-12-21",
+      "nombre": "The Christmas Square",
+      "impacto": "medio",
+      "evidencia": "From 19 to 30 of December of 2026 | Plaça de Catalunya The Christmas Square The city celebrates Christmas with circus, dance, visual theatre and concerts for all audiences.",
+      "url": "https://www.visitbarcelona.com/en/christmas-barcelona",
+      "observado": "2026-12-20T06:40:00+01:00",
+      "lugar": "Plaça de Catalunya"
+    },
+    {
+      "fuente": "agendas-oficiales",
+      "municipio": "Barcelona",
+      "metrica": "event",
+      "dia": "2026-12-20",
+      "nombre": "Drap Art Festival",
+      "impacto": "bajo",
+      "evidencia": "From 19 to 20 of December of 2026 | Ciutat Vella Drap Art Festival A festival that turns discarded materials and everyday objects into works of art",
+      "url": "https://www.visitbarcelona.com/en/christmas-barcelona",
+      "observado": "2026-12-20T06:40:00+01:00",
+      "lugar": "Ciutat Vella"
+    },
+    {
+      "fuente": "web-transit-incidencies",
+      "municipio": "Naut Aran",
+      "metrica": "traffic",
+      "dia": "2026-12-20",
+      "nombre": "C-28 Obligatori cadenes al Port de la Bonaigua",
+      "evidencia": "Neu | Obligatori cadenes | C-28 41.9-56.7 | Ambdós sentits | NAUT ARAN | ALT ÀNEU | 19/12/26 16:25:51 | PORT DE LA BONAIGUA",
+      "url": "https://cit.transit.gencat.cat/citwebjson/cit_incidents.json",
+      "observado": "2026-12-20T06:36:07+01:00",
+      "lugar": "Port de la Bonaigua (C-28 km 41.9-56.7, hasta Alt Àneu)"
+    },
+    {
+      "fuente": "web-transit-incidencies",
+      "municipio": "Naut Aran",
+      "metrica": "traffic",
+      "dia": "2026-12-20",
+      "nombre": "C-28 Calçada tallada",
+      "evidencia": "Estabilització de talús | Calçada tallada | C-28 41.9-45.9 | Ambdós sentits | NAUT ARAN | 02/11/26 08:00:00",
+      "url": "https://cit.transit.gencat.cat/citwebjson/cit_incidents.json",
+      "observado": "2026-12-20T06:36:07+01:00"
+    },
+    {
+      "fuente": "web-transit-incidencies",
+      "municipio": "Guardiola de Berguedà",
+      "metrica": "traffic",
+      "dia": "2026-12-20",
+      "nombre": "B-402 TANCAT ACCÉS A LA C-16 SENTIT NORD",
+      "evidencia": "Treballs de manteniment | Calçada restringida | B-402 1-2 | Nord | GUARDIOLA DE BERGUEDÀ | 13/10/26 08:00:00 | TANCAT ACCÉS A LA C-16 SENTIT NORD ",
+      "url": "https://cit.transit.gencat.cat/citwebjson/cit_incidents.json",
+      "observado": "2026-12-20T06:36:07+01:00"
+    }
+  ],
+  "fuentes_nuevas": [],
+  "notas": "ta-agendas: Cobertura limitada (4 páginas probadas). | ta-trafico: Descartados de la web: cortes por obras fuera de accesos a zonas turísticas (A-2 en Jorba, BV-4608 en Sant Hipòlit de Voltregà, BV-1604 en Parets del Vallès, LV-3023 en Agramunt); BV-4023 en Nou de Berguedà (acceso exclusivo vecinos viernes y sábado); T-2021 en la Ràpita (carretera local cortada por obras de 8 a 18 h). Cambios respecto a ayer: ya no figura el registro de la C-28 km 42.6-43.5 en Naut Aran; la C-13 en Llavorsí (23 a 5 h) figura hoy como «Calçada restringida», no como calzada cortada, así que no la incluyo. El resto son obras con calzada restringida (N-260 Vall de Bianya, C-13 Talarn y Salàs de Pallars, GIV-4016 Planoles, entre otras). Sin afecciones anunciadas para mañana 21/12. Sin medidas especiales de circulación ni dispositivos por eventos. | ta-afluencia-x: Nada válido hoy a las 06:30."
+}
