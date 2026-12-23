@@ -1,0 +1,384 @@
+{
+  "delivery": "2026-12-23-0706",
+  "processed_at": "2026-12-23T06:45:35.652Z",
+  "run_at": "2026-12-23T06:06:09.000Z",
+  "valid": true,
+  "problems": [],
+  "accepted": [
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "80193",
+      "metric": "event",
+      "valid_for": "2026-12-23",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Fira de Santa Llúcia Des del cor de Ciutat Vella, la Fira de Santa Llúcia ofereix tot el que és imprescindible per guarnir la llar amb motiu del Nadal. On: voltants de la Catedral Quan: del 27 de novembre al 23 de desembre",
+        "place": "voltants de la Catedral",
+        "name": "Fira de Santa Llúcia",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://www.barcelona.cat/nadal/ca",
+      "observed_at": "2026-12-23T05:35:00.000Z",
+      "dedup_key": "5918efa9d715f0aaa68c0915"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "80193",
+      "metric": "event",
+      "valid_for": "2026-12-23",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "La Plaça de Nadal El festival La Plaça de Nadal ens convida a adonar-nos que tot allò que fem adquireix una dimensió nova quan ho compartim amb altres persones. On: plaça de Catalunya Quan: del 19 al 30 de desembre",
+        "place": "plaça de Catalunya",
+        "name": "La Plaça de Nadal",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://www.barcelona.cat/nadal/ca",
+      "observed_at": "2026-12-23T05:35:00.000Z",
+      "dedup_key": "8c0de0b475ed7018b86f9f0f"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "80193",
+      "metric": "event",
+      "valid_for": "2026-12-24",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "La Plaça de Nadal El festival La Plaça de Nadal ens convida a adonar-nos que tot allò que fem adquireix una dimensió nova quan ho compartim amb altres persones. On: plaça de Catalunya Quan: del 19 al 30 de desembre",
+        "place": "plaça de Catalunya",
+        "name": "La Plaça de Nadal",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://www.barcelona.cat/nadal/ca",
+      "observed_at": "2026-12-23T05:35:00.000Z",
+      "dedup_key": "4f765a446b515f54df95871e"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "80193",
+      "metric": "event",
+      "valid_for": "2026-12-23",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Fira de Reis Un any més, la tradicional Fira de Reis omplirà la Gran Via per facilitar la feina a Ses Majestats. On: Gran Via (entre Rocafort i Muntaner) Quan: del 16 de desembre al 6 de gener",
+        "place": "Gran Via (entre Rocafort i Muntaner)",
+        "name": "Fira de Reis",
+        "impact": "bajo"
+      },
+      "method": "measured",
+      "source_url": "https://www.barcelona.cat/nadal/ca",
+      "observed_at": "2026-12-23T05:35:00.000Z",
+      "dedup_key": "3e79ac6b531aaef691567e3b"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "80193",
+      "metric": "event",
+      "valid_for": "2026-12-24",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Fira de Reis Un any més, la tradicional Fira de Reis omplirà la Gran Via per facilitar la feina a Ses Majestats. On: Gran Via (entre Rocafort i Muntaner) Quan: del 16 de desembre al 6 de gener",
+        "place": "Gran Via (entre Rocafort i Muntaner)",
+        "name": "Fira de Reis",
+        "impact": "bajo"
+      },
+      "method": "measured",
+      "source_url": "https://www.barcelona.cat/nadal/ca",
+      "observed_at": "2026-12-23T05:35:00.000Z",
+      "dedup_key": "1e58df0d474961a4bf239cfe"
+    },
+    {
+      "source_id": "grok:web-transit-incidencies",
+      "scope": "municipality",
+      "municipality_id": "250241",
+      "metric": "traffic",
+      "valid_for": "2026-12-23",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Neu | Calçada tallada | C-28 49.4-37.1 | Ambdós sentits | ALT ÀNEU | NAUT ARAN | 19/12/26 16:25:51 | TANCAT PER RISC D'ALLAUS",
+        "place": "Port de la Bonaigua (C-28 km 37.1-49.4, cap a Naut Aran)",
+        "description": "C-28 Calçada tallada per risc d'allaus (Port de la Bonaigua)"
+      },
+      "method": "measured",
+      "source_url": "https://cit.transit.gencat.cat/citwebjson/cit_incidents.json",
+      "observed_at": "2026-12-23T05:35:20.000Z",
+      "dedup_key": "dd9c9d427dd583130f5cbaad"
+    },
+    {
+      "source_id": "grok:web-transit-incidencies",
+      "scope": "municipality",
+      "municipality_id": "250241",
+      "metric": "traffic",
+      "valid_for": "2026-12-23",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Neu | Obligatori cadenes | C-28 56.7-49.45 | Ambdós sentits | ALT ÀNEU | 21/12/26 20:59:28 | PORT DE LA BONAIGUA",
+        "place": "Port de la Bonaigua (C-28 km 49.45-56.7)",
+        "description": "C-28 Obligatori cadenes al Port de la Bonaigua"
+      },
+      "method": "measured",
+      "source_url": "https://cit.transit.gencat.cat/citwebjson/cit_incidents.json",
+      "observed_at": "2026-12-23T05:35:20.000Z",
+      "dedup_key": "02079189c421c1f5a1a7e056"
+    },
+    {
+      "source_id": "grok:web-transit-incidencies",
+      "scope": "municipality",
+      "municipality_id": "250254",
+      "metric": "traffic",
+      "valid_for": "2026-12-23",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Neu | Obligatori cadenes | C-28 30.2-37.1 | Ambdós sentits | NAUT ARAN | NAUT ARAN | 22/12/26 07:55:39",
+        "place": "C-28 km 30.2-37.1",
+        "description": "C-28 Obligatori cadenes a Naut Aran"
+      },
+      "method": "measured",
+      "source_url": "https://cit.transit.gencat.cat/citwebjson/cit_incidents.json",
+      "observed_at": "2026-12-23T05:35:20.000Z",
+      "dedup_key": "b2e07e4bb33e92dacbe5f653"
+    },
+    {
+      "source_id": "grok:web-transit-incidencies",
+      "scope": "municipality",
+      "municipality_id": "250254",
+      "metric": "traffic",
+      "valid_for": "2026-12-23",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Estabilització de talús | Calçada tallada | C-28 41.9-45.9 | Ambdós sentits | NAUT ARAN | 02/11/26 08:00:00",
+        "description": "C-28 Calçada tallada"
+      },
+      "method": "measured",
+      "source_url": "https://cit.transit.gencat.cat/citwebjson/cit_incidents.json",
+      "observed_at": "2026-12-23T05:35:20.000Z",
+      "dedup_key": "6d5b2f5edc315fe711011538"
+    },
+    {
+      "source_id": "grok:web-transit-incidencies",
+      "scope": "municipality",
+      "municipality_id": "250254",
+      "metric": "traffic",
+      "valid_for": "2026-12-23",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Neu | Obligatori cadenes | C-142b 0-9 | Ambdós sentits | NAUT ARAN | NAUT ARAN | 21/12/26 19:58:46 | ACCÉS PLA DE BERET",
+        "place": "Pla de Beret (C-142b km 0-9)",
+        "description": "C-142b Obligatori cadenes, accés Pla de Beret"
+      },
+      "method": "measured",
+      "source_url": "https://cit.transit.gencat.cat/citwebjson/cit_incidents.json",
+      "observed_at": "2026-12-23T05:35:20.000Z",
+      "dedup_key": "aa3b4795f818a67474cbe910"
+    },
+    {
+      "source_id": "grok:web-transit-incidencies",
+      "scope": "municipality",
+      "municipality_id": "250241",
+      "metric": "traffic",
+      "valid_for": "2026-12-23",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Neu | Obligatori cadenes | C-147 135.1-138.7 | Ambdós sentits | ALT ÀNEU | ALT ÀNEU | 22/12/26 20:21:23",
+        "place": "C-147 km 135.1-138.7",
+        "description": "C-147 Obligatori cadenes a Alt Àneu"
+      },
+      "method": "measured",
+      "source_url": "https://cit.transit.gencat.cat/citwebjson/cit_incidents.json",
+      "observed_at": "2026-12-23T05:35:20.000Z",
+      "dedup_key": "332ff213b227b79b361b4d6c"
+    },
+    {
+      "source_id": "grok:web-transit-incidencies",
+      "scope": "municipality",
+      "municipality_id": "80522",
+      "metric": "traffic",
+      "valid_for": "2026-12-23",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Neu | Calçada tallada | BV-4031 11-26.8 | Ambdós sentits | CASTELLAR DE N'HUG | TOSES | 22/12/26 08:42:01 | COLL DE LA CREUETA",
+        "place": "Coll de la Creueta (BV-4031 km 11-26.8, cap a Toses)",
+        "description": "BV-4031 Calçada tallada per neu al Coll de la Creueta"
+      },
+      "method": "measured",
+      "source_url": "https://cit.transit.gencat.cat/citwebjson/cit_incidents.json",
+      "observed_at": "2026-12-23T05:35:20.000Z",
+      "dedup_key": "a7438c4b1e97f795e4aef029"
+    },
+    {
+      "source_id": "grok:web-transit-incidencies",
+      "scope": "municipality",
+      "municipality_id": "172018",
+      "metric": "traffic",
+      "valid_for": "2026-12-23",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Neu | Calçada tallada | GI-400 3-4 | Ambdós sentits | TOSES | ALP | 22/12/26 18:21:32",
+        "place": "GI-400 km 3-4 (cap a Alp)",
+        "description": "GI-400 Calçada tallada per neu"
+      },
+      "method": "measured",
+      "source_url": "https://cit.transit.gencat.cat/citwebjson/cit_incidents.json",
+      "observed_at": "2026-12-23T05:35:20.000Z",
+      "dedup_key": "5ae86a1a052f55a35adcbd2c"
+    },
+    {
+      "source_id": "grok:web-transit-incidencies",
+      "scope": "municipality",
+      "municipality_id": "250432",
+      "metric": "traffic",
+      "valid_for": "2026-12-23",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Neu | Obligatori cadenes | L-500 19.6-15.7 | Ambdós sentits | VALL DE BOÍ | VALL DE BOÍ | 22/12/26 09:39:26",
+        "place": "L-500 km 15.7-19.6",
+        "description": "L-500 Obligatori cadenes a la Vall de Boí"
+      },
+      "method": "measured",
+      "source_url": "https://cit.transit.gencat.cat/citwebjson/cit_incidents.json",
+      "observed_at": "2026-12-23T05:35:20.000Z",
+      "dedup_key": "771f2831e31bc2a0e9d21389"
+    },
+    {
+      "source_id": "grok:web-transit-incidencies",
+      "scope": "municipality",
+      "municipality_id": "250432",
+      "metric": "traffic",
+      "valid_for": "2026-12-23",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Neu | Obligatori cadenes | L-501 6.3-0 | Ambdós sentits | VALL DE BOÍ | VALL DE BOÍ | 22/12/26 09:41:27",
+        "place": "L-501 km 0-6.3",
+        "description": "L-501 Obligatori cadenes a la Vall de Boí"
+      },
+      "method": "measured",
+      "source_url": "https://cit.transit.gencat.cat/citwebjson/cit_incidents.json",
+      "observed_at": "2026-12-23T05:35:20.000Z",
+      "dedup_key": "d558eed8bc727bb6ec6cb9d2"
+    },
+    {
+      "source_id": "grok:web-transit-incidencies",
+      "scope": "municipality",
+      "municipality_id": "251403",
+      "metric": "traffic",
+      "valid_for": "2026-12-23",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Neu | Obligatori cadenes. Restringit 3ª categoria | N-260 249-267 | Ambdós sentits | MONTFERRER I CASTELLBÒ | SORIGUERA | 22/12/26 22:37:33 | PORT DEL CANTÓ",
+        "place": "Port del Cantó (N-260 km 249-267, cap a Soriguera)",
+        "description": "N-260 Obligatori cadenes. Restringit 3ª categoria al Port del Cantó"
+      },
+      "method": "measured",
+      "source_url": "https://cit.transit.gencat.cat/citwebjson/cit_incidents.json",
+      "observed_at": "2026-12-23T05:35:20.000Z",
+      "dedup_key": "ea61277dc3422b99724d8176"
+    },
+    {
+      "source_id": "grok:web-transit-incidencies",
+      "scope": "municipality",
+      "municipality_id": "80996",
+      "metric": "traffic",
+      "valid_for": "2026-12-23",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Treballs de manteniment | Calçada restringida | B-402 1-2 | Nord | GUARDIOLA DE BERGUEDÀ | 13/10/26 08:00:00 | TANCAT ACCÉS A LA C-16 SENTIT NORD",
+        "description": "B-402 TANCAT ACCÉS A LA C-16 SENTIT NORD"
+      },
+      "method": "measured",
+      "source_url": "https://cit.transit.gencat.cat/citwebjson/cit_incidents.json",
+      "observed_at": "2026-12-23T05:35:20.000Z",
+      "dedup_key": "9e12ae8c384cc8771728ce5b"
+    }
+  ],
+  "rejected": [],
+  "sources_checked": [
+    {
+      "fuente": "x-afluencia",
+      "estado": "sin_datos",
+      "nota": "3 búsquedas (llenos/colas en sitios de Catalunya; eventos hoy/mañana). Solo un post de medio (La Vanguardia, colas en El Prat), descartado por ser medio y no un sitio turístico lleno."
+    },
+    {
+      "fuente": "agendas-oficiales",
+      "estado": "ok",
+      "nota": "Revisadas barcelona.cat/nadal, visitbarcelona.com (agenda sin contenido legible), diba.cat; catalunya.com y barcelona.cat agenda no accesibles"
+    },
+    {
+      "fuente": "x-transit",
+      "estado": "sin_datos",
+      "nota": "1 post de @transit hoy 23/12 (desde las 00:00 Madrid hasta la revisión; cronología de la cuenta): a las 06:02 Madrid, «OBRES. Circulació amb congestió (Retenció): B-30 | CERDANYOLA DEL VALLÈS | Sentit Sud cap a TARRAGONA-UN CARRIL TALLAT | Punt km. 9-11 | 06:00» (https://x.com/transit/status/2135601930303135888). Son obras con retención en la B-30 en Cerdanyola del Vallès, tráfico de cercanías, no un acceso a zona turística (costa, Pirineo, estaciones de esquí). Nada sobre operaciones salida/retorno, cortes en accesos turísticos ni dispositivos por eventos."
+    },
+    {
+      "fuente": "web-transit-incidencies",
+      "estado": "ok",
+      "nota": "https://cit.transit.gencat.cat carga los datos de https://cit.transit.gencat.cat/citwebjson/cit_incidents.json (dataPeticio 23/12/26 06:35:20): 165 incidencias. 12 datos, todos de accesos al Pirineo y a estaciones de esquí: C-28 cortada en el Port de la Bonaigua por riesgo de aludes (Alt Àneu-Naut Aran) y cadenas obligatorias a ambos lados; C-28 cortada por obras en Naut Aran; cadenas en la C-142b (acceso Pla de Beret), C-147 (Alt Àneu), L-500 y L-501 (Vall de Boí) y N-260 (Port del Cantó, restringido 3ª categoría); BV-4031 cortada por nieve en el Coll de la Creueta; GI-400 cortada por nieve en Toses; acceso cerrado a la C-16 sentido norte desde la B-402 en Guardiola de Berguedà. La evidencia son los campos de cada incidencia del listado oficial, unidos con ' | ' en el orden de las columnas."
+    },
+    {
+      "fuente": "platges-salou",
+      "estado": "fuera_de_temporada",
+      "nota": "Playas fuera de temporada (noviembre-abril)"
+    },
+    {
+      "fuente": "platges-barcelona",
+      "estado": "fuera_de_temporada",
+      "nota": "Playas fuera de temporada (noviembre-abril)"
+    },
+    {
+      "fuente": "platges-lloret",
+      "estado": "fuera_de_temporada",
+      "nota": "Playas fuera de temporada (noviembre-abril)"
+    }
+  ],
+  "proposed_sources": [],
+  "notes": "ta-afluencia-x: Sin posts válidos de hoy. | ta-agendas: Solo Barcelona (agenda de Nadal). Santa Llúcia acaba hoy 23 de desembre. | ta-trafico: Descartados de la web: retenciones de primera hora en la B-30 (Cerdanyola del Vallès, obras, un carril cortado) y en la C-58 (Ripollet y Badia del Vallès), tráfico de cercanías; C-35 en Maçanet de la Selva con «Circulació intensa» por reparación de daños de un accidente (desde el 22/12 14:56), sin retención ni corte; LV-5055 en Vielha e Mijaran (Vilamòs) con «Neu/Gel en calçada», carretera local sin corte ni cadenas; cortes por obras fuera de accesos turísticos (A-2 en Jorba, BV-4608 en Sant Hipòlit de Voltregà, BV-1604 en Parets del Vallès, T-2021 en la Ràpita de 8 a 18 h, BV-4023 en Nou de Berguedà con acceso exclusivo vecinos viernes y sábado) y la B-20 en Barcelona con corte total nocturno. El resto son obras con calzada restringida. Ninguna incidencia con fecha futura: sin afecciones anunciadas para mañana 24/12. Sin operaciones salida/retorno ni dispositivos por eventos en ninguna de las dos fuentes.",
+  "stats": {
+    "received": 17,
+    "accepted": 17,
+    "rejected": 0,
+    "by_source": {
+      "grok:agendas-oficiales": 5,
+      "grok:web-transit-incidencies": 12
+    }
+  }
+}
