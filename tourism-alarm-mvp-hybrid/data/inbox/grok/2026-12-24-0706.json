@@ -1,0 +1,227 @@
+{
+ "formato": 1,
+ "agente": "grok-bot",
+ "ejecucion": "2026-12-24T07:06:26+01:00",
+ "fuentes_revisadas": [
+  {
+   "fuente": "x-afluencia",
+   "estado": "sin_datos",
+   "nota": "5 búsquedas de posts desde las 00:00 de Madrid (sitios llenos y colas en catalán y castellano; eventos de hoy/mañana; Nadal y zonas turísticas). Ningún post válido. En la búsqueda más amplia solo se revisaron los 25 posts más recientes."
+  },
+  {
+   "fuente": "agendas-oficiales",
+   "estado": "ok",
+   "nota": "15 páginas pedidas (más de las ~10 previstas): barcelona.cat (portada y listado de Nadal, 4 fichas), agenda.cultura.gencat.cat (4 fichas), girona.cat, tarragona.cat, visitsitges.com, catalunya.com; visitbarcelona.com redirige a thisisbarcelona.com, fuera de la lista."
+  },
+  {
+   "fuente": "x-transit",
+   "estado": "sin_datos",
+   "nota": "Ningún post de @transit hoy 24/12 (desde las 00:00 Madrid hasta la revisión; cronología de la cuenta y búsqueda from:transit). El último post es del 23/12 a las 23:28 Madrid, «MANTENIMENT DE TÚNEL. Calçada tallada (Obres): C-17 | MONTCADA I REIXAC | Sentit Sud cap a BARCELONA | Punt km. 5.8-4.3 | 22:30», de ayer y fuera de zonas turísticas."
+  },
+  {
+   "fuente": "web-transit-incidencies",
+   "estado": "ok",
+   "nota": "https://cit.transit.gencat.cat carga los datos de https://cit.transit.gencat.cat/citwebjson/cit_incidents.json (dataPeticio 24/12/26 06:27:11): 143 incidencias. 2 datos de accesos al Pirineo y a estaciones de esquí: C-28 cortada por obras (estabilización de talud) en Naut Aran, y acceso cerrado a la C-16 sentido norte desde la B-402 en Guardiola de Berguedà. La evidencia son los campos de cada incidencia del listado oficial, unidos con ' | ' en el orden de las columnas."
+  },
+  {
+   "fuente": "platges-salou",
+   "estado": "fuera_de_temporada",
+   "nota": "Playas fuera de temporada (noviembre-abril)"
+  },
+  {
+   "fuente": "platges-barcelona",
+   "estado": "fuera_de_temporada",
+   "nota": "Playas fuera de temporada (noviembre-abril)"
+  },
+  {
+   "fuente": "platges-lloret",
+   "estado": "fuera_de_temporada",
+   "nota": "Playas fuera de temporada (noviembre-abril)"
+  }
+ ],
+ "datos": [
+  {
+   "fuente": "agendas-oficiales",
+   "municipio": "Bagà",
+   "metrica": "event",
+   "dia": "2026-12-24",
+   "nombre": "Festa de la Fia-faia a Bagà",
+   "impacto": "medio",
+   "evidencia": "Festa de la Fia-faia a Bagà Tradicional i Popular Nadal Rutes i Visites Festes 24/12/2026",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026110300015/festa-fia-faia-baga",
+   "observado": "2026-12-24T06:38:00+01:00"
+  },
+  {
+   "fuente": "agendas-oficiales",
+   "municipio": "Barcelona",
+   "metrica": "event",
+   "dia": "2026-12-24",
+   "nombre": "Nadal al Port",
+   "impacto": "medio",
+   "evidencia": "Nadal al Port Moll de la Fusta Des de 27/11/2026 al 06/01/2027",
+   "url": "https://www.barcelona.cat/nadal/ca/activitats/llistat/fira-nadal-al-port-99400639592",
+   "observado": "2026-12-24T06:38:00+01:00",
+   "lugar": "Moll de la Fusta"
+  },
+  {
+   "fuente": "agendas-oficiales",
+   "municipio": "Barcelona",
+   "metrica": "event",
+   "dia": "2026-12-25",
+   "nombre": "Nadal al Port",
+   "impacto": "medio",
+   "evidencia": "Nadal al Port Moll de la Fusta Des de 27/11/2026 al 06/01/2027",
+   "url": "https://www.barcelona.cat/nadal/ca/activitats/llistat/fira-nadal-al-port-99400639592",
+   "observado": "2026-12-24T06:38:00+01:00",
+   "lugar": "Moll de la Fusta"
+  },
+  {
+   "fuente": "agendas-oficiales",
+   "municipio": "Barcelona",
+   "metrica": "event",
+   "dia": "2026-12-24",
+   "nombre": "Fira de Sant Tomàs i Reis a la Gran Via",
+   "impacto": "medio",
+   "evidencia": "Fira de Sant Tomàs i Reis a la Gran Via Gran Via (entre Rocafort i Muntaner) Des de 16/12/2026 al 06/01/2027",
+   "url": "https://www.barcelona.cat/nadal/ca/activitats/llistat/fira-de-sant-tomas-i-reis-a-la-gran-via-99400017123",
+   "observado": "2026-12-24T06:38:00+01:00",
+   "lugar": "Gran Via (entre Rocafort i Muntaner)"
+  },
+  {
+   "fuente": "agendas-oficiales",
+   "municipio": "Barcelona",
+   "metrica": "event",
+   "dia": "2026-12-25",
+   "nombre": "Fira de Sant Tomàs i Reis a la Gran Via",
+   "impacto": "medio",
+   "evidencia": "Fira de Sant Tomàs i Reis a la Gran Via Gran Via (entre Rocafort i Muntaner) Des de 16/12/2026 al 06/01/2027",
+   "url": "https://www.barcelona.cat/nadal/ca/activitats/llistat/fira-de-sant-tomas-i-reis-a-la-gran-via-99400017123",
+   "observado": "2026-12-24T06:38:00+01:00",
+   "lugar": "Gran Via (entre Rocafort i Muntaner)"
+  },
+  {
+   "fuente": "agendas-oficiales",
+   "municipio": "Barcelona",
+   "metrica": "event",
+   "dia": "2026-12-24",
+   "nombre": "La Plaça de Nadal",
+   "impacto": "medio",
+   "evidencia": "La Plaça de Nadal Arts escèniques i música Del 19 al 30 de desembre D’11 a 14 h i de 17 a 20.45 h",
+   "url": "https://www.barcelona.cat/nadal/ca/activitats/llistat/la-placa-de-nadal-2026-99400661706",
+   "observado": "2026-12-24T06:38:00+01:00",
+   "lugar": "plaça de Catalunya"
+  },
+  {
+   "fuente": "agendas-oficiales",
+   "municipio": "Barcelona",
+   "metrica": "event",
+   "dia": "2026-12-24",
+   "nombre": "Fira de Consum Responsable",
+   "impacto": "bajo",
+   "evidencia": "Fira de Consum Responsable Les entitats tornen a mostrar els seus productes i a sensibilitzar sobre les bones pràctiques de consum responsable i de proximitat. On: plaça de Catalunya Quan: del 18 al 30 de desembre (excepte el 25 i 26 de desembre)",
+   "url": "https://www.barcelona.cat/nadal/ca",
+   "observado": "2026-12-24T06:38:00+01:00",
+   "lugar": "plaça de Catalunya"
+  },
+  {
+   "fuente": "agendas-oficiales",
+   "municipio": "Barcelona",
+   "metrica": "event",
+   "dia": "2026-12-24",
+   "nombre": "Nadal al Port Olímpic",
+   "impacto": "bajo",
+   "evidencia": "Nadal al Port Olímpic Quan: Del 19/12/2026 al 05/01/2027 On: Port Olímpic de Barcelona",
+   "url": "https://www.barcelona.cat/nadal/ca/activitats/llistat",
+   "observado": "2026-12-24T06:38:00+01:00",
+   "lugar": "Port Olímpic"
+  },
+  {
+   "fuente": "agendas-oficiales",
+   "municipio": "Barcelona",
+   "metrica": "event",
+   "dia": "2026-12-25",
+   "nombre": "117a Copa Nadal de Natació",
+   "impacto": "medio",
+   "evidencia": "117a Copa Nadal de Natació Passarel·la Rambla del Mar 25/12/2026",
+   "url": "https://www.barcelona.cat/nadal/ca/activitats/llistat/117a-edicio-de-la-copa-nadal-de-natacio-amb-sortida-del-portal-de-la-pau-1344180846",
+   "observado": "2026-12-24T06:38:00+01:00",
+   "lugar": "Passarel·la Rambla del Mar"
+  },
+  {
+   "fuente": "agendas-oficiales",
+   "municipio": "Girona",
+   "metrica": "event",
+   "dia": "2026-12-24",
+   "nombre": "Mercat de Nadal",
+   "impacto": "medio",
+   "evidencia": "Mercat de Nadal Nadal Tipus: Mercat Data: 27/11/26 – 05/01/27",
+   "url": "https://web2.girona.cat/agenda/cat/agenda_fitxa.php?id=44370&ta=age",
+   "observado": "2026-12-24T06:38:00+01:00",
+   "lugar": "Plaça de la Independència"
+  },
+  {
+   "fuente": "agendas-oficiales",
+   "municipio": "Peralada",
+   "metrica": "event",
+   "dia": "2026-12-25",
+   "nombre": "XLIII Pessebre Vivent de Peralada",
+   "impacto": "medio",
+   "evidencia": "XLIII Pessebre Vivent de Peralada Espectacles Tradicional i Popular Familiar Nadal Pessebres Vivents Inici: 25/12/2026 Fi: 03/01/2027",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026112500059/xliii-pessebre-vivent-de-peralada",
+   "observado": "2026-12-24T06:38:00+01:00",
+   "lugar": "Centre històric"
+  },
+  {
+   "fuente": "agendas-oficiales",
+   "municipio": "Sant Pere de Ribes",
+   "metrica": "event",
+   "dia": "2026-12-25",
+   "nombre": "Pessebre Vivent de Sant Pere de Ribes",
+   "impacto": "medio",
+   "evidencia": "Pessebre Vivent de Sant Pere de Ribes Tradicional i Popular Espectacles Familiar Nadal Pessebres Vivents Inici: 25/12/2026 Fi: 28/12/2026",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026112500018/pessebre-vivent-de-sant-pere-de-ribes",
+   "observado": "2026-12-24T06:38:00+01:00",
+   "lugar": "Clos la Plana"
+  },
+  {
+   "fuente": "agendas-oficiales",
+   "municipio": "Sant Quintí de Mediona",
+   "metrica": "event",
+   "dia": "2026-12-25",
+   "nombre": "Pessebre Vivent de Sant Quintí de Mediona",
+   "impacto": "medio",
+   "evidencia": "Pessebre Vivent de Sant Quintí de Mediona Tradicional i Popular Espectacles Familiar Nadal Pessebres Vivents Inici: 25/12/2026 Fi: 26/12/2026",
+   "url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026112500019/pessebre-vivent-de-sant-quinti-de-mediona",
+   "observado": "2026-12-24T06:38:00+01:00",
+   "lugar": "Plaça Enric Prat de la Riba"
+  },
+  {
+   "fuente": "web-transit-incidencies",
+   "municipio": "Naut Aran",
+   "metrica": "traffic",
+   "dia": "2026-12-24",
+   "nombre": "C-28 Calçada tallada",
+   "evidencia": "Estabilització de talús | Calçada tallada | C-28 41.9-45.9 | Ambdós sentits | NAUT ARAN | 02/11/26 08:00:00",
+   "url": "https://cit.transit.gencat.cat/citwebjson/cit_incidents.json",
+   "observado": "2026-12-24T06:27:11+01:00"
+  },
+  {
+   "fuente": "web-transit-incidencies",
+   "municipio": "Guardiola de Berguedà",
+   "metrica": "traffic",
+   "dia": "2026-12-24",
+   "nombre": "B-402 TANCAT ACCÉS A LA C-16 SENTIT NORD",
+   "evidencia": "Treballs de manteniment | Calçada restringida | B-402 1-2 | Nord | GUARDIOLA DE BERGUEDÀ | 13/10/26 08:00:00 | TANCAT ACCÉS A LA C-16 SENTIT NORD ",
+   "url": "https://cit.transit.gencat.cat/citwebjson/cit_incidents.json",
+   "observado": "2026-12-24T06:27:11+01:00"
+  }
+ ],
+ "fuentes_nuevas": [
+  {
+   "url": "https://thisisbarcelona.com/",
+   "que_publica": "Agenda de eventos con fecha de Barcelona y alrededores (hoy muestra la Fia-Faia de Bagà y la Copa Nadal)",
+   "por_que": "visitbarcelona.com, que está en la lista, redirige ahora a este dominio"
+  }
+ ],
+ "notas": "ta-afluencia-x: Descartados: posts de @MessiesBcn publicados pasada la medianoche sobre conciertos ya celebrados, noticias de medios y reventa de entradas para otras fechas. | ta-agendas: Descartados: Tarragona, Fira de Nadal (acabó el 23/12); Girona, Mercat de Nadal el 25 (la página dice cerrado 25 y 26); La Plaça de Nadal el 25 (el rango la incluye, pero no se pudo ver el programa de ese día); Fira de Consum Responsable el 25 (excluido por la página); Nadal al Port Olímpic el 25 (sin horario de ese día comprobado); Vic ('à certaines dates', sin días concretos); Sitges (la agenda muestra la fecha de hoy junto a eventos antiguos). La ficha de la Copa Nadal da 25/12/2026 como fecha, aunque el horario dice 'Dijous' y el 25 es viernes. Evidencias copiadas del texto visible (HTML sin etiquetas, espacios normalizados). | ta-trafico: Cambios respecto a ayer 23/12: ya no figuran las afectaciones por nieve (C-28 cortada en el Port de la Bonaigua por riesgo de aludes, cadenas en la C-28, C-142b, C-147, L-500, L-501 y N-260, BV-4031 cortada en el Coll de la Creueta, GI-400 cortada en Toses). Descartados de la web: boira molt densa en la AP-2 entre Castelldans y Juneda (desde hoy 05:49, velocidad máxima 60 km/h y un carril cortado), sin retención ni corte de calzada y fuera de accesos turísticos; BV-4023 en Nou de Berguedà (acceso exclusivo vecinos viernes y sábado); cortes por obras fuera de accesos turísticos (A-2 en Jorba, BV-4608 en Sant Hipòlit de Voltregà, BV-1604 en Parets del Vallès, T-2021 en la Ràpita de 8 a 18 h) y la B-20 en Barcelona con corte total nocturno. En zonas del Pirineo y la costa (Ribes de Freser, Planoles, Puigcerdà, Campelles, Talarn, Llavorsí, la Pobla de Lillet, Roses, el Port de la Selva, Begur, Palafrugell, Castell-Platja d'Aro, l'Ametlla de Mar, entre otras) solo hay obras con calzada restringida, sin corte ni retención. Ninguna incidencia anuncia afecciones para mañana 25/12. Sin operaciones salida/retorno ni dispositivos por eventos en ninguna de las dos fuentes."
+}
