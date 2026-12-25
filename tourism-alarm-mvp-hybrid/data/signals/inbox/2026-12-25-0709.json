@@ -1,0 +1,575 @@
+{
+  "delivery": "2026-12-25-0709",
+  "processed_at": "2026-12-25T06:45:43.943Z",
+  "run_at": "2026-12-25T06:08:36.000Z",
+  "valid": true,
+  "problems": [],
+  "accepted": [
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "80193",
+      "metric": "event",
+      "valid_for": "2026-12-25",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Nadal al Port Moll de la Fusta Des de 27/11/2026 al 06/01/2027 […] Cada dia d'11.00 h a 23.00 h",
+        "place": "Moll de la Fusta",
+        "name": "Nadal al Port",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://www.barcelona.cat/nadal/ca/activitats/llistat/fira-nadal-al-port-99400639592",
+      "observed_at": "2026-12-25T05:39:28.000Z",
+      "dedup_key": "f0f72e3bdbc0bde6d040dde7"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "80193",
+      "metric": "event",
+      "valid_for": "2026-12-26",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Nadal al Port Moll de la Fusta Des de 27/11/2026 al 06/01/2027 […] Cada dia d'11.00 h a 23.00 h",
+        "place": "Moll de la Fusta",
+        "name": "Nadal al Port",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://www.barcelona.cat/nadal/ca/activitats/llistat/fira-nadal-al-port-99400639592",
+      "observed_at": "2026-12-25T05:39:28.000Z",
+      "dedup_key": "f528d4bb119859f59e139a7b"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "80193",
+      "metric": "event",
+      "valid_for": "2026-12-25",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "117a Copa Nadal de Natació Passarel·la Rambla del Mar 25/12/2026",
+        "place": "Passarel·la Rambla del Mar",
+        "name": "117a Copa Nadal de Natació",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://www.barcelona.cat/nadal/ca/activitats/llistat/117a-edicio-de-la-copa-nadal-de-natacio-amb-sortida-del-portal-de-la-pau-1344180846",
+      "observed_at": "2026-12-25T05:39:28.000Z",
+      "dedup_key": "9c3b2d299403b0404cf77299"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "80193",
+      "metric": "event",
+      "valid_for": "2026-12-26",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Concert de Sant Esteve Palau de la Música Catalana 26/12/2026",
+        "place": "Palau de la Música Catalana",
+        "name": "Concert de Sant Esteve",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://www.barcelona.cat/nadal/ca/activitats/llistat/concert-de-sant-esteve-a-carrec-dels-cors-de-l-orfeo-catala-i-cor-de-cambra-del-palau-99400496314",
+      "observed_at": "2026-12-25T05:39:28.000Z",
+      "dedup_key": "f71b6fd85cf3d10967157a27"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "80193",
+      "metric": "event",
+      "valid_for": "2026-12-25",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Concert de \"Hip Horns Brass Collective\" La Plaça de Catalunya Des de 25/12/2026 al 26/12/2026 […] 25 desembre i 26 desembre a les 18.45 h",
+        "place": "Plaça de Catalunya",
+        "name": "Concert de \"Hip Horns Brass Collective\"",
+        "impact": "bajo"
+      },
+      "method": "measured",
+      "source_url": "https://www.barcelona.cat/nadal/ca/activitats/llistat/concert-de-hip-horns-brass-collective-99400470402",
+      "observed_at": "2026-12-25T05:39:28.000Z",
+      "dedup_key": "fe6f8d4a8389d82c1be24df5"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "80193",
+      "metric": "event",
+      "valid_for": "2026-12-26",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Concert de \"Hip Horns Brass Collective\" La Plaça de Catalunya Des de 25/12/2026 al 26/12/2026 […] 25 desembre i 26 desembre a les 18.45 h",
+        "place": "Plaça de Catalunya",
+        "name": "Concert de \"Hip Horns Brass Collective\"",
+        "impact": "bajo"
+      },
+      "method": "measured",
+      "source_url": "https://www.barcelona.cat/nadal/ca/activitats/llistat/concert-de-hip-horns-brass-collective-99400470402",
+      "observed_at": "2026-12-25T05:39:28.000Z",
+      "dedup_key": "14b40d1f1db31143b0c06a15"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "80193",
+      "metric": "event",
+      "valid_for": "2026-12-26",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "‘Natalis’: Nadal al Poble Espanyol Poble Espanyol de Barcelona Des de 28/11/2026 al 04/01/2027 […] 26 desembre de 16.00 h a 20.00 h",
+        "place": "Poble Espanyol",
+        "name": "‘Natalis’: Nadal al Poble Espanyol",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://www.barcelona.cat/nadal/ca/activitats/llistat/aventura-immersiva-natalis-99400470348",
+      "observed_at": "2026-12-25T05:39:28.000Z",
+      "dedup_key": "bfa09b0a45e664f58192be01"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "80193",
+      "metric": "event",
+      "valid_for": "2026-12-25",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Fira de Sant Tomàs i Reis a la Gran Via Quan: Del 16/12/2026 al 06/01/2027 On: Gran Via (entre Rocafort i Muntaner)",
+        "place": "Gran Via (entre Rocafort i Muntaner)",
+        "name": "Fira de Sant Tomàs i Reis a la Gran Via",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://www.barcelona.cat/nadal/ca/activitats/llistat",
+      "observed_at": "2026-12-25T05:39:28.000Z",
+      "dedup_key": "954b97c5604116bd002ffdb7"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "80193",
+      "metric": "event",
+      "valid_for": "2026-12-26",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Fira de Sant Tomàs i Reis a la Gran Via Quan: Del 16/12/2026 al 06/01/2027 On: Gran Via (entre Rocafort i Muntaner)",
+        "place": "Gran Via (entre Rocafort i Muntaner)",
+        "name": "Fira de Sant Tomàs i Reis a la Gran Via",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://www.barcelona.cat/nadal/ca/activitats/llistat",
+      "observed_at": "2026-12-25T05:39:28.000Z",
+      "dedup_key": "f597fad4bd2aa8f22f526250"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "170486",
+      "metric": "event",
+      "valid_for": "2026-12-25",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Pessebre Vivent de Castell d'Aro Tradicional i Popular Espectacles Familiar Nadal Pessebres Vivents Fins a: 01/01/2027 […] Dates i horari Inici: 19/12/2026 Fi: 01/01/2027 Horari: Dissabte 19, diumenge 20, divendres 25 (Nadal), dissabte 26 (Sant Esteve) i diumenge 27 de desembre i divendres 1 de gener (Cap d'Any): 19 h",
+        "place": "Nucli antic i vall de la Coma de Castell d'Aro",
+        "name": "Pessebre Vivent de Castell d'Aro",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026111900032/pessebre-vivent-de-castell-d-aro",
+      "observed_at": "2026-12-25T05:39:28.000Z",
+      "dedup_key": "5ba677bb0edcabd393816dc1"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "170486",
+      "metric": "event",
+      "valid_for": "2026-12-26",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Pessebre Vivent de Castell d'Aro Tradicional i Popular Espectacles Familiar Nadal Pessebres Vivents Fins a: 01/01/2027 […] Dates i horari Inici: 19/12/2026 Fi: 01/01/2027 Horari: Dissabte 19, diumenge 20, divendres 25 (Nadal), dissabte 26 (Sant Esteve) i diumenge 27 de desembre i divendres 1 de gener (Cap d'Any): 19 h",
+        "place": "Nucli antic i vall de la Coma de Castell d'Aro",
+        "name": "Pessebre Vivent de Castell d'Aro",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026111900032/pessebre-vivent-de-castell-d-aro",
+      "observed_at": "2026-12-25T05:39:28.000Z",
+      "dedup_key": "4986cb7fad554c148ed8e0b4"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "171328",
+      "metric": "event",
+      "valid_for": "2026-12-25",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "XLIII Pessebre Vivent de Peralada Espectacles Tradicional i Popular Familiar Nadal Pessebres Vivents Fins a: 03/01/2027 […] Dates i horari Inici: 25/12/2026 Fi: 03/01/2027 Horari: Dies 25 (divendres, Nadal), 26 (dissabte, Sant Esteve) i 27 de desembre (diumenge) i 1 (divendres, Cap d'Any), 2 (dissabte) i 3 de gener (diumenge): 18.30 h",
+        "place": "Centre històric",
+        "name": "XLIII Pessebre Vivent de Peralada",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026112500059/xliii-pessebre-vivent-de-peralada",
+      "observed_at": "2026-12-25T05:39:28.000Z",
+      "dedup_key": "334c6a17e8d6f32fe6f27692"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "171328",
+      "metric": "event",
+      "valid_for": "2026-12-26",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "XLIII Pessebre Vivent de Peralada Espectacles Tradicional i Popular Familiar Nadal Pessebres Vivents Fins a: 03/01/2027 […] Dates i horari Inici: 25/12/2026 Fi: 03/01/2027 Horari: Dies 25 (divendres, Nadal), 26 (dissabte, Sant Esteve) i 27 de desembre (diumenge) i 1 (divendres, Cap d'Any), 2 (dissabte) i 3 de gener (diumenge): 18.30 h",
+        "place": "Centre històric",
+        "name": "XLIII Pessebre Vivent de Peralada",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026112500059/xliii-pessebre-vivent-de-peralada",
+      "observed_at": "2026-12-25T05:39:28.000Z",
+      "dedup_key": "7aa4590f47debfc6751c9fcd"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "82830",
+      "metric": "event",
+      "valid_for": "2026-12-25",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "55è Pessebre Vivent d'Osona a Tona Tradicional i Popular Espectacles Familiar Nadal Pessebres Vivents Fins a: 10/01/2027 […] Dates i horari Inici: 20/12/2026 Fi: 10/01/2027 Horari: 20 de desembre: de 18 a 19.30 h 25, 26 i 27 de desembre, 1 i 3 de gener: de 18 a 20 h 6 i 10 de gener: de 18 a 19.30 h",
+        "place": "Pessebre Vivent d'Osona",
+        "name": "55è Pessebre Vivent d'Osona a Tona",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026112500021/tona-55-pessebre-vivent-d-osona",
+      "observed_at": "2026-12-25T05:39:28.000Z",
+      "dedup_key": "fc50ec85981cb22cc282f852"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "82830",
+      "metric": "event",
+      "valid_for": "2026-12-26",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "55è Pessebre Vivent d'Osona a Tona Tradicional i Popular Espectacles Familiar Nadal Pessebres Vivents Fins a: 10/01/2027 […] Dates i horari Inici: 20/12/2026 Fi: 10/01/2027 Horari: 20 de desembre: de 18 a 19.30 h 25, 26 i 27 de desembre, 1 i 3 de gener: de 18 a 20 h 6 i 10 de gener: de 18 a 19.30 h",
+        "place": "Pessebre Vivent d'Osona",
+        "name": "55è Pessebre Vivent d'Osona a Tona",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026112500021/tona-55-pessebre-vivent-d-osona",
+      "observed_at": "2026-12-25T05:39:28.000Z",
+      "dedup_key": "d448c96fcac1a48966d3c48e"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "82310",
+      "metric": "event",
+      "valid_for": "2026-12-25",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Pessebre Vivent de Sant Pere de Ribes Tradicional i Popular Espectacles Familiar Nadal Pessebres Vivents Fins a: 28/12/2026 […] Dates i horari Inici: 25/12/2026 Fi: 28/12/2026 Horari: 25 de desembre: a partir de les 18.30 h 26 de desembre: a partir de les 18 h 27 i 28 de desembre: a partir de les 17.45 h Les sessions es faran cada 30 minuts i la durada aproximada de cada representació serà de 90 minuts.",
+        "place": "Clos la Plana",
+        "name": "Pessebre Vivent de Sant Pere de Ribes",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026112500018/pessebre-vivent-de-sant-pere-de-ribes",
+      "observed_at": "2026-12-25T05:39:28.000Z",
+      "dedup_key": "483cdc8f54b2067505b28b6c"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "82310",
+      "metric": "event",
+      "valid_for": "2026-12-26",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Pessebre Vivent de Sant Pere de Ribes Tradicional i Popular Espectacles Familiar Nadal Pessebres Vivents Fins a: 28/12/2026 […] Dates i horari Inici: 25/12/2026 Fi: 28/12/2026 Horari: 25 de desembre: a partir de les 18.30 h 26 de desembre: a partir de les 18 h 27 i 28 de desembre: a partir de les 17.45 h Les sessions es faran cada 30 minuts i la durada aproximada de cada representació serà de 90 minuts.",
+        "place": "Clos la Plana",
+        "name": "Pessebre Vivent de Sant Pere de Ribes",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026112500018/pessebre-vivent-de-sant-pere-de-ribes",
+      "observed_at": "2026-12-25T05:39:28.000Z",
+      "dedup_key": "c9dae9569099875d6ac170da"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "82093",
+      "metric": "event",
+      "valid_for": "2026-12-25",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "60è Pessebre Vivent de Sant Fost de Campsentelles Tradicional i Popular Espectacles Familiar Nadal Pessebres Vivents Fins a: 10/01/2027 […] Dates i horari Inici: 13/12/2026 Fi: 10/01/2027 Horari: 13, 19, 20, 25, 26 i 27 de desembre 1, 3, 6 i 10 de gener",
+        "place": "Sant Fost de Campsentelles",
+        "name": "60è Pessebre Vivent de Sant Fost de Campsentelles",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026112500017/60-pessebre-vivent-de-sant-fost-de-campsentelles",
+      "observed_at": "2026-12-25T05:39:28.000Z",
+      "dedup_key": "7c4e6bdccf408595edc1726e"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "82093",
+      "metric": "event",
+      "valid_for": "2026-12-26",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "60è Pessebre Vivent de Sant Fost de Campsentelles Tradicional i Popular Espectacles Familiar Nadal Pessebres Vivents Fins a: 10/01/2027 […] Dates i horari Inici: 13/12/2026 Fi: 10/01/2027 Horari: 13, 19, 20, 25, 26 i 27 de desembre 1, 3, 6 i 10 de gener",
+        "place": "Sant Fost de Campsentelles",
+        "name": "60è Pessebre Vivent de Sant Fost de Campsentelles",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026112500017/60-pessebre-vivent-de-sant-fost-de-campsentelles",
+      "observed_at": "2026-12-25T05:39:28.000Z",
+      "dedup_key": "fc5e0c83e698a1377525f260"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "170160",
+      "metric": "event",
+      "valid_for": "2026-12-25",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "El Pessebre de Bàscara Tradicional i Popular Espectacles Nadal Familiar Pessebres Vivents Fins a: 03/01/2027 […] Dates i horari Inici: 20/12/2026 Fi: 03/01/2027 Horari: Diumenge 20, divendres 25 (Nadal), dissabte 26 (Sant Esteve) i diumenge 27 de desembre: 19 h Divendres 1 (Cap d'Any), dissabte 2 i diumenge 3 de gener: 19 h",
+        "place": "Nucli antic i voltants del riu Fluvià",
+        "name": "El Pessebre de Bàscara",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026111000014/el-pessebre-de-bascara",
+      "observed_at": "2026-12-25T05:39:28.000Z",
+      "dedup_key": "0c23d505cf9ccb79c16f8123"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "170160",
+      "metric": "event",
+      "valid_for": "2026-12-26",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "El Pessebre de Bàscara Tradicional i Popular Espectacles Nadal Familiar Pessebres Vivents Fins a: 03/01/2027 […] Dates i horari Inici: 20/12/2026 Fi: 03/01/2027 Horari: Diumenge 20, divendres 25 (Nadal), dissabte 26 (Sant Esteve) i diumenge 27 de desembre: 19 h Divendres 1 (Cap d'Any), dissabte 2 i diumenge 3 de gener: 19 h",
+        "place": "Nucli antic i voltants del riu Fluvià",
+        "name": "El Pessebre de Bàscara",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026111000014/el-pessebre-de-bascara",
+      "observed_at": "2026-12-25T05:39:28.000Z",
+      "dedup_key": "b2becb04bd3ef109dfe7a8d2"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "171241",
+      "metric": "event",
+      "valid_for": "2026-12-26",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "XXXIX Pessebre Vivent de Pals Espectacles Tradicional i Popular Familiar Nadal Pessebres Vivents Inici: 26/12/2026 Fi: 03/01/2027 […] Dates i horari Inici: 26/12/2026 Fi: 03/01/2027 Horari: Dies 26 (dissabte, Sant Esteve) i 27 de desembre (diumenge) i 1 (divendres, Cap d'Any) i 3 de gener (diumenge): de 18 a 19.30 h",
+        "place": "Nucli antic",
+        "name": "XXXIX Pessebre Vivent de Pals",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026111900036/xxxix-pessebre-vivent-de-pals",
+      "observed_at": "2026-12-25T05:39:28.000Z",
+      "dedup_key": "79e270382a332396eb432c3b"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "82981",
+      "metric": "event",
+      "valid_for": "2026-12-26",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Fira d'Artesania de Nadal de Vic Tradicional i Popular Fires i Mercats Familiar Nadal Fins a: 04/01/2027 […] Dates i horari Inici: 05/12/2026 Fi: 04/01/2027 Horari: de 10 a 21 h",
+        "place": "Plaça Major",
+        "name": "Fira d'Artesania de Nadal de Vic",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026110300029/fira-artesania-nadal-vic",
+      "observed_at": "2026-12-25T05:39:28.000Z",
+      "dedup_key": "4950af9051ad5abb99f70d96"
+    },
+    {
+      "source_id": "grok:web-transit-incidencies",
+      "scope": "municipality",
+      "municipality_id": "250254",
+      "metric": "traffic",
+      "valid_for": "2026-12-25",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Estabilització de talús | Calçada tallada | C-28 41.9-45.9 | Ambdós sentits | NAUT ARAN | 02/11/26 08:00:00",
+        "description": "C-28 Calçada tallada"
+      },
+      "method": "measured",
+      "source_url": "https://cit.transit.gencat.cat/citwebjson/cit_incidents.json",
+      "observed_at": "2026-12-25T05:28:12.000Z",
+      "dedup_key": "d3da144dfdc0892d675e5929"
+    },
+    {
+      "source_id": "grok:web-transit-incidencies",
+      "scope": "municipality",
+      "municipality_id": "80996",
+      "metric": "traffic",
+      "valid_for": "2026-12-25",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Treballs de manteniment | Calçada restringida | B-402 1-2 | Nord | GUARDIOLA DE BERGUEDÀ | 13/10/26 08:00:00 | TANCAT ACCÉS A LA C-16 SENTIT NORD",
+        "description": "B-402 TANCAT ACCÉS A LA C-16 SENTIT NORD"
+      },
+      "method": "measured",
+      "source_url": "https://cit.transit.gencat.cat/citwebjson/cit_incidents.json",
+      "observed_at": "2026-12-25T05:28:12.000Z",
+      "dedup_key": "1d1303349fac6d828f74ff6e"
+    },
+    {
+      "source_id": "grok:x-afluencia",
+      "scope": "municipality",
+      "municipality_id": "80193",
+      "metric": "event",
+      "valid_for": "2026-12-25",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "La Copa Nadal cumple 117 ediciones en el Port Vell de Barcelona\n200 metros en aguas abiertas desde las 11.00, con Guillem Pujol, 12 veces ganador, y Laura Rodríguez entre los inscritos.\nhttps://t.co/HukPkacy7d\n#CopaNadal #Natación #Barcelona",
+        "place": "Port Vell",
+        "name": "117a Copa Nadal de natación en el Port Vell",
+        "impact": "bajo"
+      },
+      "method": "estimated",
+      "source_url": "https://x.com/EnOndaonline/status/2136325468160745982",
+      "observed_at": "2026-12-25T05:36:04.000Z",
+      "dedup_key": "63d0bfe95608d9b25a891c98"
+    }
+  ],
+  "rejected": [],
+  "sources_checked": [
+    {
+      "fuente": "x-afluencia",
+      "estado": "ok",
+      "nota": "5 búsquedas de posts desde las 00:00 de Madrid (sitios llenos, zonas turísticas y Pirineo, y eventos de Nadal de hoy/mañana). 1 evento válido; ningún post válido sobre sitios llenos. En la búsqueda de zonas turísticas solo se revisaron los 25 posts más recientes."
+    },
+    {
+      "fuente": "agendas-oficiales",
+      "estado": "ok",
+      "nota": "30 peticiones (más de las ~10 previstas): 13 fichas abiertas y 8 consultas al listado de agenda.cultura.gencat.cat, más barcelona.cat (portada y listados de Nadal). Hoy no se han mirado girona.cat, tarragona.cat, visitsitges.com, catalunya.com ni diba.cat."
+    },
+    {
+      "fuente": "x-transit",
+      "estado": "sin_datos",
+      "nota": "1 post de @transit hoy 25/12 (desde las 00:00 Madrid hasta la revisión; cronología de la cuenta y búsqueda from:transit): a las 06:02 Madrid, «BOIRA. Boira molt densa (Meteorologia): AP-2 | CASTELLDANS | Sentit Ambdós sentits cap a VELOCITAT MÀXIMA AL TRAM 60 KM/H - UN CARRIL TALLAT | Punt km. 154-160.​1 | 05:56» (https://x.com/transit/status/2136326660228260010). Es boira molt densa en la AP-2 en Castelldans, sin retención ni corte de calzada y fuera de accesos a zonas turísticas (costa, Pirineo, estaciones de esquí). Nada sobre operaciones salida/retorno, cortes en accesos turísticos ni dispositivos por eventos."
+    },
+    {
+      "fuente": "web-transit-incidencies",
+      "estado": "ok",
+      "nota": "https://cit.transit.gencat.cat carga los datos de https://cit.transit.gencat.cat/citwebjson/cit_incidents.json (dataPeticio 25/12/26 06:28:12): 135 incidencias. 2 datos de accesos al Pirineo y a estaciones de esquí: C-28 cortada por obras (estabilización de talud) en Naut Aran, y acceso cerrado a la C-16 sentido norte desde la B-402 en Guardiola de Berguedà. La evidencia son los campos de cada incidencia del listado oficial, unidos con ' | ' en el orden de las columnas."
+    },
+    {
+      "fuente": "platges-salou",
+      "estado": "fuera_de_temporada",
+      "nota": "Playas fuera de temporada (noviembre-abril)"
+    },
+    {
+      "fuente": "platges-barcelona",
+      "estado": "fuera_de_temporada",
+      "nota": "Playas fuera de temporada (noviembre-abril)"
+    },
+    {
+      "fuente": "platges-lloret",
+      "estado": "fuera_de_temporada",
+      "nota": "Playas fuera de temporada (noviembre-abril)"
+    }
+  ],
+  "proposed_sources": [],
+  "notes": "ta-afluencia-x: El post de la Copa Nadal no dice la fecha; el artículo que enlaza (enonda.es) confirma que es este viernes 25 de diciembre a las 11:00. Lo publica un medio, así que solo se usa como aviso del evento, no de afluencia. Descartados: menciones a la Sagrada Familia de Gaza y a La Molina de Lima, y conversaciones sin relación con la afluencia. | ta-agendas: Las evidencias son texto visible de la página (sin etiquetas, espacios normalizados); « […] » separa dos trozos literales de la misma página. Vistos en el listado de la agenda de Cultura para el 26 (varios también el 25), pero sin abrir su ficha, así que no van en datos: pessebres vivents de Brunyola, Llers, Martorelles, els Prats de Rei, Joanetes, Maçanet de la Selva, Celrà, Fornells de la Selva, Fonollosa (Nit Viva), Calonge, Fontcoberta, Vilablareix, Ardèvol y Sant Guim de la Plana. Descartados: Corbera de Llobregat, Torres de Fals, les Gunyoles y la Pobla de Montornès (el listado no concreta qué días hay función); Vic el 25 y Nadal al Port Olímpic (sin confirmar que abran ese día); Natalis el 25 (la página dice cerrado). La ficha de la Copa Nadal da 25/12/2026, aunque el horario dice 'Dijous' y el 25 es viernes. La Fira de Sant Tomàs se apoya solo en el rango de fechas del listado. Método útil: el listado de agenda.cultura.gencat.cat carga por /services/agenda/resultsList.json y filtra por 'avuiDema' y categoría. | ta-trafico: Sin cambios respecto a ayer 24/12 en los cortes de accesos al Pirineo: siguen la C-28 cortada por obras en Naut Aran y el acceso cerrado a la C-16 sentido norte desde la B-402 en Guardiola de Berguedà. Descartados de la web: boira densa en la A-2 entre Lleida y Castellnou de Seana (desde hoy 01:21) y en la AP-2 entre Castelldans y Juneda (desde hoy 03:57, velocidad máxima 80 km/h), sin retención ni corte de calzada y fuera de accesos turísticos; «Circulació intensa» en el acceso de la AP-7 a la A-2 en el Papiol (desde el 24/12 15:53, un carril tallat), tráfico del área metropo",
+  "stats": {
+    "received": 26,
+    "accepted": 26,
+    "rejected": 0,
+    "by_source": {
+      "grok:agendas-oficiales": 23,
+      "grok:web-transit-incidencies": 2,
+      "grok:x-afluencia": 1
+    }
+  }
+}
