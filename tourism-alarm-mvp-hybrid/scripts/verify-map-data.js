@@ -156,10 +156,13 @@ async function verifyFile(path, geoIds) {
   const wrongInland = knownInland.filter(name => coastal.some(m => m.name === name));
   check(wrongInland.length === 0, `${path}: marca como costeros a ${wrongInland.join(', ')}`);
 
-  // 4. Cordura: los destinos con más plazas deben salir arriba en agosto.
+  // 4. Cordura: los grandes destinos deben salir llenos en agosto. Se calcula
+  //    aquí con la fórmula vigente en vez de leer `monthly_intensity`, que en
+  //    un snapshot antiguo puede venir de la escala anterior.
+  const inMonth = (m, month) => intensityFor(m, m.occupancy?.[month] ?? 0);
   const august = [...municipalities]
-    .sort((a, b) => (b.monthly_intensity?.[8] ?? 0) - (a.monthly_intensity?.[8] ?? 0))
-    .slice(0, 10)
+    .sort((a, b) => inMonth(b, 8) - inMonth(a, 8))
+    .slice(0, 30)
     .map(m => m.name);
 
   console.log(`   top agosto: ${august.slice(0, 5).join(', ')}`);
@@ -179,13 +182,16 @@ async function verifyFile(path, geoIds) {
     const summer = intensityFor(salouDaily, occupancyOnDay(curve, 227));
     console.log(`   Salou (curva diaria): 20 ene ${(winter * 100).toFixed(0)}% → 15 ago ${(summer * 100).toFixed(0)}%`);
     check(summer > winter, `${path}: la curva diaria de Salou no sube en verano`);
+    // El fallo que corrigió esta escala: Salou salía "alta" con el 5% lleno.
+    check(winter < 0.2, `${path}: Salou sale al ${(winter * 100).toFixed(0)}% en enero, con casi todo cerrado`);
+    check(summer > 0.6, `${path}: Salou sale solo al ${(summer * 100).toFixed(0)}% en agosto`);
   }
 
   // 6. Variación estacional real: agosto debe superar a enero en la costa.
   const salou = municipalities.find(m => m.name === 'Salou');
-  if (salou?.monthly_intensity) {
-    const jan = salou.monthly_intensity[1] ?? salou.monthly_intensity['1'];
-    const aug = salou.monthly_intensity[8] ?? salou.monthly_intensity['8'];
+  if (salou?.occupancy) {
+    const jan = inMonth(salou, 1);
+    const aug = inMonth(salou, 8);
     console.log(`   Salou: enero ${(jan * 100).toFixed(0)}% → agosto ${(aug * 100).toFixed(0)}%`);
     check(aug > jan, `${path}: Salou no muestra estacionalidad (enero ${jan}, agosto ${aug})`);
   }

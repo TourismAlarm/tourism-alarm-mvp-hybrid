@@ -446,7 +446,7 @@ async function main() {
     .sort((a, b) => b.i - a.i)
     .slice(0, 8);
 
-  console.log('\n🔝 Mayor presión hoy:');
+  console.log('\n🔝 Mayor afluencia hoy:');
   for (const { m, i } of top) {
     console.log(
       `   ${m.name.padEnd(24)} ${(i * 100).toFixed(0).padStart(3)}%` +

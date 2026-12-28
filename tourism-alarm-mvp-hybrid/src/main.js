@@ -8,7 +8,7 @@ import { loadTourismData, DataLoadError } from './data/fetchData.js';
 import { fetchForecast, crowdFactor, beachScore, describeWeather } from './data/weather.js';
 import { createMunicipalityLayer } from './map/municipalityLayer.js';
 import {
-  LEVELS, levelFor, occupancyOnDay, clamp, daytripPressure, combinedPressure
+  LEVELS, levelFor, occupancyOnDay, applyDayFactor, daytripPressure, combinedPressure
 } from './lib/pressure.js';
 import { calendarFactor, dayOfYear } from './lib/calendar.js';
 import { applySignals, indexSignals, CONFIDENCE_LABELS } from './lib/signals.js';
@@ -77,9 +77,10 @@ function weatherFor(municipality, day) {
 }
 
 /**
- * Presión turística de un municipio en el día seleccionado.
+ * Afluencia de cada municipio en el día seleccionado: la mayor de
  *
- * capacidad real × ocupación estacional × calendario × meteorología
+ *   alojamiento: ocupación del mes × calendario, según su peso turístico
+ *   excursión:   cercanía × temporada × calendario × meteorología
  */
 function computeIntensities() {
   const { data, day } = state;
@@ -105,21 +106,22 @@ function computeIntensities() {
     const curve = municipality.occupancy || data.occupancy_by_brand?.[municipality.brand];
     const seasonal = occupancyOnDay(curve, doy);
     const weather = weatherFor(municipality, day);
-    const dayFactor = calendar.factor * crowdFactor(weather);
 
-    // Ocupación estimada por el modelo, antes de cualquier dato real.
-    const estimated = clamp(seasonal * dayFactor, 0.02, 1);
+    // Ocupación estimada por el modelo, antes de cualquier dato real. El
+    // tiempo no entra aquí: quien ya tiene la reserva no la anula porque
+    // llueva, y el frío del invierno ya está en la media del mes.
+    const estimated = applyDayFactor(seasonal, calendar.factor);
 
     // Si hay señales aprobadas, corrigen la ocupación estimada.
     const signals = signalsByMunicipality.get(municipality.id) || [];
     const resolved = applySignals(municipality, estimated, signals);
 
-    // Turismo que pernocta: plazas del IDESCAT × ocupación resultante.
+    // Turismo que pernocta: ocupación resultante × peso turístico.
     const overnight = resolved.intensity;
 
     // Turismo de día: no aparece en ninguna estadística de alojamiento, pero
     // es lo que llena las playas cercanas a Barcelona.
-    const daytrip = daytripPressure(municipality, seasonal, dayFactor);
+    const daytrip = daytripPressure(municipality, seasonal, calendar.factor * crowdFactor(weather));
 
     state.intensities.set(municipality.id, combinedPressure(overnight, daytrip));
     state.breakdown.set(municipality.id, { overnight, daytrip });
@@ -463,13 +465,13 @@ function popupHtml(municipality) {
        </dl>`
     : '<p class="no-data">Sin plazas de alojamiento en el IDESCAT.</p>';
 
-  // Se muestran las dos componentes en vez de afirmar cuál manda: así se ve
-  // qué parte es dato del IDESCAT y qué parte es estimación.
+  // Se muestran las dos componentes en vez de afirmar cuál manda. Las dos son
+  // estimaciones para ese día; ninguna es una cifra publicada por el IDESCAT.
   const parts = state.breakdown.get(municipality.id) || { overnight: 0, daytrip: 0 };
   const split = municipality.coastal
     ? `<p class="no-data">
-         Pernocta ${(parts.overnight * 100).toFixed(0)}% (IDESCAT) ·
-         excursión ${(parts.daytrip * 100).toFixed(0)}% (estimado)
+         Alojamientos ${(parts.overnight * 100).toFixed(0)}% ·
+         playa de ida y vuelta ${(parts.daytrip * 100).toFixed(0)}%
        </p>`
     : '';
 
@@ -481,7 +483,7 @@ function popupHtml(municipality) {
     .map(source => `<a href="${source.url}" target="_blank" rel="noopener">${source.source_id}</a>`)
     .join(' · ');
 
-  // El color mide saturación ABSOLUTA. Cuando además hay una medición, se
+  // El color mide cómo de lleno está. Cuando además hay una medición, se
   // muestra aparte cuánto se desvía de lo normal para ese día: son dos
   // preguntas distintas ("¿estará lleno?" y "¿está más vacío que de
   // costumbre?") y mezclarlas en un solo número las estropea las dos.
@@ -502,9 +504,9 @@ function popupHtml(municipality) {
   // De dónde sale la curva de ocupación: medida para este municipio, para su
   // marca turística, o deducida de las pernoctaciones.
   const OCCUPANCY_ORIGIN = {
-    municipio: 'Base: ocupación que mide el INE en este municipio',
-    marca: `Base: ocupación que mide el INE en ${municipality.brand}`,
-    pernoctaciones: 'Base: ocupación deducida de las pernoctaciones (IDESCAT)'
+    municipio: 'Estimado con datos mensuales del INE de este municipio',
+    marca: `Estimado con datos del INE para ${municipality.brand}`,
+    pernoctaciones: 'Estimado con las pernoctaciones del IDESCAT'
   };
   const origin = OCCUPANCY_ORIGIN[municipality.occupancy_source];
 
@@ -521,7 +523,7 @@ function popupHtml(municipality) {
       <div class="muni-where">${where}</div>
       ${forecast}
       <div class="level" style="background:${level.color}">
-        Afluencia ${level.label.toLowerCase()} · ${(intensity * 100).toFixed(0)}%
+        Afluencia estimada ${level.label.toLowerCase()} · ${(intensity * 100).toFixed(0)}%
       </div>
       ${capacity}
       ${split}
@@ -539,7 +541,7 @@ function renderFreshness() {
   const asOf = state.data?.signals?.as_of;
 
   if (!asOf) {
-    box.textContent = 'Solo modelo · sin datos de agentes';
+    box.textContent = 'Estimación · sin avisos de hoy';
     box.dataset.state = 'model';
     return;
   }
@@ -551,7 +553,7 @@ function renderFreshness() {
       ? `hace ${Math.round(ageHours)} h`
       : `hace ${Math.round(ageHours / 24)} d`;
 
-  box.textContent = `Datos de agentes · ${age}`;
+  box.textContent = `Estimación · con avisos de ${age}`;
   box.dataset.state = ageHours < 12 ? 'fresh' : ageHours < 48 ? 'aging' : 'stale';
 }
 
