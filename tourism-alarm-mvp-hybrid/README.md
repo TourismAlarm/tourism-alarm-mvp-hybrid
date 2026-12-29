@@ -360,6 +360,16 @@ Límites que quedan:
 - Un municipio sin dato propio hereda la curva de su marca, aunque su
   temporada sea otra.
 
+## Privacidad y visitas
+
+- `privacidad.html` y `aviso-legal.html` son los textos públicos; el contacto está
+  en `/aviso-legal#contacto`. `npm run test:legal` falla si el mapa se conecta a un
+  servicio que no esté explicado ahí, o si empieza a usar cookies.
+- Las visitas se cuentan con Vercel Web Analytics, sin cookies
+  (`src/lib/visits.js`). **Hay que activarlo en el proyecto de Vercel**; hasta
+  entonces no cuenta nada.
+- Falta poner el nombre del responsable y un correo de contacto.
+
 ## Base de datos (Supabase)
 
 Los agentes escriben en Supabase; **el mapa público no la lee nunca** — lee el

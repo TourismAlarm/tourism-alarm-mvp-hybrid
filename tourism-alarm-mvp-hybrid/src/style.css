@@ -390,6 +390,22 @@ html, body, #app {
   line-height: 1.5;
 }
 
+.legal-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 16px;
+  padding-top: 6px;
+  border-top: 1px solid var(--panel-border);
+}
+
+.legal-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 13px;
+  color: var(--text-soft);
+}
+
 /* Antigüedad de los datos reales: distingue "hay señal" de "solo modelo". */
 .freshness {
   display: inline-flex;
@@ -693,7 +709,8 @@ html, body, #app {
   .info-panel > .day-date,
   .info-panel > .day-note,
   .info-panel > .search,
-  .info-panel > .section {
+  .info-panel > .section,
+  .info-panel > .legal-links {
     max-width: 520px;
     margin-left: auto;
     margin-right: auto;
