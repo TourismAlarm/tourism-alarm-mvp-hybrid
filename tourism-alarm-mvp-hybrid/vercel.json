@@ -8,6 +8,20 @@
       "grok-inbox": false
     }
   },
+  "redirects": [
+    {
+      "source": "/(buzon|revisar)(.*)",
+      "has": [{ "type": "host", "value": "tourism-alarm-mvp-hybrid.vercel.app" }],
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/data/buzon(.*)",
+      "has": [{ "type": "host", "value": "tourism-alarm-mvp-hybrid.vercel.app" }],
+      "destination": "/",
+      "permanent": false
+    }
+  ],
   "headers": [
     {
       "source": "/data/current.json",
