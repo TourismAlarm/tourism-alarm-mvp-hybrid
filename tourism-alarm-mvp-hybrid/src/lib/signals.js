@@ -9,8 +9,8 @@
 // Reglas:
 //
 //  1. Una ocupación MEDIDA sustituye a la ocupación estimada, no a la
-//     intensidad final. Así la fórmula sigue aplicando densidad y volumen
-//     igual para todos y las cifras siguen siendo comparables entre sí.
+//     intensidad final. Así el peso turístico se aplica igual para todos y las
+//     cifras siguen siendo comparables entre sí.
 //  2. Una medición envejece. La de esta mañana manda; la de anteayer sobre hoy
 //     ya no es una medición, es un pronóstico, y se mezcla con la base.
 //  3. Los EVENTOS no sustituyen: suman. Un concierto se añade a la ocupación
@@ -118,9 +118,11 @@ function eventUplift(signals) {
  * @param municipality  municipio (necesita total_places y places_per_km2)
  * @param baseOccupancy ocupación estimada por el modelo (0-1)
  * @param signals       señales YA aprobadas y filtradas por municipio y día
- * @returns { occupancy, intensity, confidence, provenance }
+ * @param mobility      afluencia según los móviles (0-1), que también cuenta
+ *                      las segundas residencias; manda la mayor de las dos
+ * @returns { occupancy, lodging, intensity, confidence, provenance }
  */
-export function applySignals(municipality, baseOccupancy, signals = [], now = Date.now()) {
+export function applySignals(municipality, baseOccupancy, signals = [], now = Date.now(), mobility = 0) {
   const provenance = {
     base: round(baseOccupancy),
     measured: null,
@@ -152,10 +154,17 @@ export function applySignals(municipality, baseOccupancy, signals = [], now = Da
     confidence = measurement.method === 'measured' && trust >= 0.7 ? 'measured' : 'partial';
   }
 
+  // La afluencia por alojamiento se cierra ANTES de sumar los eventos: a una
+  // feria se va también donde no hay hoteles, así que no la rebaja el peso
+  // turístico del municipio.
+  const lodging = intensityFor(municipality, occupancy);
+  let intensity = Math.max(lodging, mobility);
+
   // 2. Eventos: suman sobre lo que haya, con tope.
   const { uplift, events } = eventUplift(signals);
   if (uplift > 0) {
     occupancy = occupancy + uplift * (1 - occupancy); // se acerca a 1, nunca la pasa
+    intensity = intensity + uplift * (1 - intensity);
     provenance.uplift = round(uplift);
     provenance.events = events.map(event => ({
       name: event.payload?.name || 'Evento',
@@ -177,7 +186,8 @@ export function applySignals(municipality, baseOccupancy, signals = [], now = Da
 
   return {
     occupancy: round(occupancy),
-    intensity: intensityFor(municipality, occupancy),
+    lodging,
+    intensity: round(clamp(intensity, 0, 1)),
     confidence,
     provenance
   };

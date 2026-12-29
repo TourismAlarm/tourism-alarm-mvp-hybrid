@@ -12,6 +12,7 @@ import { resolve } from 'node:path';
 import * as topojson from 'topojson-client';
 import { normalizeId } from './lib/comarques.js';
 import { intensityFor, occupancyOnDay } from '../src/lib/pressure.js';
+import { mobilityPressure } from '../src/lib/mobility.js';
 
 const GEOJSON_PATH = 'public/geojson/cat-municipis.json';
 const DATA_PATHS = ['public/data/current.json', 'public/data/last-good.json'];
@@ -156,10 +157,13 @@ async function verifyFile(path, geoIds) {
   const wrongInland = knownInland.filter(name => coastal.some(m => m.name === name));
   check(wrongInland.length === 0, `${path}: marca como costeros a ${wrongInland.join(', ')}`);
 
-  // 4. Cordura: los destinos con más plazas deben salir arriba en agosto.
+  // 4. Cordura: los grandes destinos deben salir llenos en agosto. Se calcula
+  //    aquí con la fórmula vigente en vez de leer `monthly_intensity`, que en
+  //    un snapshot antiguo puede venir de la escala anterior.
+  const inMonth = (m, month) => intensityFor(m, m.occupancy?.[month] ?? 0);
   const august = [...municipalities]
-    .sort((a, b) => (b.monthly_intensity?.[8] ?? 0) - (a.monthly_intensity?.[8] ?? 0))
-    .slice(0, 10)
+    .sort((a, b) => inMonth(b, 8) - inMonth(a, 8))
+    .slice(0, 30)
     .map(m => m.name);
 
   console.log(`   top agosto: ${august.slice(0, 5).join(', ')}`);
@@ -179,13 +183,36 @@ async function verifyFile(path, geoIds) {
     const summer = intensityFor(salouDaily, occupancyOnDay(curve, 227));
     console.log(`   Salou (curva diaria): 20 ene ${(winter * 100).toFixed(0)}% → 15 ago ${(summer * 100).toFixed(0)}%`);
     check(summer > winter, `${path}: la curva diaria de Salou no sube en verano`);
+    // El fallo que corrigió esta escala: Salou salía "alta" con el 5% lleno.
+    check(winter < 0.2, `${path}: Salou sale al ${(winter * 100).toFixed(0)}% en enero, con casi todo cerrado`);
+    check(summer > 0.6, `${path}: Salou sale solo al ${(summer * 100).toFixed(0)}% en agosto`);
+  }
+
+  // 5b. Los móviles: que cada municipio encuentre su zona y que la Cerdanya, que
+  //     vive de segundas residencias, no salga vacía en Navidad.
+  const zones = data.mobility?.zones;
+  if (!zones) {
+    // Un snapshot anterior a los móviles sigue valiendo: el siguiente build los
+    // añade. No puede parar la entrega diaria.
+    warnings.push(`${path}: sin datos de móviles; los añade \`npm run data:build\``);
+  } else if (check(Object.keys(zones).length >= 150, `${path}: solo ${Object.keys(zones).length} zonas de móviles`)) {
+    const linked = municipalities.filter(m => m.mobility_zone);
+    console.log(`   con datos de móviles: ${linked.length}/${municipalities.length}`);
+    check(linked.length >= 600, `${path}: solo ${linked.length} municipios con zona de móviles`);
+    check(linked.every(m => zones[m.mobility_zone]), `${path}: hay municipios con una zona de móviles que no existe`);
+
+    check(linked.every(m => m.mobility_weight >= 0 && m.mobility_weight <= 1), `${path}: hay pesos de móviles fuera de [0,1]`);
+
+    const alp = municipalities.find(m => m.name === 'Alp');
+    const christmas = mobilityPressure(alp, zones, new Date(2026, 11, 30, 12));
+    check(christmas > 0.6, `${path}: Alp sale al ${(christmas * 100).toFixed(0)}% el 30 de diciembre`);
   }
 
   // 6. Variación estacional real: agosto debe superar a enero en la costa.
   const salou = municipalities.find(m => m.name === 'Salou');
-  if (salou?.monthly_intensity) {
-    const jan = salou.monthly_intensity[1] ?? salou.monthly_intensity['1'];
-    const aug = salou.monthly_intensity[8] ?? salou.monthly_intensity['8'];
+  if (salou?.occupancy) {
+    const jan = inMonth(salou, 1);
+    const aug = inMonth(salou, 8);
     console.log(`   Salou: enero ${(jan * 100).toFixed(0)}% → agosto ${(aug * 100).toFixed(0)}%`);
     check(aug > jan, `${path}: Salou no muestra estacionalidad (enero ${jan}, agosto ${aug})`);
   }

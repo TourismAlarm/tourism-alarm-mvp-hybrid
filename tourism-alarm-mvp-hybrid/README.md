@@ -11,7 +11,7 @@ decide.
   ese día.
 - **🏖️ Mejores playas**: los municipios costeros ordenados por buen tiempo y
   poca gente. Es la respuesta directa a "¿a qué playa voy?".
-- **Más saturados**: dónde no ir ese día.
+- **Con más afluencia**: dónde no ir ese día.
 - **Buscador de municipio**: son 947 y por el mapa solo se llega a los que se
   ven. Es la vía para "¿cómo está mi pueblo hoy?" — se escribe el nombre (sin
   importar acentos) y el mapa se sitúa encima con su ficha abierta.
@@ -45,6 +45,7 @@ desde el navegador al abrir la página.
 | `npm run build` | Genera datos → verifica → promueve respaldo → compila |
 | `npm run data:build` | Regenera `public/data/current.json` desde los CSV del IDESCAT |
 | `npm run data:verify` | Comprueba cobertura, costa y coherencia (`npm run test:data`) |
+| `npm run data:mobility -- --cache=RUTA` | Resume las noches de los móviles (baja ~1,5 GB la primera vez; a mano, no en cada build) |
 | `npm run data:official` | Descarga ocupación del INE y población del IDESCAT |
 | `npm run data:probe` | Sondea las fuentes oficiales y guarda sus respuestas |
 | `npm run data:promote` | Copia `current.json` a `last-good.json` |
@@ -65,6 +66,8 @@ modeladas, y conviene saber cuál es cuál.
 | **Ocupación** por municipio | INE, Encuesta de Ocupación: grado de ocupación por puntos turísticos (75198 hoteles, 75196 campings, 75193 apartamentos) | 🟢 Medición oficial, ~30 municipios |
 | **Ocupación** por marca turística | INE, las mismas encuestas por zonas turísticas (2013, 2049, 2005, 2022) | 🟢 Medición oficial, 9/9 marcas |
 | **Población** por municipio | IDESCAT, padró municipal d'habitants | 🟢 Dato oficial, 947/947 |
+| **Visitantes que duermen en la zona** | Ministerio de Transportes, pernoctaciones por telefonía móvil (593 noches, 2022-2025). Basado en datos abiertos MITMA | 🟡 Medición de años anteriores, usada como patrón; 221 zonas, 750 municipios |
+| **Viviendas no principales** | IDESCAT, censo de 2021 | 🟢 Dato oficial |
 | **Geometría, comarca, superficie** | ICGC/IDESCAT (TopoJSON) | 🟢 Dato oficial |
 | **Municipios costeros** | Deducido de la topología (ver abajo) | 🟢 70 municipios, verificado |
 | **Meteorología de hoy y mañana** | Open-Meteo, en vivo desde el navegador | 🟢 Previsión real |
@@ -134,7 +137,7 @@ no una medición, y la ficha de cada municipio muestra las dos cifras por
 separado para que se vea qué parte es qué:
 
 ```
-Pernocta 100% (IDESCAT) · excursión 21% (estimado)
+Se quedan a dormir 87% · playa de ida y vuelta 21%
 ```
 
 ### Lo que sigue sin poder medirse
@@ -154,29 +157,63 @@ Mientras tanto el turismo de día sigue siendo un modelo, y se muestra por
 separado en la ficha para que se vea qué parte es medición y qué parte no.
 
 La **población** ya no falta: entra del padró municipal del IDESCAT y la ficha
-enseña plazas por habitante, el indicador estándar de presión turística. El
-índice del mapa mantiene densidad y volumen, que están calibrados contra
-anclas absolutas; la población queda disponible para recalibrarlo cuando se
-decida, no de tapadillo.
+enseña plazas por habitante, el indicador estándar de presión turística. También
+sirve para saber cuánto fiarse de la curva de una marca (ver «peso turístico»).
 
 ## Cómo se calcula la afluencia
 
 ```
-afluencia = máx( turismo que pernocta , turismo de día )
+afluencia = máx( alojamientos , móviles , turismo de día )
 ```
 
-**Turismo que pernocta** — capacidad real modulada por la ocupación esperada:
+**Turismo que pernocta** — cómo de llenos están los alojamientos:
 
 ```
-ocupación(día) = curva estacional de la marca  ×  factor de calendario  ×  factor meteorológico
-
-intensidad = 0,62 × log(plazas/km²  × ocupación, 1→800)
-           + 0,38 × log(plazas totales × ocupación, 50→25.000)
+ocupación(día) = ocupación del mes (INE)  ×  factor de calendario
+afluencia      = ocupación(día)  ×  peso turístico (0-1)
 ```
 
-Las escalas logarítmicas van contra anclas **absolutas**, no contra el máximo
-observado, para que el índice siga significando lo mismo cuando el IDESCAT
-publique datos nuevos.
+El **peso turístico** vale 1 en cualquier destino y solo rebaja donde el turismo
+apenas cuenta:
+
+- **Pocas plazas.** Un pueblo con 15 plazas al 60% no está lleno de gente. El
+  peso sale de las plazas y de las plazas por km² (`capacityIndex`).
+- **Curva prestada de la marca.** Si el INE no publica el municipio, se usa la
+  curva de su marca, que describe a los destinos y no a Sabadell. Cuenta entera
+  desde 0,10 plazas por habitante o 150 por km², y proporcionalmente por debajo.
+- **Interior de una marca de costa.** Esa curva la marcan los hoteles de playa;
+  a Vallromanes se le aplica al 60%.
+
+Estos umbrales están **elegidos a mano**, no medidos. Cuando haya datos diarios
+reales hay que contrastarlos.
+
+**Móviles** — la gente que duerme allí sin vivir allí, también en segundas
+residencias, que no salen en ninguna estadística de alojamiento:
+
+```
+llenado(tipo de día) = (visitantes − noche tranquila) / (noche punta − noche tranquila)
+afluencia            = llenado  ×  0,85  ×  peso del municipio (0-1)
+```
+
+- **No es en directo.** Es lo que pasó otros años ese tipo de día: laborable, fin
+  de semana o puente de cada mes, y día a día en Navidad (20 dic - 8 ene) y Semana
+  Santa. Ver `src/lib/mobility.js`.
+- **Ojo con las fechas:** el fichero de un día trae la noche con la que empieza.
+  El del sábado es la noche del viernes.
+- **Los pueblos pequeños vienen agrupados.** Los visitantes de la zona se reparten
+  según las plazas y las viviendas no principales de cada uno (3 personas por
+  vivienda, elegido a mano; incluye viviendas vacías).
+- **El peso** es entero desde 0,5 visitantes por vecino y 1.000 visitantes en
+  noche punta. También elegido a mano.
+- Probablemente no recoge bien a los turistas extranjeros. Por eso no sustituye
+  al INE: manda la mayor de las dos cifras.
+
+Contraste con fechas no usadas para aprender, en las zonas más turísticas (error
+medio, en puntos sobre la noche punta de cada zona): Navidad 2024-25, 8 frente a
+16 con solo el INE; enero-junio de 2025, 6 frente a 19.
+
+El factor del día se frena al acercarse al lleno (`applyDayFactor`), así que una
+previsión nunca llega a prometer el 100%.
 
 **Curva estacional**: los valores mensuales de pernoctaciones se anclan a
 mediados de mes y se interpolan de forma continua, cerrando el círculo entre
@@ -189,7 +226,9 @@ IDESCAT), más los festivos de Catalunya. La Pascua se calcula con el algoritmo
 de Meeus en vez de escribirse a mano, así que el calendario no caduca.
 
 **Factor meteorológico**: un día de sol y 28° llena las playas; uno de lluvia y
-viento las vacía. Sale de la previsión diaria de Open-Meteo.
+viento las vacía. Sale de la previsión diaria de Open-Meteo y solo afecta al
+**turismo de día**: quien ya tiene hotel no lo anula porque llueva, y el frío no
+vacía una estación de esquí.
 
 **Turismo de día**: decae exponencialmente con la distancia a Barcelona
 (dominante), Tarragona-Reus y Girona, y se modula con la misma estacionalidad y
@@ -290,12 +329,10 @@ medición y qué parte sigue siendo modelo.
 5. Cada resultado dice de qué está hecho: 🟢 Medido, 🟡 Mixto, ⚪ Estimado, con
    enlace a la fuente.
 
-### Absoluto frente a "lo normal"
+### Lleno frente a "lo normal"
 
-El color del mapa mide **saturación absoluta**. Si un agente mide que Salou
-está al 30% cuando el modelo esperaba 74%, el municipio *sigue* saliendo en
-rojo: 30% de Salou son 736 plazas ocupadas por km², más que muchos pueblos al
-100%. Para decidir a qué playa ir, lo que importa es que estará lleno.
+El color del mapa mide **cómo de lleno está**. Si un agente mide que Salou está
+al 30% cuando el modelo esperaba 74%, el municipio pasa a pintarse al 30%.
 
 "Está más vacío de lo normal" es una pregunta distinta, y se responde aparte,
 en la ficha:
@@ -305,41 +342,23 @@ Ocupación medida 30% · por debajo de lo normal (el modelo esperaba 74%)
 🟢 Medido — ajuntament-salou
 ```
 
-Mezclar las dos en un solo número estropearía las dos.
+Los **eventos** se suman después del peso turístico: a una feria se va también
+donde no hay hoteles.
 
-### Límite conocido de la escala, y la decisión pendiente
+### Por qué se cambió la escala
 
-Los destinos más densos **saturan el índice**. Salou (2.452 plazas/km²) llega
-al tope del término de densidad enseguida, así que entre "Salou al 70%" y
-"Salou al 100%" el color apenas cambia.
+Hasta diciembre de 2026 el número mezclaba cuánta planta turística hay con
+cuánta se llena. Con 37.000 plazas, Salou salía al 59% en enero con solo un 4%
+de ocupación, y la ficha lo presentaba como dato del IDESCAT. La capacidad
+sigue en la ficha, pero ya no infla el porcentaje.
 
-Con la ocupación ya medida se ve el otro extremo del mismo problema. En enero,
-la Costa Daurada tiene un 3% de afluencia real —el 24% de ocupación que publica
-el INE, sobre el 14% de la planta que abre— y el índice todavía pinta a Salou
-al 59%:
+Límites que quedan:
 
-| Municipio | Ocupación enero | Índice enero | Ocupación agosto | Índice agosto |
-| --- | --- | --- | --- | --- |
-| Salou | 3% | 59% | 87% | 100% |
-| Lloret de Mar | 6% | 57% | 90% | 98% |
-| Sant Pere Pescador | 2% | 38% | 68% | 89% |
-| Barcelona | 53% | 94% | 78% | 98% |
-| Naut Aran | 59% | 44% | 27% | 32% |
-
-La escala logarítmica contra anclas absolutas (1→800 plazas/km²) comprime tanto
-que 74 plazas ocupadas por km² ya puntúan 0,66. El índice mide **saturación
-del territorio**, no "cuánta gente hay respecto a lo normal", y con esa lectura
-la cifra es coherente: Salou en enero sigue teniendo más plaza turística por km²
-que casi toda Catalunya en agosto.
-
-Aun así, para responder "¿está lleno?" probablemente convenga recalibrar, y
-ahora por fin se puede: **la población está disponible** y plazas por habitante
-es el indicador estándar. Es una decisión de producto —mueve todos los números
-del mapa— así que se deja escrita en vez de aplicarse de tapadillo.
-
-Subir los topes actuales no lo arregla: satura por las dos vías y a cambio baja
-los municipios en nivel crítico de 22 a 10 en agosto, debilitando la alarma para
-todos los demás.
+- El INE publica la **media del mes**. Las vacaciones de Navidad dentro de
+  diciembre solo se ven donde hay datos de móviles; en Barcelona, por ejemplo,
+  la cifra puede quedarse corta.
+- Un municipio sin dato propio hereda la curva de su marca, aunque su
+  temporada sea otra.
 
 ## Base de datos (Supabase)
 
