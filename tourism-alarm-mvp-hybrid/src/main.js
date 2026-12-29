@@ -4,6 +4,7 @@ import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import './style.css';
 
+import { countVisit } from './lib/visits.js';
 import { loadTourismData, DataLoadError } from './data/fetchData.js';
 import { fetchForecast, crowdFactor, beachScore, describeWeather } from './data/weather.js';
 import { createMunicipalityLayer } from './map/municipalityLayer.js';
@@ -722,3 +723,5 @@ renderLegend();
 renderDay(calendarFactor(dateForDay(0)));
 bindEvents();
 load();
+
+countVisit();
