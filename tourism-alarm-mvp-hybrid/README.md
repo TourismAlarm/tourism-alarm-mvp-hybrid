@@ -360,6 +360,16 @@ Límites que quedan:
 - Un municipio sin dato propio hereda la curva de su marca, aunque su
   temporada sea otra.
 
+## Páginas internas y enlace para compartir
+
+- `/buzon` y `/revisar` no se abren en la web pública. `vercel.json` manda
+  `/revisar` al mapa y `/buzon` a la dirección protegida, que pide la cuenta de
+  Vercel: `https://tourism-alarm-mvp-hybrid-git-main-jordis-projects-efb2ace7.vercel.app/buzon`.
+  Si la web cambia de dominio, hay que añadirlo a esas reglas (y a las
+  etiquetas `og:` de `index.html`).
+- Al compartir el enlace sale `public/assets/compartir.jpg` (1200×630). Es un mapa
+  de ejemplo fijo, no cambia cada día.
+
 ## Privacidad y visitas
 
 - `privacidad.html` y `aviso-legal.html` son los textos públicos; el contacto está
