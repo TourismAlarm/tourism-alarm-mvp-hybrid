@@ -10,6 +10,7 @@ import {
 } from '../src/lib/pressure.js';
 import { calendarFactor, dayOfYear } from '../src/lib/calendar.js';
 import { applySignals } from '../src/lib/signals.js';
+import { mobilityPressure } from '../src/lib/mobility.js';
 
 let passed = 0;
 let failed = 0;
@@ -19,7 +20,7 @@ function check(name, condition, detail = '') {
   condition ? passed++ : failed++;
 }
 
-const { municipalities } = JSON.parse(await readFile('public/data/current.json', 'utf-8'));
+const { municipalities, mobility } = JSON.parse(await readFile('public/data/current.json', 'utf-8'));
 const find = name => {
   const municipality = municipalities.find(m => m.name === name);
   if (!municipality) throw new Error(`no está ${name} en los datos`);
@@ -32,7 +33,10 @@ function crowding(m, isoDate, weather = 1) {
   const calendar = calendarFactor(date).factor;
   const seasonal = occupancyOnDay(m.occupancy, dayOfYear(date));
   return combinedPressure(
-    intensityFor(m, applyDayFactor(seasonal, calendar)),
+    Math.max(
+      intensityFor(m, applyDayFactor(seasonal, calendar)),
+      mobilityPressure(m, mobility?.zones, date)
+    ),
     daytripPressure(m, seasonal, calendar * weather)
   );
 }

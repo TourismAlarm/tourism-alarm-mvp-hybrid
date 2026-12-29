@@ -118,9 +118,11 @@ function eventUplift(signals) {
  * @param municipality  municipio (necesita total_places y places_per_km2)
  * @param baseOccupancy ocupación estimada por el modelo (0-1)
  * @param signals       señales YA aprobadas y filtradas por municipio y día
- * @returns { occupancy, intensity, confidence, provenance }
+ * @param mobility      afluencia según los móviles (0-1), que también cuenta
+ *                      las segundas residencias; manda la mayor de las dos
+ * @returns { occupancy, lodging, intensity, confidence, provenance }
  */
-export function applySignals(municipality, baseOccupancy, signals = [], now = Date.now()) {
+export function applySignals(municipality, baseOccupancy, signals = [], now = Date.now(), mobility = 0) {
   const provenance = {
     base: round(baseOccupancy),
     measured: null,
@@ -155,7 +157,8 @@ export function applySignals(municipality, baseOccupancy, signals = [], now = Da
   // La afluencia por alojamiento se cierra ANTES de sumar los eventos: a una
   // feria se va también donde no hay hoteles, así que no la rebaja el peso
   // turístico del municipio.
-  let intensity = intensityFor(municipality, occupancy);
+  const lodging = intensityFor(municipality, occupancy);
+  let intensity = Math.max(lodging, mobility);
 
   // 2. Eventos: suman sobre lo que haya, con tope.
   const { uplift, events } = eventUplift(signals);
@@ -183,6 +186,7 @@ export function applySignals(municipality, baseOccupancy, signals = [], now = Da
 
   return {
     occupancy: round(occupancy),
+    lodging,
     intensity: round(clamp(intensity, 0, 1)),
     confidence,
     provenance

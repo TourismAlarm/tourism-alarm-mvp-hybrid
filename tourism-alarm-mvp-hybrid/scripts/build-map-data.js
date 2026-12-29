@@ -38,6 +38,7 @@ import {
   occupancyOnDay,
   daytripAccess
 } from '../src/lib/pressure.js';
+import { bedsFor, visitorWeight } from '../src/lib/mobility.js';
 
 const GEOJSON_PATH = 'public/geojson/cat-municipis.json';
 const OUTPUT_PATH = 'public/data/current.json';
@@ -46,6 +47,10 @@ const OUTPUT_PATH = 'public/data/current.json';
 // scripts/official/fetch.js. Si el fichero no está, el mapa se genera igual
 // con la estacionalidad deducida de las pernoctaciones: peor, pero funciona.
 const OFFICIAL_PATH = 'data/official/occupancy.json';
+
+// Patrón de visitantes según los móviles (scripts/official/mobility.js). Sin el
+// fichero, el mapa se genera igual pero no ve las segundas residencias.
+const MOBILITY_PATH = 'data/official/mobility.json';
 
 const CAPACITY_SOURCES = {
   hotel: 't6031mun202300.csv',
@@ -101,6 +106,15 @@ async function readOfficial() {
     const data = JSON.parse(raw);
     if (!data?.brands || !Object.keys(data.brands).length) return null;
     return data;
+  } catch {
+    return null;
+  }
+}
+
+async function readMobility() {
+  try {
+    const data = JSON.parse(await readFile(resolve(MOBILITY_PATH), 'utf-8'));
+    return Object.keys(data?.zones || {}).length ? data : null;
   } catch {
     return null;
   }
@@ -380,6 +394,37 @@ async function main() {
   const ownMeasured = municipalities.filter(m => m.occupancy_own_months > 0);
   console.log(`   ${ownMeasured.length} municipios con algún mes medido en el propio municipio`);
 
+  // ----------------------------------------------------------------- móviles
+  const mobility = await readMobility();
+  if (mobility) {
+    // El código del IDESCAT son las cinco cifras del INE más una de control.
+    const entryOf = m => mobility.municipalities[m.id.padStart(6, '0').slice(0, 5)];
+    const beds = m => bedsFor(m.total_places, entryOf(m).second_homes);
+    const linked = municipalities.filter(entryOf);
+
+    const totals = {};
+    for (const m of linked) {
+      const total = (totals[entryOf(m).zone] ??= { beds: 0, count: 0 });
+      total.beds += beds(m);
+      total.count++;
+    }
+
+    // El Ministerio agrupa los pueblos pequeños: los visitantes de la zona se
+    // reparten según el sitio que tiene cada uno para dormir.
+    for (const m of linked) {
+      const { zone, second_homes } = entryOf(m);
+      const share = totals[zone].beds > 0 ? beds(m) / totals[zone].beds : 0;
+      m.second_homes = second_homes;
+      m.mobility_zone = zone;
+      m.mobility_shared = totals[zone].count > 1;
+      m.mobility_weight = visitorWeight(mobility.zones[zone].visitors * share, m.population);
+    }
+    const covered = linked.length;
+    console.log(`📱 Móviles: ${covered} municipios en ${Object.keys(mobility.zones).length} zonas (${mobility.nights} noches)`);
+  } else {
+    console.warn('⚠️  Sin data/official/mobility.json: el mapa no ve las segundas residencias.');
+  }
+
   // ------------------------------------------------------------------- salida
   const now = new Date();
   const today = Math.floor((now - new Date(now.getFullYear(), 0, 0)) / 86400000);
@@ -406,6 +451,7 @@ async function main() {
         'IDESCAT — Places de càmpings per municipis (t6036, 2024)',
         'IDESCAT — Places de turisme rural per municipis (t6039, 2024)',
         ...(official ? official.sources : ['IDESCAT — Pernoctacions hoteleres mensuals per marca turística (turhot, 2023-2025)']),
+        ...(mobility ? [`${mobility.source} (${mobility.source_url})`, 'IDESCAT — Habitatges no principals per municipi (cens 2021)'] : []),
         'ICGC/IDESCAT — Límits municipals (TopoJSON)',
         'Open-Meteo — previsión de hoy y mañana (en vivo, desde el navegador)'
       ],
@@ -415,6 +461,7 @@ async function main() {
           ? 'grado de ocupación medido del INE, por municipio si lo publica y si no por marca turística, mezclando hotel/camping/rural según las plazas de cada municipio'
           : `proxy: pernoctaciones del mes / mes punta de la marca, × ${PEAK_OCCUPANCY}`,
         calendar: 'día de la semana y festivos de Catalunya (modelo, media semanal = 1)',
+        ...(mobility ? { mobility: 'visitantes que duermen en la zona según el tipo de día, patrón de años anteriores por telefonía móvil' } : {}),
         weather: 'previsión diaria de Open-Meteo (en vivo)'
       }
     },
@@ -430,6 +477,7 @@ async function main() {
     signals: await previousSignals(),
     occupancy_by_brand: occupancy,
     weather_points: weatherPoints,
+    mobility: mobility ? { range: mobility.range, nights: mobility.nights, zones: mobility.zones } : null,
     municipalities
   };
 

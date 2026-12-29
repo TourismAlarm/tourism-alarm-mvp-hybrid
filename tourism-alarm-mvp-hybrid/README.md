@@ -45,6 +45,7 @@ desde el navegador al abrir la página.
 | `npm run build` | Genera datos → verifica → promueve respaldo → compila |
 | `npm run data:build` | Regenera `public/data/current.json` desde los CSV del IDESCAT |
 | `npm run data:verify` | Comprueba cobertura, costa y coherencia (`npm run test:data`) |
+| `npm run data:mobility -- --cache=RUTA` | Resume las noches de los móviles (baja ~1,5 GB la primera vez; a mano, no en cada build) |
 | `npm run data:official` | Descarga ocupación del INE y población del IDESCAT |
 | `npm run data:probe` | Sondea las fuentes oficiales y guarda sus respuestas |
 | `npm run data:promote` | Copia `current.json` a `last-good.json` |
@@ -65,6 +66,8 @@ modeladas, y conviene saber cuál es cuál.
 | **Ocupación** por municipio | INE, Encuesta de Ocupación: grado de ocupación por puntos turísticos (75198 hoteles, 75196 campings, 75193 apartamentos) | 🟢 Medición oficial, ~30 municipios |
 | **Ocupación** por marca turística | INE, las mismas encuestas por zonas turísticas (2013, 2049, 2005, 2022) | 🟢 Medición oficial, 9/9 marcas |
 | **Población** por municipio | IDESCAT, padró municipal d'habitants | 🟢 Dato oficial, 947/947 |
+| **Visitantes que duermen en la zona** | Ministerio de Transportes, pernoctaciones por telefonía móvil (593 noches, 2022-2025). Basado en datos abiertos MITMA | 🟡 Medición de años anteriores, usada como patrón; 221 zonas, 750 municipios |
+| **Viviendas no principales** | IDESCAT, censo de 2021 | 🟢 Dato oficial |
 | **Geometría, comarca, superficie** | ICGC/IDESCAT (TopoJSON) | 🟢 Dato oficial |
 | **Municipios costeros** | Deducido de la topología (ver abajo) | 🟢 70 municipios, verificado |
 | **Meteorología de hoy y mañana** | Open-Meteo, en vivo desde el navegador | 🟢 Previsión real |
@@ -134,7 +137,7 @@ no una medición, y la ficha de cada municipio muestra las dos cifras por
 separado para que se vea qué parte es qué:
 
 ```
-Alojamientos 87% · playa de ida y vuelta 21%
+Se quedan a dormir 87% · playa de ida y vuelta 21%
 ```
 
 ### Lo que sigue sin poder medirse
@@ -160,7 +163,7 @@ sirve para saber cuánto fiarse de la curva de una marca (ver «peso turístico�
 ## Cómo se calcula la afluencia
 
 ```
-afluencia = máx( turismo que pernocta , turismo de día )
+afluencia = máx( alojamientos , móviles , turismo de día )
 ```
 
 **Turismo que pernocta** — cómo de llenos están los alojamientos:
@@ -183,6 +186,31 @@ apenas cuenta:
 
 Estos umbrales están **elegidos a mano**, no medidos. Cuando haya datos diarios
 reales hay que contrastarlos.
+
+**Móviles** — la gente que duerme allí sin vivir allí, también en segundas
+residencias, que no salen en ninguna estadística de alojamiento:
+
+```
+llenado(tipo de día) = (visitantes − noche tranquila) / (noche punta − noche tranquila)
+afluencia            = llenado  ×  0,85  ×  peso del municipio (0-1)
+```
+
+- **No es en directo.** Es lo que pasó otros años ese tipo de día: laborable, fin
+  de semana o puente de cada mes, y día a día en Navidad (20 dic - 8 ene) y Semana
+  Santa. Ver `src/lib/mobility.js`.
+- **Ojo con las fechas:** el fichero de un día trae la noche con la que empieza.
+  El del sábado es la noche del viernes.
+- **Los pueblos pequeños vienen agrupados.** Los visitantes de la zona se reparten
+  según las plazas y las viviendas no principales de cada uno (3 personas por
+  vivienda, elegido a mano; incluye viviendas vacías).
+- **El peso** es entero desde 0,5 visitantes por vecino y 1.000 visitantes en
+  noche punta. También elegido a mano.
+- Probablemente no recoge bien a los turistas extranjeros. Por eso no sustituye
+  al INE: manda la mayor de las dos cifras.
+
+Contraste con fechas no usadas para aprender, en las zonas más turísticas (error
+medio, en puntos sobre la noche punta de cada zona): Navidad 2024-25, 8 frente a
+16 con solo el INE; enero-junio de 2025, 6 frente a 19.
 
 El factor del día se frena al acercarse al lleno (`applyDayFactor`), así que una
 previsión nunca llega a prometer el 100%.
@@ -327,7 +355,8 @@ sigue en la ficha, pero ya no infla el porcentaje.
 Límites que quedan:
 
 - El INE publica la **media del mes**. Las vacaciones de Navidad dentro de
-  diciembre no se ven, y ahí la cifra puede quedarse corta.
+  diciembre solo se ven donde hay datos de móviles; en Barcelona, por ejemplo,
+  la cifra puede quedarse corta.
 - Un municipio sin dato propio hereda la curva de su marca, aunque su
   temporada sea otra.
 

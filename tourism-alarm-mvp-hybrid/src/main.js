@@ -11,6 +11,7 @@ import {
   LEVELS, levelFor, occupancyOnDay, applyDayFactor, daytripPressure, combinedPressure
 } from './lib/pressure.js';
 import { calendarFactor, dayOfYear } from './lib/calendar.js';
+import { holidayPeriod, mobilityPressure } from './lib/mobility.js';
 import { applySignals, indexSignals, CONFIDENCE_LABELS } from './lib/signals.js';
 
 const DATA_URLS = ['/data/current.json', '/data/last-good.json'];
@@ -80,6 +81,7 @@ function weatherFor(municipality, day) {
  * Afluencia de cada municipio en el día seleccionado: la mayor de
  *
  *   alojamiento: ocupación del mes × calendario, según su peso turístico
+ *   móviles:     gente que suele dormir allí ese tipo de día sin ser de allí
  *   excursión:   cercanía × temporada × calendario × meteorología
  */
 function computeIntensities() {
@@ -114,9 +116,12 @@ function computeIntensities() {
 
     // Si hay señales aprobadas, corrigen la ocupación estimada.
     const signals = signalsByMunicipality.get(municipality.id) || [];
-    const resolved = applySignals(municipality, estimated, signals);
+    // Los móviles ven también las segundas residencias, que no salen en
+    // ninguna estadística de alojamiento.
+    const mobility = mobilityPressure(municipality, data.mobility?.zones, date);
+    const resolved = applySignals(municipality, estimated, signals, Date.now(), mobility);
 
-    // Turismo que pernocta: ocupación resultante × peso turístico.
+    // Turismo que pernocta: la mayor de las dos medidas, más los eventos.
     const overnight = resolved.intensity;
 
     // Turismo de día: no aparece en ninguna estadística de alojamiento, pero
@@ -124,7 +129,7 @@ function computeIntensities() {
     const daytrip = daytripPressure(municipality, seasonal, calendar.factor * crowdFactor(weather));
 
     state.intensities.set(municipality.id, combinedPressure(overnight, daytrip));
-    state.breakdown.set(municipality.id, { overnight, daytrip });
+    state.breakdown.set(municipality.id, { overnight, daytrip, lodging: resolved.lodging, mobility });
     state.confidence.set(municipality.id, resolved);
   }
 
@@ -153,7 +158,8 @@ function initMap() {
     keepBuffer: 4,
     attribution:
       '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · ' +
-      'IDESCAT · <a href="https://open-meteo.com/">Open-Meteo</a>'
+      'INE · IDESCAT · <a href="https://movilidad-opendata.mitma.es/">Basado en datos abiertos MITMA</a> · ' +
+      '<a href="https://open-meteo.com/">Open-Meteo</a>'
   }).addTo(map);
 
   return map;
@@ -233,10 +239,12 @@ function renderDay(calendar) {
     month: 'long'
   });
 
+  const vacation = holidayPeriod(dateForDay(state.day));
   const notes = [];
+  if (vacation) notes.push(vacation);
   if (calendar.reasons.length) notes.push(calendar.reasons.join(' · '));
   if (calendar.factor > 1.03) notes.push('más afluencia de lo normal');
-  else if (calendar.factor < 0.97) notes.push('día entre semana, menos afluencia');
+  else if (calendar.factor < 0.97 && !vacation) notes.push('día entre semana, menos afluencia');
 
   el('day-note').textContent = notes.join(' — ');
 
@@ -467,10 +475,10 @@ function popupHtml(municipality) {
 
   // Se muestran las dos componentes en vez de afirmar cuál manda. Las dos son
   // estimaciones para ese día; ninguna es una cifra publicada por el IDESCAT.
-  const parts = state.breakdown.get(municipality.id) || { overnight: 0, daytrip: 0 };
+  const parts = state.breakdown.get(municipality.id) || { overnight: 0, daytrip: 0, lodging: 0, mobility: 0 };
   const split = municipality.coastal
     ? `<p class="no-data">
-         Alojamientos ${(parts.overnight * 100).toFixed(0)}% ·
+         Se quedan a dormir ${(parts.overnight * 100).toFixed(0)}% ·
          playa de ida y vuelta ${(parts.daytrip * 100).toFixed(0)}%
        </p>`
     : '';
@@ -508,7 +516,11 @@ function popupHtml(municipality) {
     marca: `Estimado con datos del INE para ${municipality.brand}`,
     pernoctaciones: 'Estimado con las pernoctaciones del IDESCAT'
   };
-  const origin = OCCUPANCY_ORIGIN[municipality.occupancy_source];
+  // Si manda la cifra de los móviles, el origen es ese y no el INE.
+  const fromMobility = parts.mobility > parts.lodging;
+  const origin = fromMobility
+    ? `Estimado con móviles de otros años${municipality.mobility_shared ? ', repartido en su zona' : ''}`
+    : OCCUPANCY_ORIGIN[municipality.occupancy_source];
 
   const provenance = `
     ${delta}

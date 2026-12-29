@@ -12,6 +12,7 @@ import { resolve } from 'node:path';
 import * as topojson from 'topojson-client';
 import { normalizeId } from './lib/comarques.js';
 import { intensityFor, occupancyOnDay } from '../src/lib/pressure.js';
+import { mobilityPressure } from '../src/lib/mobility.js';
 
 const GEOJSON_PATH = 'public/geojson/cat-municipis.json';
 const DATA_PATHS = ['public/data/current.json', 'public/data/last-good.json'];
@@ -185,6 +186,26 @@ async function verifyFile(path, geoIds) {
     // El fallo que corrigió esta escala: Salou salía "alta" con el 5% lleno.
     check(winter < 0.2, `${path}: Salou sale al ${(winter * 100).toFixed(0)}% en enero, con casi todo cerrado`);
     check(summer > 0.6, `${path}: Salou sale solo al ${(summer * 100).toFixed(0)}% en agosto`);
+  }
+
+  // 5b. Los móviles: que cada municipio encuentre su zona y que la Cerdanya, que
+  //     vive de segundas residencias, no salga vacía en Navidad.
+  const zones = data.mobility?.zones;
+  if (!zones) {
+    // Un snapshot anterior a los móviles sigue valiendo: el siguiente build los
+    // añade. No puede parar la entrega diaria.
+    warnings.push(`${path}: sin datos de móviles; los añade \`npm run data:build\``);
+  } else if (check(Object.keys(zones).length >= 150, `${path}: solo ${Object.keys(zones).length} zonas de móviles`)) {
+    const linked = municipalities.filter(m => m.mobility_zone);
+    console.log(`   con datos de móviles: ${linked.length}/${municipalities.length}`);
+    check(linked.length >= 600, `${path}: solo ${linked.length} municipios con zona de móviles`);
+    check(linked.every(m => zones[m.mobility_zone]), `${path}: hay municipios con una zona de móviles que no existe`);
+
+    check(linked.every(m => m.mobility_weight >= 0 && m.mobility_weight <= 1), `${path}: hay pesos de móviles fuera de [0,1]`);
+
+    const alp = municipalities.find(m => m.name === 'Alp');
+    const christmas = mobilityPressure(alp, zones, new Date(2026, 11, 30, 12));
+    check(christmas > 0.6, `${path}: Alp sale al ${(christmas * 100).toFixed(0)}% el 30 de diciembre`);
   }
 
   // 6. Variación estacional real: agosto debe superar a enero en la costa.
