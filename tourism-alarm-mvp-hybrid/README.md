@@ -362,10 +362,10 @@ Límites que quedan:
 
 ## Páginas internas y enlace para compartir
 
-- `/buzon` y `/revisar` no se abren en la web pública: `vercel.json` las manda al
-  mapa. Se entra con la cuenta de Vercel por
-  `https://tourism-alarm-mvp-hybrid-git-main-jordis-projects-efb2ace7.vercel.app/buzon`.
-  Si la web cambia de dominio, hay que añadirlo a esas dos reglas (y a las
+- `/buzon` y `/revisar` no se abren en la web pública. `vercel.json` manda
+  `/revisar` al mapa y `/buzon` a la dirección protegida, que pide la cuenta de
+  Vercel: `https://tourism-alarm-mvp-hybrid-git-main-jordis-projects-efb2ace7.vercel.app/buzon`.
+  Si la web cambia de dominio, hay que añadirlo a esas reglas (y a las
   etiquetas `og:` de `index.html`).
 - Al compartir el enlace sale `public/assets/compartir.jpg` (1200×630). Es un mapa
   de ejemplo fijo, no cambia cada día.

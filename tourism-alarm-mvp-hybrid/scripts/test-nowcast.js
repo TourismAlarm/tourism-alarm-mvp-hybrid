@@ -184,7 +184,8 @@ test('solo se archiva lo que cambia', () => {
 });
 
 test('el fichero del histórico es mensual', () => {
-  equal(archivePath('data/signals/nowcast', new Date('2026-09-25T12:00:00')),
+  // En Windows las rutas llevan barra invertida; lo que importa es el nombre.
+  equal(archivePath('data/signals/nowcast', new Date('2026-09-25T12:00:00')).replaceAll('\\', '/'),
     'data/signals/nowcast/2026-09.ndjson');
 });
 

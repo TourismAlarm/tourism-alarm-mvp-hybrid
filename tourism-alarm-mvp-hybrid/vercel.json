@@ -10,7 +10,13 @@
   },
   "redirects": [
     {
-      "source": "/(buzon|revisar)(.*)",
+      "source": "/buzon(.*)",
+      "has": [{ "type": "host", "value": "tourism-alarm-mvp-hybrid.vercel.app" }],
+      "destination": "https://tourism-alarm-mvp-hybrid-git-main-jordis-projects-efb2ace7.vercel.app/buzon",
+      "permanent": false
+    },
+    {
+      "source": "/revisar(.*)",
       "has": [{ "type": "host", "value": "tourism-alarm-mvp-hybrid.vercel.app" }],
       "destination": "/",
       "permanent": false
