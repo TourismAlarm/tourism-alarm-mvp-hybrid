@@ -368,7 +368,7 @@ Límites que quedan:
 - Las visitas se cuentan con Vercel Web Analytics, sin cookies
   (`src/lib/visits.js`). **Hay que activarlo en el proyecto de Vercel**; hasta
   entonces no cuenta nada.
-- Falta poner el nombre del responsable y un correo de contacto.
+- Falta poner el nombre del responsable.
 
 ## Base de datos (Supabase)
 

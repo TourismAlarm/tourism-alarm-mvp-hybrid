@@ -47,6 +47,8 @@ for (const path of new Set(internal.map(match => match[1]).filter(path => !path.
   check(`${path} existe`, path === '/' || existsSync(`.${path}.html`));
 }
 check('#contacto existe', legal.includes('id="contacto"'));
+const mails = text => [...new Set([...text.matchAll(/mailto:([^"]+)/g)].map(match => match[1]))];
+check('hay un correo, y es el mismo en las dos páginas', mails(privacy + legal).length === 1 && mails(privacy).length === 1 && mails(legal).length === 1);
 check('el mapa enlaza los tres', ['/privacidad', '/aviso-legal', '/aviso-legal#contacto'].every(path => index.includes(`href="${path}"`)));
 
 console.log('\n🧪 Cuenta de visitas');
