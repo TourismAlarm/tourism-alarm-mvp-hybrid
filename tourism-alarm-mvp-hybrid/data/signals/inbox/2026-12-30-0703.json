@@ -1,0 +1,376 @@
+{
+  "delivery": "2026-12-30-0703",
+  "processed_at": "2026-12-30T06:45:53.281Z",
+  "run_at": "2026-12-30T06:03:35.000Z",
+  "valid": true,
+  "problems": [],
+  "accepted": [
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "80673",
+      "metric": "event",
+      "valid_for": "2026-12-30",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Festa del Pi de Centelles Tradicional i Popular Festes --> 30/12/2026 […] La jornada principal té lloc el 30 de desembre. […] Data i horari 30/12/2026 Horari: A partir de les 7 h Espai Diferents espais Centelles",
+        "place": "Diferents espais",
+        "name": "Festa del Pi de Centelles",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026112600016/festa-del-pi-de-centelles",
+      "observed_at": "2026-12-30T05:36:10.000Z",
+      "dedup_key": "550b6e2516c94c54a781bbc2"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "82981",
+      "metric": "event",
+      "valid_for": "2026-12-30",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Fira d'Artesania de Nadal de Vic Tradicional i Popular Fires i Mercats Familiar Nadal --> Fins a: 04/01/2027 […] Dates i horari Inici: 05/12/2026 Fi: 04/01/2027 Horari: de 10 a 21 h Espai Plaça Major Vic",
+        "place": "Plaça Major",
+        "name": "Fira d'Artesania de Nadal de Vic",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026110300029/fira-artesania-nadal-vic",
+      "observed_at": "2026-12-30T05:36:10.000Z",
+      "dedup_key": "5380f283654b017ce1d0f8dc"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "82981",
+      "metric": "event",
+      "valid_for": "2026-12-31",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Fira d'Artesania de Nadal de Vic Tradicional i Popular Fires i Mercats Familiar Nadal --> Fins a: 04/01/2027 […] Dates i horari Inici: 05/12/2026 Fi: 04/01/2027 Horari: de 10 a 21 h Espai Plaça Major Vic",
+        "place": "Plaça Major",
+        "name": "Fira d'Artesania de Nadal de Vic",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026110300029/fira-artesania-nadal-vic",
+      "observed_at": "2026-12-30T05:36:10.000Z",
+      "dedup_key": "1f7b2b0d4eac730a74ebd75f"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "80193",
+      "metric": "event",
+      "valid_for": "2026-12-30",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Fira de Sant Tomàs i Reis a la Gran Via de Barcelona Tradicional i Popular Fires i Mercats Nadal --> Fins a: 06/01/2027 […] També hi participa el patge reial, que recull les cartes dels infants a la cantonada de la Gran Via amb el carrer de Viladomat els dies 30 de desembre i 1, 2, 3, 4 i 5 de gener. […] Dates i horari Inici: 16/12/2026 Fi: 06/01/2027 Horari: d'11 a 21 hores",
+        "place": "Gran Via de les Corts Catalanes (entre Comte d'Urgell i Calàbria)",
+        "name": "Fira de Sant Tomàs i Reis a la Gran Via de Barcelona",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026112500045/fira-de-sant-tomas-i-reis-a-la-gran-via-de-barcelona",
+      "observed_at": "2026-12-30T05:36:10.000Z",
+      "dedup_key": "21fa3d5a3993e5e3dbd0d473"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "80193",
+      "metric": "event",
+      "valid_for": "2026-12-31",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Fira de Sant Tomàs i Reis a la Gran Via de Barcelona Tradicional i Popular Fires i Mercats Nadal --> Fins a: 06/01/2027 […] També hi participa el patge reial, que recull les cartes dels infants a la cantonada de la Gran Via amb el carrer de Viladomat els dies 30 de desembre i 1, 2, 3, 4 i 5 de gener. […] Dates i horari Inici: 16/12/2026 Fi: 06/01/2027 Horari: d'11 a 21 hores",
+        "place": "Gran Via de les Corts Catalanes (entre Comte d'Urgell i Calàbria)",
+        "name": "Fira de Sant Tomàs i Reis a la Gran Via de Barcelona",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026112500045/fira-de-sant-tomas-i-reis-a-la-gran-via-de-barcelona",
+      "observed_at": "2026-12-30T05:36:10.000Z",
+      "dedup_key": "a964b1bc4e72a0c9cda7dfa9"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "80193",
+      "metric": "event",
+      "valid_for": "2026-12-30",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Festival de la Infància Festival de la Infància […] Dates i horari Inici: 27/12/2026 Fi: 31/12/2026 Horari: Del 27 al 30 de desembre: de 10 a 15 h i de 16 a 21 h 31 de desembre: de 10 a 15 h",
+        "place": "Fira de Barcelona-Recinte Montjuïc",
+        "name": "Festival de la Infància",
+        "impact": "alto"
+      },
+      "method": "measured",
+      "source_url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026110300013/festival-de-la-infancia",
+      "observed_at": "2026-12-30T05:36:10.000Z",
+      "dedup_key": "be719cc366fbe92c2fd84ccd"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "80193",
+      "metric": "event",
+      "valid_for": "2026-12-31",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Festival de la Infància Festival de la Infància […] Dates i horari Inici: 27/12/2026 Fi: 31/12/2026 Horari: Del 27 al 30 de desembre: de 10 a 15 h i de 16 a 21 h 31 de desembre: de 10 a 15 h",
+        "place": "Fira de Barcelona-Recinte Montjuïc",
+        "name": "Festival de la Infància",
+        "impact": "alto"
+      },
+      "method": "measured",
+      "source_url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026110300013/festival-de-la-infancia",
+      "observed_at": "2026-12-30T05:36:10.000Z",
+      "dedup_key": "5d397544aab548b2236257ea"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "80193",
+      "metric": "event",
+      "valid_for": "2026-12-30",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Nadal al Port Moll de la Fusta Des de 27/11/2026 al 06/01/2027 […] Del 27 de novembre al 6 de gener, té lloc una nova edició de la fira Nadal al Port . […] Horaris Dies Hores Preus Cada dia d'11.00 h a 23.00 h",
+        "place": "Moll de la Fusta",
+        "name": "Nadal al Port",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://www.barcelona.cat/nadal/ca/activitats/llistat/fira-nadal-al-port-99400639592",
+      "observed_at": "2026-12-30T05:36:10.000Z",
+      "dedup_key": "7121e25804ccdead5a681f9e"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "80193",
+      "metric": "event",
+      "valid_for": "2026-12-31",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Nadal al Port Moll de la Fusta Des de 27/11/2026 al 06/01/2027 […] Del 27 de novembre al 6 de gener, té lloc una nova edició de la fira Nadal al Port . […] Horaris Dies Hores Preus Cada dia d'11.00 h a 23.00 h",
+        "place": "Moll de la Fusta",
+        "name": "Nadal al Port",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://www.barcelona.cat/nadal/ca/activitats/llistat/fira-nadal-al-port-99400639592",
+      "observed_at": "2026-12-30T05:36:10.000Z",
+      "dedup_key": "7ee8baa15a2ff1f29fcd15fc"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "80193",
+      "metric": "event",
+      "valid_for": "2026-12-30",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Mercat Gòtic d’Antiguitats per Nadal i Reis Avinguda de la Catedral Des de 27/12/2026 al 04/01/2027 […] Horaris Dies Hores Cada dia de 10.00 h a 20.00 h",
+        "place": "Avinguda de la Catedral",
+        "name": "Mercat Gòtic d’Antiguitats per Nadal i Reis",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://www.barcelona.cat/nadal/ca/activitats/llistat/fira-de-brocanters-mercat-gotic-d-antiguitats-per-nadal-i-reis-a-la-placa-de-la-catedral-99400236725",
+      "observed_at": "2026-12-30T05:36:10.000Z",
+      "dedup_key": "3ea65d79b0a15ad43cc06c4d"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "80193",
+      "metric": "event",
+      "valid_for": "2026-12-31",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Mercat Gòtic d’Antiguitats per Nadal i Reis Avinguda de la Catedral Des de 27/12/2026 al 04/01/2027 […] Horaris Dies Hores Cada dia de 10.00 h a 20.00 h",
+        "place": "Avinguda de la Catedral",
+        "name": "Mercat Gòtic d’Antiguitats per Nadal i Reis",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://www.barcelona.cat/nadal/ca/activitats/llistat/fira-de-brocanters-mercat-gotic-d-antiguitats-per-nadal-i-reis-a-la-placa-de-la-catedral-99400236725",
+      "observed_at": "2026-12-30T05:36:10.000Z",
+      "dedup_key": "0a0027f01e44c28b0b930a88"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "80193",
+      "metric": "event",
+      "valid_for": "2026-12-30",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Concert de Nadal de l'Orfeó Català Pla de la Seu (davant de la Catedral) 30/12/2026",
+        "place": "Pla de la Seu (davant de la Catedral)",
+        "name": "Concert de Nadal de l'Orfeó Català",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://www.barcelona.cat/nadal/ca/activitats/llistat/concert-de-nadal-de-l-orfeo-catala-99400793155",
+      "observed_at": "2026-12-30T05:36:10.000Z",
+      "dedup_key": "a17c3cf46e902c5b1ad69a9a"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "80193",
+      "metric": "event",
+      "valid_for": "2026-12-30",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "El concert de Cap d’Any Peyu i Arnau Tordera Música Espectacles Concerts Nadal --> Inici: 29/12/2026 Fi: 30/12/2026 […] Dates i horari Inici: 29/12/2026 Fi: 30/12/2026 Horari: Dimarts 29 : 19 h Dimecres 30 : 19 h",
+        "place": "L'Auditori",
+        "name": "El concert de Cap d’Any",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026112400055/el-concert-de-cap-d-any",
+      "observed_at": "2026-12-30T05:36:10.000Z",
+      "dedup_key": "32f04e9c3b039719d7e6a568"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "171523",
+      "metric": "event",
+      "valid_for": "2026-12-31",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Cap d'Any 2026-27 a Roses Arts visuals Tradicional i Popular Espectacles Música --> 31/12/2026 […] Data i horari 31/12/2026 Horari: De les 23.45 h en endavant",
+        "place": "Platja de la Punta i Plaça Federic Rahola",
+        "name": "Cap d'Any 2026-27 a Roses",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026122900002/cap-dany-2026-27-a-roses",
+      "observed_at": "2026-12-30T05:36:10.000Z",
+      "dedup_key": "efa7c07822ae8212dd510d5d"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "80193",
+      "metric": "event",
+      "valid_for": "2026-12-31",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Espectacle de cap d’any […] Informació pràctica Lloc : Avinguda de la Reina Maria Cristina Data : Dijous, 31 de desembre de 2026 Horari : de 23.50 h a 00.10 h.",
+        "place": "Avinguda de la Reina Maria Cristina",
+        "name": "Espectacle de cap d’any",
+        "impact": "alto"
+      },
+      "method": "measured",
+      "source_url": "https://www.barcelona.cat/nadal/ca/campanades-de-cap-dany",
+      "observed_at": "2026-12-30T05:36:10.000Z",
+      "dedup_key": "ae0f2bbdddd4774d1ae2263d"
+    },
+    {
+      "source_id": "grok:web-transit-incidencies",
+      "scope": "municipality",
+      "municipality_id": "80996",
+      "metric": "traffic",
+      "valid_for": "2026-12-30",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Treballs de manteniment | Calçada restringida | B-402 1-2 | Nord | GUARDIOLA DE BERGUEDÀ | 13/10/26 08:00:00 | TANCAT ACCÉS A LA C-16 SENTIT NORD",
+        "description": "B-402 TANCAT ACCÉS A LA C-16 SENTIT NORD"
+      },
+      "method": "measured",
+      "source_url": "https://cit.transit.gencat.cat/citwebjson/cit_incidents.json",
+      "observed_at": "2026-12-30T05:40:44.000Z",
+      "dedup_key": "91cd1c96b2d171debc8ceda7"
+    }
+  ],
+  "rejected": [],
+  "sources_checked": [
+    {
+      "fuente": "x-afluencia",
+      "estado": "sin_datos",
+      "nota": "5 búsquedas de posts desde las 00:00 de Madrid (llenos y colas en catalán y castellano; estaciones de esquí del Pirineo; mercados y eventos de Nadal, Cap d'Any y Nochevieja de hoy/mañana). Ningún post válido sobre un sitio concreto de Catalunya lleno ni sobre un evento de hoy o mañana."
+    },
+    {
+      "fuente": "agendas-oficiales",
+      "estado": "ok",
+      "nota": "Revisadas la agenda de Cultura (agenda.cultura.gencat.cat: portada, listados filtrados a avui i demà y fichas) y barcelona.cat/nadal (listado de actividades, fichas y Campanades de cap d'any). Más de ~10 peticiones porque los listados de Cultura se cargan por JSON."
+    },
+    {
+      "fuente": "x-transit",
+      "estado": "sin_datos",
+      "nota": "No hay posts de @transit hoy 30/12 desde las 00:00 (hora de Madrid) hasta la revisión. Comprobado con la búsqueda y la cronología de la cuenta; el último post es del 29/12 a las 23:02 (hora de Madrid)."
+    },
+    {
+      "fuente": "web-transit-incidencies",
+      "estado": "ok",
+      "nota": "https://cit.transit.gencat.cat carga los datos de https://cit.transit.gencat.cat/citwebjson/cit_incidents.json (dataPeticio 30/12/26 06:40:18): 129 incidencias. 1 dato relevante: acceso cerrado a la C-16 sentido norte desde la B-402 en Guardiola de Berguedà. La evidencia son los campos de la incidencia del listado oficial, unidos con ' | ' en el orden de las columnas."
+    },
+    {
+      "fuente": "platges-salou",
+      "estado": "fuera_de_temporada",
+      "nota": "Playas fuera de temporada (noviembre-abril)"
+    },
+    {
+      "fuente": "platges-barcelona",
+      "estado": "fuera_de_temporada",
+      "nota": "Playas fuera de temporada (noviembre-abril)"
+    },
+    {
+      "fuente": "platges-lloret",
+      "estado": "fuera_de_temporada",
+      "nota": "Playas fuera de temporada (noviembre-abril)"
+    }
+  ],
+  "proposed_sources": [],
+  "notes": "ta-afluencia-x: Descartados: menciones a Barcelona SC y a la Av. Barcelona de Guayaquil, fútbol y política sin relación con la afluencia, la cabalgata de Reyes de Tarragona (no es hoy ni mañana), la reventa de entradas de Barry B sin fecha, y el anuncio de un concierto de Juego de Damas en Tarragona el 31 de diciembre, que es publicidad de entradas. | ta-agendas: Hoy 30/12/2026 y mañana 31/12/2026. Evidencias: texto visible (sin etiquetas, espacios normalizados); « […] » separa trozos literales de la misma página. Descartados: Nadal al Port Olímpic (horario solo sábado y domingo); pessebres vivents cuyo horario no incluye el 30 ni el 31 (Tona, Sant Fost, Bàscara, Castell d'Aro, Peralada, Pals, Llers, Maçanet, Sant Guim, Prats de Rei, Martorelles); programas paraguas 'Nadal a…' sin un acto concreto esos días; Els sabors de l'oli (el horario no incluye 30-31); Fira de jocs 'Sol de Nadal' (ocio familiar de barrio); Baixada de torxes de Alt Àneu (actividad guiada de pago, 31/12/2026); Aladín sobre gel (circ, el 31 dice que no hay funciones). La Festa del Pi solo está fechada el 30/12/2026. | ta-trafico: Sigue cerrado el acceso a la C-16 sentido norte desde la B-402 en Guardiola de Berguedà. El corte de la C-28 en Naut Aran ya no figura en el listado. Descartados: retención por accidente en la A-2 en Cornellà de Llobregat y circulación intensa en la C-17 en Montcada i Reixac (área metropolitana); boira en la A-2 y la AP-2 en Lleida, sin retención ni corte de calzada; BV-4023 en Nou de Berguedà (acceso exclusivo para vecinos solo viernes y sábado); cortes por obras fuera de accesos turísticos en A-2 (Jorba), BV-4608 (Sant Hipòlit de Voltregà), T-2021 (la Ràpita), BV-1604 (Parets del Vallès) y corte nocturno en B-20 (Barcelona). El resto de incidencias en la costa y el Pirineo son obras o mantenimiento con calzada restringida, sin retención ni corte. Ninguna incidencia anuncia afecciones específicas para mañana 31/12. Sin operaciones salida/retorno ni dispositivos por even",
+  "stats": {
+    "received": 16,
+    "accepted": 16,
+    "rejected": 0,
+    "by_source": {
+      "grok:agendas-oficiales": 15,
+      "grok:web-transit-incidencies": 1
+    }
+  }
+}
