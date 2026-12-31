@@ -1,0 +1,518 @@
+{
+  "delivery": "2026-12-31-0707",
+  "processed_at": "2026-12-31T06:45:36.272Z",
+  "run_at": "2026-12-31T06:07:38.000Z",
+  "valid": true,
+  "problems": [],
+  "accepted": [
+    {
+      "source_id": "grok:x-afluencia",
+      "scope": "municipality",
+      "municipality_id": "80193",
+      "metric": "event",
+      "valid_for": "2026-12-31",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Cursa dels Nassos 2026 hoy: horario, recorrido y cortes de tráfico en Barcelona por la carrera https://t.co/SwGjJg2HB4",
+        "place": "Barcelona",
+        "name": "Cursa dels Nassos 2026 en Barcelona",
+        "impact": "bajo"
+      },
+      "method": "estimated",
+      "source_url": "https://x.com/ABC_Barcelona/status/2138488607581077592",
+      "observed_at": "2026-12-31T05:36:00.000Z",
+      "dedup_key": "5c6f2eef5ebb5d8a81886940"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "80193",
+      "metric": "event",
+      "valid_for": "2026-12-31",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Espectacle de cap d’any […] Informació pràctica Lloc : Avinguda de la Reina Maria Cristina Data : Dijous, 31 de desembre de 2026 Horari : de 23.50 h a 00.10 h.",
+        "place": "Avinguda de la Reina Maria Cristina",
+        "name": "Espectacle de cap d’any",
+        "impact": "alto"
+      },
+      "method": "measured",
+      "source_url": "https://www.barcelona.cat/nadal/ca/campanades-de-cap-dany",
+      "observed_at": "2026-12-31T05:40:00.000Z",
+      "dedup_key": "ae0f2bbdddd4774d1ae2263d"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "171523",
+      "metric": "event",
+      "valid_for": "2026-12-31",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Cap d'Any 2026-27 a Roses Arts visuals Tradicional i Popular Espectacles Música --> 31/12/2026 […] Data i horari 31/12/2026 Horari: De les 23.45 h en endavant Espai Platja de la Punta i Plaça Federic Rahola Roses",
+        "place": "Platja de la Punta i Plaça Federic Rahola",
+        "name": "Cap d'Any 2026-27 a Roses",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026122900002/cap-dany-2026-27-a-roses",
+      "observed_at": "2026-12-31T05:40:00.000Z",
+      "dedup_key": "efa7c07822ae8212dd510d5d"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "80193",
+      "metric": "event",
+      "valid_for": "2026-12-31",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Festival de la Infància Espectacles Tradicional i Popular Festivals i Mostres Familiar Nadal --> Inici: 27/12/2026 Fi: 31/12/2026 […] Dates i horari Inici: 27/12/2026 Fi: 31/12/2026 Horari: Del 27 al 30 de desembre: de 10 a 15 h i de 16 a 21 h 31 de desembre: de 10 a 15 h",
+        "place": "Fira de Barcelona-Recinte Montjuïc",
+        "name": "Festival de la Infància",
+        "impact": "alto"
+      },
+      "method": "measured",
+      "source_url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026110300013/festival-de-la-infancia",
+      "observed_at": "2026-12-31T05:40:00.000Z",
+      "dedup_key": "5d397544aab548b2236257ea"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "82981",
+      "metric": "event",
+      "valid_for": "2026-12-31",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Fira d'Artesania de Nadal de Vic Tradicional i Popular Fires i Mercats Familiar Nadal --> Fins a: 04/01/2027 […] Dates i horari Inici: 05/12/2026 Fi: 04/01/2027 Horari: de 10 a 21 h Espai Plaça Major Vic",
+        "place": "Plaça Major",
+        "name": "Fira d'Artesania de Nadal de Vic",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026110300029/fira-artesania-nadal-vic",
+      "observed_at": "2026-12-31T05:40:00.000Z",
+      "dedup_key": "1f7b2b0d4eac730a74ebd75f"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "82981",
+      "metric": "event",
+      "valid_for": "2027-01-01",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Fira d'Artesania de Nadal de Vic Tradicional i Popular Fires i Mercats Familiar Nadal --> Fins a: 04/01/2027 […] Dates i horari Inici: 05/12/2026 Fi: 04/01/2027 Horari: de 10 a 21 h Espai Plaça Major Vic",
+        "place": "Plaça Major",
+        "name": "Fira d'Artesania de Nadal de Vic",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026110300029/fira-artesania-nadal-vic",
+      "observed_at": "2026-12-31T05:40:00.000Z",
+      "dedup_key": "8471acaf06fb4a51d2f1bd18"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "80193",
+      "metric": "event",
+      "valid_for": "2026-12-31",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Fira de Sant Tomàs i Reis a la Gran Via de Barcelona Tradicional i Popular Fires i Mercats Nadal --> Fins a: 06/01/2027 […] Dates i horari Inici: 16/12/2026 Fi: 06/01/2027 Horari: d'11 a 21 hores",
+        "place": "Gran Via de les Corts Catalanes (entre Comte d'Urgell i Calàbria)",
+        "name": "Fira de Sant Tomàs i Reis a la Gran Via de Barcelona",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026112500045/fira-de-sant-tomas-i-reis-a-la-gran-via-de-barcelona",
+      "observed_at": "2026-12-31T05:40:00.000Z",
+      "dedup_key": "a964b1bc4e72a0c9cda7dfa9"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "80193",
+      "metric": "event",
+      "valid_for": "2027-01-01",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Fira de Sant Tomàs i Reis a la Gran Via de Barcelona Tradicional i Popular Fires i Mercats Nadal --> Fins a: 06/01/2027 […] Dates i horari Inici: 16/12/2026 Fi: 06/01/2027 Horari: d'11 a 21 hores",
+        "place": "Gran Via de les Corts Catalanes (entre Comte d'Urgell i Calàbria)",
+        "name": "Fira de Sant Tomàs i Reis a la Gran Via de Barcelona",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026112500045/fira-de-sant-tomas-i-reis-a-la-gran-via-de-barcelona",
+      "observed_at": "2026-12-31T05:40:00.000Z",
+      "dedup_key": "d8a42957a0313c32b5a8e121"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "80193",
+      "metric": "event",
+      "valid_for": "2026-12-31",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Nadal al Port Moll de la Fusta Des de 27/11/2026 al 06/01/2027 […] Horaris Dies Hores Preus Cada dia d'11.00 h a 23.00 h",
+        "place": "Moll de la Fusta",
+        "name": "Nadal al Port",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://www.barcelona.cat/nadal/ca/activitats/llistat/fira-nadal-al-port-99400639592",
+      "observed_at": "2026-12-31T05:40:00.000Z",
+      "dedup_key": "7ee8baa15a2ff1f29fcd15fc"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "80193",
+      "metric": "event",
+      "valid_for": "2027-01-01",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Nadal al Port Moll de la Fusta Des de 27/11/2026 al 06/01/2027 […] Horaris Dies Hores Preus Cada dia d'11.00 h a 23.00 h",
+        "place": "Moll de la Fusta",
+        "name": "Nadal al Port",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://www.barcelona.cat/nadal/ca/activitats/llistat/fira-nadal-al-port-99400639592",
+      "observed_at": "2026-12-31T05:40:00.000Z",
+      "dedup_key": "3f52bf505754406d8d9146fc"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "80193",
+      "metric": "event",
+      "valid_for": "2026-12-31",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Mercat Gòtic d’Antiguitats per Nadal i Reis Avinguda de la Catedral Des de 27/12/2026 al 04/01/2027 […] Horaris Dies Hores Cada dia de 10.00 h a 20.00 h",
+        "place": "Avinguda de la Catedral",
+        "name": "Mercat Gòtic d’Antiguitats per Nadal i Reis",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://www.barcelona.cat/nadal/ca/activitats/llistat/fira-de-brocanters-mercat-gotic-d-antiguitats-per-nadal-i-reis-a-la-placa-de-la-catedral-99400236725",
+      "observed_at": "2026-12-31T05:40:00.000Z",
+      "dedup_key": "0a0027f01e44c28b0b930a88"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "80193",
+      "metric": "event",
+      "valid_for": "2027-01-01",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Mercat Gòtic d’Antiguitats per Nadal i Reis Avinguda de la Catedral Des de 27/12/2026 al 04/01/2027 […] Horaris Dies Hores Cada dia de 10.00 h a 20.00 h",
+        "place": "Avinguda de la Catedral",
+        "name": "Mercat Gòtic d’Antiguitats per Nadal i Reis",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://www.barcelona.cat/nadal/ca/activitats/llistat/fira-de-brocanters-mercat-gotic-d-antiguitats-per-nadal-i-reis-a-la-placa-de-la-catedral-99400236725",
+      "observed_at": "2026-12-31T05:40:00.000Z",
+      "dedup_key": "0604045ed0b762985ddc6808"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "80193",
+      "metric": "event",
+      "valid_for": "2026-12-31",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Concert d'Any Nou, amb l'Orquestra Simfònica del Vallès & Rubio Palau de la Música Catalana Des de 28/12/2026 al 09/01/2027 […] Horaris Dies Hores Preus 28 desembre, 29 desembre, 31 desembre i 5 gener a les 12.00 h Entrada general de: 45 a 68 € (+ despeses de gestió) 1 gener a les 21.00 h",
+        "place": "Palau de la Música Catalana",
+        "name": "Concert d'Any Nou, amb l'Orquestra Simfònica del Vallès & Rubio",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://www.barcelona.cat/nadal/ca/activitats/llistat/concert-d-any-nou-amb-lorquestra-simfonica-del-valles-rubio-99400758541",
+      "observed_at": "2026-12-31T05:40:00.000Z",
+      "dedup_key": "b68d24e9111a45d5ab7abcc0"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "80193",
+      "metric": "event",
+      "valid_for": "2027-01-01",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Concert d'Any Nou, amb l'Orquestra Simfònica del Vallès & Rubio Palau de la Música Catalana Des de 28/12/2026 al 09/01/2027 […] Horaris Dies Hores Preus 28 desembre, 29 desembre, 31 desembre i 5 gener a les 12.00 h Entrada general de: 45 a 68 € (+ despeses de gestió) 1 gener a les 21.00 h",
+        "place": "Palau de la Música Catalana",
+        "name": "Concert d'Any Nou, amb l'Orquestra Simfònica del Vallès & Rubio",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://www.barcelona.cat/nadal/ca/activitats/llistat/concert-d-any-nou-amb-lorquestra-simfonica-del-valles-rubio-99400758541",
+      "observed_at": "2026-12-31T05:40:00.000Z",
+      "dedup_key": "e54b7c06447faeb9f889757d"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "172023",
+      "metric": "event",
+      "valid_for": "2027-01-01",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Concert de Cap d'Any a Tossa de Mar Tradicional i Popular Música Nadal Concerts --> 01/01/2027 […] Data i horari 01/01/2027 Horari: 17.30 h Espai Cinema Montserrat",
+        "place": "Cinema Montserrat",
+        "name": "Concert de Cap d'Any a Tossa de Mar",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026120200025/concert-de-cap-dany-a-tossa-de-mar",
+      "observed_at": "2026-12-31T05:40:00.000Z",
+      "dedup_key": "215d7f190e63e2c70c1bcd8a"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "81136",
+      "metric": "event",
+      "valid_for": "2027-01-01",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Concert de cap d'any Banda de la Unió Musical del Bages Música Concerts --> 01/01/2027 […] Data i horari 01/01/2027 Horari: 19 h Espai Kursaal, Espai d'Arts Escèniques",
+        "place": "Kursaal, Espai d'Arts Escèniques",
+        "name": "Concert de cap d'any",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://agenda.cultura.gencat.cat/ca/activitat.html/20260630034/concert-de-cap-dany-banda-de-la-unio-musical-del-bages",
+      "observed_at": "2026-12-31T05:40:00.000Z",
+      "dedup_key": "003d298d8c0a5531449602ed"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "170391",
+      "metric": "event",
+      "valid_for": "2027-01-01",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Cor i Orquestra Simfònica Harmonia A ritme de vals - Valsos i polques Música Concerts Nadal Programa.cat --> 01/01/2027 […] Data i horari 01/01/2027 Horari: 19 h Espai Casal Camprodoní",
+        "place": "Casal Camprodoní",
+        "name": "Cor i Orquestra Simfònica Harmonia",
+        "impact": "bajo"
+      },
+      "method": "measured",
+      "source_url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026121100006/cor-i-orquestra-simfonica-harmonia",
+      "observed_at": "2026-12-31T05:40:00.000Z",
+      "dedup_key": "e003901ce41f6369cbbe929a"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "171411",
+      "metric": "event",
+      "valid_for": "2027-01-01",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Festival de valsos i danses Concert d'Any Nou Música Nadal Concerts Programa.cat --> 01/01/2027 […] Data i horari 01/01/2027 Horari: 21 h Espai Casino Ceretà",
+        "place": "Casino Ceretà",
+        "name": "Festival de valsos i danses",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026120200022/festival-de-valsos-i-danses",
+      "observed_at": "2026-12-31T05:40:00.000Z",
+      "dedup_key": "e26f6290fb3eed71c8a534ad"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "171997",
+      "metric": "event",
+      "valid_for": "2027-01-01",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Orquestra Terres de Marca Gran concert vienès de Cap d'Any Música Concerts Nadal --> 01/01/2027 […] Data i horari 01/01/2027 Horari: 19 h Espai Auditori Teatre Espai Ter",
+        "place": "Auditori Teatre Espai Ter",
+        "name": "Orquestra Terres de Marca",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026110500040/orquestra-terres-de-marca",
+      "observed_at": "2026-12-31T05:40:00.000Z",
+      "dedup_key": "45f093a4bffe686a4c44dadc"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "171175",
+      "metric": "event",
+      "valid_for": "2027-01-01",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Acte de benvinguda al primer sol de l'any 2027 Tradicional i Popular Festes Nadal Sardanes --> 01/01/2027 […] Data i horari 01/01/2027 Horari: 7 h Espai Far de Sant Sebastià",
+        "place": "Far de Sant Sebastià",
+        "name": "Acte de benvinguda al primer sol de l'any 2027",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026120700007/acte-de-benvinguda-al-primer-sol-de-l-any-2027",
+      "observed_at": "2026-12-31T05:40:00.000Z",
+      "dedup_key": "6b4fb4b4ee2b4c302266195a"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "170329",
+      "metric": "event",
+      "valid_for": "2027-01-01",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Aplec del Sol Ixent de Cadaqués Tradicional i Popular Festes Nadal Sardanes --> 01/01/2027 […] Data i horari 01/01/2027 Horari: 7 h Espai Far de Cap de Creus Cadaqués",
+        "place": "Far de Cap de Creus",
+        "name": "Aplec del Sol Ixent de Cadaqués",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026112000002/aplec-del-sol-ixent-de-cadaques",
+      "observed_at": "2026-12-31T05:40:00.000Z",
+      "dedup_key": "ebcbe6a5654ac66af27e649b"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "170622",
+      "metric": "event",
+      "valid_for": "2027-01-01",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "XVIII Aplec del Sol Ixent de Montgó Tradicional i Popular Festes Nadal Sardanes --> 01/01/2027 […] Data i horari 01/01/2027 Horari: 7 h Espai Esplanada davant de la Torre de Montgó L'Escala",
+        "place": "Esplanada davant de la Torre de Montgó",
+        "name": "XVIII Aplec del Sol Ixent de Montgó",
+        "impact": "medio"
+      },
+      "method": "measured",
+      "source_url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026120500002/xviii-aplec-del-sol-ixent-de-montgo",
+      "observed_at": "2026-12-31T05:40:00.000Z",
+      "dedup_key": "8975731fdc4606a403d1a5c7"
+    },
+    {
+      "source_id": "grok:agendas-oficiales",
+      "scope": "municipality",
+      "municipality_id": "171621",
+      "metric": "event",
+      "valid_for": "2027-01-01",
+      "value": null,
+      "payload": {
+        "agent": "grok-bot",
+        "raw_value": null,
+        "evidence": "Aplec del Ninou Tradicional i Popular Festes Nadal --> 01/01/2027 […] Data i horari 01/01/2027 Horari: Matí Espai Santuari de la Mare de Déu del Collell Sant Ferriol",
+        "place": "Santuari de la Mare de Déu del Collell",
+        "name": "Aplec del Ninou",
+        "impact": "bajo"
+      },
+      "method": "measured",
+      "source_url": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026120900003/aplec-del-ninou",
+      "observed_at": "2026-12-31T05:40:00.000Z",
+      "dedup_key": "ac4eda2c79d9f40e417bb9b6"
+    }
+  ],
+  "rejected": [],
+  "sources_checked": [
+    {
+      "fuente": "x-afluencia",
+      "estado": "ok",
+      "nota": "5 búsquedas de posts desde las 00:00 de Madrid (llenos y colas en catalán y castellano; estaciones de esquí y Pirineo; mercados y zonas turísticas; Cap d'Any, Nochevieja, Sant Silvestre y Cursa dels Nassos). 1 evento válido de hoy en Barcelona. Ningún post de un particular sobre un sitio concreto de Catalunya lleno."
+    },
+    {
+      "fuente": "agendas-oficiales",
+      "estado": "ok",
+      "nota": "Revisadas la agenda de Cultura (agenda.cultura.gencat.cat: inicio, listados de hoy y mañana de fires, festes y cercas de cap d'any, y fichas) y barcelona.cat/nadal (listado, filtros de hoy y mañana, fichas y Campanades de cap d'any). Los listados de Cultura y los filtros de Barcelona se cargan por JSON."
+    },
+    {
+      "fuente": "x-transit",
+      "estado": "sin_datos",
+      "nota": "No hay posts de @transit hoy 31/12 desde las 00:00 (hora de Madrid) hasta la revisión. Comprobado con la búsqueda y la cronología de la cuenta; el último post es del 30/12 a las 19:49 (hora de Madrid)."
+    },
+    {
+      "fuente": "web-transit-incidencies",
+      "estado": "sin_datos",
+      "nota": "https://cit.transit.gencat.cat carga los datos de https://cit.transit.gencat.cat/citwebjson/cit_incidents.json (dataPeticio 31/12/26 06:27:12): 105 incidencias revisadas a las 2026-12-31T06:40:02+01:00. Ninguna informa de retenciones, operaciones salida/retorno, cortes relevantes en accesos a zonas turísticas ni dispositivos especiales por eventos para hoy o mañana."
+    },
+    {
+      "fuente": "platges-salou",
+      "estado": "fuera_de_temporada",
+      "nota": "Playas fuera de temporada (noviembre-abril)"
+    },
+    {
+      "fuente": "platges-barcelona",
+      "estado": "fuera_de_temporada",
+      "nota": "Playas fuera de temporada (noviembre-abril)"
+    },
+    {
+      "fuente": "platges-lloret",
+      "estado": "fuera_de_temporada",
+      "nota": "Playas fuera de temporada (noviembre-abril)"
+    }
+  ],
+  "proposed_sources": [],
+  "notes": "ta-afluencia-x: Lo publica ABC Barcelona, un medio, así que solo se usa como aviso de que la carrera es hoy, no como señal de afluencia. Otro post de hoy, de @XaviLlobetS, dice que Paula Blasi participará en la Cursa dels Nassos, la San Silvestre de Barcelona, pero no dice explícitamente que sea hoy. Descartados: el aeropuerto de Barcelona con 915 vuelos en Nochevieja (no es un sitio lleno y trae un porcentaje), el ensayo de Nochevieja en Barcelona, un albergue de Lleida con cartel de completo desde hace días, coincidencias en portugués de «Boí» con «boi», la Sagrada Familia de Gaza, y campanadas o San Silvestre fuera de Catalunya. | ta-agendas: Hoy 31/12/2026 y mañana 01/01/2027. Evidencias: texto visible (sin etiquetas, espacios normalizados); « […] » separa trozos literales de la misma página. Descartados: Els sabors de l'oli (el horario no incluye 31/12 ni 01/01); programas paraguas 'Nadal a…' sin un acto concreto esos días; L'Home dels Nassos y ferias de barrio (Sol de Nadal, atracciones infantiles); fiestas de sala de pago de Cap d'Any; Primer Bany de l'Any 2027 (actividad deportiva, no es fiesta, feria, concierto ni mercado); Nadal al Port Olímpic no revisado de nuevo. El Festival de la Infància acaba el 31/12/2026. | ta-trafico: El acceso cerrado a la C-16 sentido norte desde la B-402 en Guardiola de Berguedà, recogido ayer, ya no figura en el listado. Descartados: cortes por obras en A-2 (Jorba), BV-4608 (Sant Hipòlit de Voltregà), T-2021 (la Ràpita), BV-1604 (Parets del Vallès), corte nocturno en B-20 (Barcelona) y BV-4023 en Nou de Berguedà (acceso exclusivo para vecinos los viernes y sábados), en línea con entregas anteriores; avisos de boira, sin retención ni corte de calzada. El resto son obras o mantenimiento con calzada restringida, sin retención ni corte.",
+  "stats": {
+    "received": 23,
+    "accepted": 23,
+    "rejected": 0,
+    "by_source": {
+      "grok:x-afluencia": 1,
+      "grok:agendas-oficiales": 22
+    }
+  }
+}
